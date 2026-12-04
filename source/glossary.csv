@@ -56,36 +56,36 @@ requirements.txt,"A plain text file that conventionally lists a project's depend
 Type hint,"An optional annotation on a function or variable that documents the type of value it expects or returns, like age: int or -> str — Python doesn't enforce it at runtime, but tools like mypy and most editors use it to catch mistakes.",https://docs.python.org/3/library/typing.html,155,type-hints-and-code-style#type-hint
 Docstring,"A string written as the very first line inside a function, class, or module's body that documents what it does — readable later via help() or an editor's tooltip.",https://docs.python.org/3/glossary.html#term-docstring,158,type-hints-and-code-style#docstring
 PEP 8,"Python's official, community-standard style guide covering naming, spacing, and formatting conventions — most Python code out in the wild follows it.",https://peps.python.org/pep-0008/,158,type-hints-and-code-style#pep-8
-input(),The built-in function that reads a line the user types and returns it as a string.,https://docs.python.org/3/library/functions.html#input,,everyday-built-in-functions#input
-int(),"The built-in function that converts a value, such as a string, to a whole number.",https://docs.python.org/3/library/functions.html#int,,everyday-built-in-functions#int
-float(),The built-in function that converts a value to a decimal number.,https://docs.python.org/3/library/functions.html#float,,everyday-built-in-functions#float
-print(),The built-in function that writes text to the screen.,https://docs.python.org/3/library/functions.html#print,,everyday-built-in-functions#print
-len(),The built-in function that returns how many items a sequence or collection holds.,https://docs.python.org/3/library/functions.html#len,,everyday-built-in-functions#len
-sorted(),The built-in function that returns a new sorted list and leaves the original alone.,https://docs.python.org/3/library/functions.html#sorted,,sorting-and-sort-keys#sorted
-sum(),The built-in function that adds up the numbers in an iterable.,https://docs.python.org/3/library/functions.html#sum,,everyday-built-in-functions#sum
-map(),The built-in function that applies a function to every item of an iterable.,https://docs.python.org/3/library/functions.html#map,,higher-order-built-ins#map
-filter(),The built-in function that keeps only the items for which a function returns true.,https://docs.python.org/3/library/functions.html#filter,,higher-order-built-ins#filter
-zip(),The built-in function that pairs up items from several iterables.,https://docs.python.org/3/library/functions.html#zip,,higher-order-built-ins#zip
-enumerate(),The built-in function that yields each item together with its index.,https://docs.python.org/3/library/functions.html#enumerate,,higher-order-built-ins#enumerate
-any(),The built-in function that returns True if at least one item is true.,https://docs.python.org/3/library/functions.html#any,,higher-order-built-ins#any
-all(),The built-in function that returns True only if every item is true.,https://docs.python.org/3/library/functions.html#all,,higher-order-built-ins#all
-open(),The built-in function that opens a file and returns a file object.,https://docs.python.org/3/library/functions.html#open,,reading-and-writing-files#open
-help(),The built-in function that shows the documentation for an object.,https://docs.python.org/3/library/functions.html#help,,everyday-built-in-functions#help
-super(),The built-in function that gives access to a parent class's methods.,https://docs.python.org/3/library/functions.html#super,,inheritance-and-polymorphism#super
-lower(),The string method that returns a copy with every letter in lowercase.,https://docs.python.org/3/library/stdtypes.html#str.lower,,strings-in-python#lower
-strip(),The string method that removes whitespace from both ends.,https://docs.python.org/3/library/stdtypes.html#str.strip,,strings-in-python#strip
-split(),The string method that breaks a string into a list of parts at a separator.,https://docs.python.org/3/library/stdtypes.html#str.split,,strings-in-python#split
-append(),The list method that adds one item to the end of the list.,https://docs.python.org/3/tutorial/datastructures.html#more-on-lists,,lists-in-python#append
-extend(),The list method that adds every item of another iterable to the end.,https://docs.python.org/3/tutorial/datastructures.html#more-on-lists,,lists-in-python#extend
-pop(),"The list method that removes and returns an item, the last one by default.",https://docs.python.org/3/tutorial/datastructures.html#more-on-lists,,lists-in-python#pop
-sort(),The list method that sorts the list in place and returns None.,https://docs.python.org/3/tutorial/datastructures.html#more-on-lists,,sorting-and-sort-keys#sort
-keys(),The dictionary method that returns a view of all the keys.,https://docs.python.org/3/library/stdtypes.html#dict.keys,,dictionaries#keys
-items(),The dictionary method that returns a view of all the key and value pairs.,https://docs.python.org/3/library/stdtypes.html#dict.items,,dictionaries#items
-get(),"The dictionary method that returns the value for a key, or a default if the key is missing.",https://docs.python.org/3/library/stdtypes.html#dict.get,,dictionaries#get
-read(),The file method that returns the whole content of the file as one string.,https://docs.python.org/3/library/io.html#io.TextIOBase.read,,reading-and-writing-files#read
-readlines(),The file method that returns the lines of the file as a list of strings.,https://docs.python.org/3/library/io.html#io.IOBase.readlines,,reading-and-writing-files#readlines
-close(),The file method that closes the file so its resources are released.,https://docs.python.org/3/library/io.html#io.IOBase.close,,reading-and-writing-files#close
-math.floor(),The function that rounds a number down to the nearest whole number.,https://docs.python.org/3/library/math.html#math.floor,,everyday-built-in-functions#math-floor
+input(),The built-in function that reads a line the user types and returns it as a string. E.g. name = input('Name: ') reads a line of text from the user.,https://docs.python.org/3/library/functions.html#input,,everyday-built-in-functions#input
+int(),"The built-in function that converts a value, such as a string, to a whole number. E.g. int('42') converts the string '42' to 42.",https://docs.python.org/3/library/functions.html#int,,everyday-built-in-functions#int
+float(),The built-in function that converts a value to a decimal number. E.g. float('3.14') converts the string '3.14' to 3.14.,https://docs.python.org/3/library/functions.html#float,,everyday-built-in-functions#float
+print(),"The built-in function that writes text to the screen. E.g. print('Hello', 42) outputs Hello 42 to the console.",https://docs.python.org/3/library/functions.html#print,,everyday-built-in-functions#print
+len(),"The built-in function that returns how many items a sequence or collection holds. E.g. len([10, 20, 30]) returns 3.",https://docs.python.org/3/library/functions.html#len,,everyday-built-in-functions#len
+sorted(),"The built-in function that returns a new sorted list and leaves the original alone. E.g. sorted([3, 1, 2]) returns a new list [1, 2, 3].",https://docs.python.org/3/library/functions.html#sorted,,sorting-and-sort-keys#sorted
+sum(),"The built-in function that adds up the numbers in an iterable. E.g. sum([10, 20, 30]) returns 60.",https://docs.python.org/3/library/functions.html#sum,,everyday-built-in-functions#sum
+map(),"The built-in function that applies a function to every item of an iterable. E.g. list(map(str.upper, ['a', 'b'])) returns ['A', 'B'].",https://docs.python.org/3/library/functions.html#map,,higher-order-built-ins#map
+filter(),"The built-in function that keeps only the items for which a function returns true. E.g. list(filter(lambda x: x > 0, [-1, 2, 3])) returns [2, 3].",https://docs.python.org/3/library/functions.html#filter,,higher-order-built-ins#filter
+zip(),"The built-in function that pairs up items from several iterables. E.g. list(zip(['a', 'b'], [1, 2])) returns [('a', 1), ('b', 2)].",https://docs.python.org/3/library/functions.html#zip,,higher-order-built-ins#zip
+enumerate(),"The built-in function that yields each item together with its index. E.g. list(enumerate(['x', 'y'])) returns [(0, 'x'), (1, 'y')].",https://docs.python.org/3/library/functions.html#enumerate,,higher-order-built-ins#enumerate
+any(),"The built-in function that returns True if at least one item is true. E.g. any([False, True, False]) returns True.",https://docs.python.org/3/library/functions.html#any,,higher-order-built-ins#any
+all(),"The built-in function that returns True only if every item is true. E.g. all([True, True, False]) returns False.",https://docs.python.org/3/library/functions.html#all,,higher-order-built-ins#all
+open(),"The built-in function that opens a file and returns a file object. E.g. with open('data.txt', 'r') as f: text = f.read() opens data.txt.",https://docs.python.org/3/library/functions.html#open,,reading-and-writing-files#open
+help(),The built-in function that shows the documentation for an object. E.g. help(len) prints the built-in documentation for len().,https://docs.python.org/3/library/functions.html#help,,everyday-built-in-functions#help
+super(),The built-in function that gives access to a parent class's methods. E.g. super().__init__(name) calls the parent class initializer.,https://docs.python.org/3/library/functions.html#super,,inheritance-and-polymorphism#super
+lower(),The string method that returns a copy with every letter in lowercase. E.g. 'Hello'.lower() returns 'hello'.,https://docs.python.org/3/library/stdtypes.html#str.lower,,strings-in-python#lower
+strip(),The string method that removes whitespace from both ends. E.g. '  hi  '.strip() returns 'hi'.,https://docs.python.org/3/library/stdtypes.html#str.strip,,strings-in-python#strip
+split(),"The string method that breaks a string into a list of parts at a separator. E.g. 'a,b,c'.split(',') returns ['a', 'b', 'c'].",https://docs.python.org/3/library/stdtypes.html#str.split,,strings-in-python#split
+append(),The list method that adds one item to the end of the list. E.g. nums.append(4) adds 4 to the end of nums.,https://docs.python.org/3/tutorial/datastructures.html#more-on-lists,,lists-in-python#append
+extend(),"The list method that adds every item of another iterable to the end. E.g. nums.extend([4, 5]) appends both 4 and 5 to nums.",https://docs.python.org/3/tutorial/datastructures.html#more-on-lists,,lists-in-python#extend
+pop(),"The list method that removes and returns an item, the last one by default. E.g. items.pop() removes and returns the last element of items.",https://docs.python.org/3/tutorial/datastructures.html#more-on-lists,,lists-in-python#pop
+sort(),The list method that sorts the list in place and returns None. E.g. nums.sort() sorts the list nums in place.,https://docs.python.org/3/tutorial/datastructures.html#more-on-lists,,sorting-and-sort-keys#sort
+keys(),"The dictionary method that returns a view of all the keys. E.g. list({'a': 1, 'b': 2}.keys()) returns ['a', 'b'].",https://docs.python.org/3/library/stdtypes.html#dict.keys,,dictionaries#keys
+items(),"The dictionary method that returns a view of all the key and value pairs. E.g. list({'a': 1}.items()) returns [('a', 1)].",https://docs.python.org/3/library/stdtypes.html#dict.items,,dictionaries#items
+get(),"The dictionary method that returns the value for a key, or a default if the key is missing. E.g. scores.get('Ada', 0) returns 0 if 'Ada' is missing.",https://docs.python.org/3/library/stdtypes.html#dict.get,,dictionaries#get
+read(),The file method that returns the whole content of the file as one string. E.g. content = f.read() reads the entire file into a string.,https://docs.python.org/3/library/io.html#io.TextIOBase.read,,reading-and-writing-files#read
+readlines(),The file method that returns the lines of the file as a list of strings. E.g. lines = f.readlines() returns a list of lines from f.,https://docs.python.org/3/library/io.html#io.IOBase.readlines,,reading-and-writing-files#readlines
+close(),The file method that closes the file so its resources are released. E.g. f.close() flushes and closes the file handle.,https://docs.python.org/3/library/io.html#io.IOBase.close,,reading-and-writing-files#close
+math.floor(),The function that rounds a number down to the nearest whole number. E.g. math.floor(3.9) returns 3.,https://docs.python.org/3/library/math.html#math.floor,,everyday-built-in-functions#math-floor
 None,Python's special value that means 'no value here'.,https://docs.python.org/3/library/constants.html#None,22,conditions-truthiness-and-none#none
 Optional,A type hint meaning a value can be of the given type or None.,https://docs.python.org/3/library/typing.html#typing.Optional,57,type-hints-and-code-style#optional
 __init__,"The special method that runs when a new object is created, used to set it up.",https://docs.python.org/3/reference/datamodel.html#object.__init__,,classes-and-objects#init
@@ -96,9 +96,9 @@ XOR,"Exclusive or: true when exactly one of two conditions is true, written ^ on
 _name,"A name starting with one underscore, which by convention marks an attribute as non-public.",https://docs.python.org/3/tutorial/classes.html#private-variables,,encapsulation-and-decorators#underscore-name
 True,The Python boolean value meaning yes; its type is bool.,https://docs.python.org/3/library/constants.html#True,42,operators-and-booleans#true
 False,The Python boolean value meaning no; its type is bool.,https://docs.python.org/3/library/constants.html#False,5,operators-and-booleans#false
-toLowerCase(),A JavaScript string method; Python uses the lower() method instead.,https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toLowerCase,19,strings-in-python#tolowercase
-push(),A JavaScript array method that adds an item to the end; a Python list uses append().,https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push,37,lists-in-python#push
-insert(),The list method that puts an item at a chosen position instead of at the end.,https://docs.python.org/3/tutorial/datastructures.html#more-on-lists,37,lists-in-python#insert
+toLowerCase(),"A JavaScript string method; Python uses the lower() method instead. E.g. ""Hi"".toLowerCase() in JavaScript returns ""hi"".",https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String/toLowerCase,19,strings-in-python#tolowercase
+push(),A JavaScript array method that adds an item to the end; a Python list uses append(). E.g. arr.push(4) in JavaScript appends 4 to arr.,https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Array/push,37,lists-in-python#push
+insert(),"The list method that puts an item at a chosen position instead of at the end. E.g. nums.insert(0, 99) inserts 99 at index 0.",https://docs.python.org/3/tutorial/datastructures.html#more-on-lists,37,lists-in-python#insert
 Ada,A name used as a sample string value in the dictionary examples.,,50,dictionaries#ada
 GEBL,A scrambled version of the scope order; the correct Python order is LEGB.,https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces,77,scope-and-the-main-guard#scrambles
 BLEG,A scrambled version of the scope order; the correct Python order is LEGB.,https://docs.python.org/3/tutorial/classes.html#python-scopes-and-namespaces,77,scope-and-the-main-guard#scrambles
@@ -126,15 +126,15 @@ Methods,Functions defined inside a class that act on its objects.,https://docs.p
 Higher-order functions,"Functions that take other functions as input or return them, such as map and filter.",,135,higher-order-built-ins#higher-order-function
 Virtual environments,Isolated Python setups with their own installed packages.,https://docs.python.org/3/tutorial/venv.html,149,virtual-environments-and-pip#virtual-environment
 Type hints,"Optional notes about the types a function expects and returns, not enforced at runtime.",https://docs.python.org/3/library/typing.html,155,type-hints-and-code-style#type-hint
-downcase(),Not a Python function; the real way to lowercase text is lower().,https://docs.python.org/3/library/stdtypes.html,15,lookalike-functions#downcase
-casefold_all(),Not a Python function; the real way to lowercase text is lower().,https://docs.python.org/3/library/stdtypes.html,15,lookalike-functions#casefold-all
-add(),A set method that adds an item; a list uses append() instead.,https://docs.python.org/3/tutorial/datastructures.html,36,lookalike-functions#add
-find(),A string method that returns a position; dictionaries use get() to look up safely.,https://docs.python.org/3/library/stdtypes.html,50,lookalike-functions#find
-lookup(),Not a Python dictionary function; the safe lookup is get().,https://docs.python.org/3/library/stdtypes.html,50,lookalike-functions#lookup
+downcase(),"Not a Python function; the real way to lowercase text is lower(). E.g. ""Hi"".downcase in Ruby returns ""hi"".",https://docs.python.org/3/library/stdtypes.html,15,lookalike-functions#downcase
+casefold_all(),"Not a Python function; the real way to lowercase text is lower(). E.g. casefold_all([""A"", ""B""]) returns [""a"", ""b""].",https://docs.python.org/3/library/stdtypes.html,15,lookalike-functions#casefold-all
+add(),A set method that adds an item; a list uses append() instead. E.g. s.add('apple') inserts 'apple' into set s.,https://docs.python.org/3/tutorial/datastructures.html,36,lookalike-functions#add
+find(),A string method that returns a position; dictionaries use get() to look up safely. E.g. 'hello'.find('ll') returns index 2 (or -1 if not found).,https://docs.python.org/3/library/stdtypes.html,50,lookalike-functions#find
+lookup(),"Not a Python dictionary function; the safe lookup is get(). E.g. lookup(users, ""ada"") fetches Ada's record.",https://docs.python.org/3/library/stdtypes.html,50,lookalike-functions#lookup
 ...,"The ellipsis literal, which is not how extra arguments are collected.",https://docs.python.org/3/library/constants.html,71,lookalike-functions#ellipsis
-scan(),Not a Python function; reading a typed line is done with input().,https://docs.python.org/3/library/functions.html,90,lookalike-functions#scan
-get_input(),Not a Python function; reading a typed line is done with input().,https://docs.python.org/3/library/functions.html,90,lookalike-functions#get-input
-bark(),The sample method of the Dog class that returns its sound.,https://docs.python.org/3/tutorial/classes.html,111,classes-and-objects#bark
+scan(),Not a Python function; reading a typed line is done with input(). E.g. scan(lines) iterates through lines to extract tokens.,https://docs.python.org/3/library/functions.html,90,lookalike-functions#scan
+get_input(),Not a Python function; reading a typed line is done with input(). E.g. val = get_input() prompts and returns the user's input string.,https://docs.python.org/3/library/functions.html,90,lookalike-functions#get-input
+bark(),The sample method of the Dog class that returns its sound. E.g. dog.bark() calls the bark method on a Dog instance.,https://docs.python.org/3/tutorial/classes.html,111,classes-and-objects#bark
 sort_by,Not a real sorted() parameter; sorting by a rule uses key=.,https://docs.python.org/3/library/functions.html,142,lookalike-files-and-hints#sort-by
 dependencies.txt,Not the conventional name for a pip requirements file.,https://pip.pypa.io/en/stable/user_guide/,151,lookalike-files-and-hints#dependencies-txt
 packages.json,"A JSON file name used by other tools, not by pip for requirements.",https://pip.pypa.io/en/stable/user_guide/,151,lookalike-files-and-hints#packages-json
