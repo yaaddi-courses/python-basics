@@ -23,6 +23,21 @@ Every file operation starts with `open()`. It opens a file and gives you a file 
 ## The with statement {#with}
 Remembering to close is easy to forget, so Python has a safer form. The `with` statement opens a file and closes it for you when the block ends, even if an error happens inside. It is the recommended way, because you cannot forget to close.
 
+## write() {#write}
+`write()` puts a string into a file opened with mode `"w"` or `"a"`. It adds no newline, so include `\n` where you want a new line.
+
+```text
+import os
+import tempfile
+
+path = os.path.join(tempfile.mkdtemp(), "w.txt")
+with open(path, "w", encoding="utf-8") as f:
+    f.write("a")
+    f.write("b")
+with open(path, encoding="utf-8") as f:
+    print(f.read())  # ab
+```
+
 ## A worked example {#example}
 Let's write three lines and then read them back. The file is created in a temporary folder, so nothing is left behind.
 

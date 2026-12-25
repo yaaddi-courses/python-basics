@@ -23,6 +23,15 @@ A boolean is a value that is either `True` or `False`, Python's way of represent
 ## XOR {#xor}
 XOR, exclusive or, says yes when exactly one of two conditions holds, and no when both or neither does. On numbers it is written `^`, and it works on the bits of the numbers. For booleans, `a != b` gives the same answer.
 
+## Comparing values {#comparisons}
+`==` asks whether two values are equal and `!=` whether they differ. `<` and `>` compare size, and `<=` and `>=` also accept equality. Combine answers with `and` (both), `or` (at least one) and `not` (the opposite).
+
+```python
+print(5 != 3)  # True
+print(4 >= 4, 3 <= 2)  # True False
+print(not 2 > 1)  # False
+```
+
 ## A worked example {#example}
 Let's begin with arithmetic:
 

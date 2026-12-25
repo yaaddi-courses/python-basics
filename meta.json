@@ -4,7 +4,7 @@
   "description": "A complete beginner-to-solid-fundamentals path through Python — syntax, data structures, functions, files, and OOP essentials.",
   "image": "cover.png",
   "file": "python-basics.zip",
-  "version": "1.1.10",
+  "version": "1.2.0",
   "tags": [
     "python",
     "programming",
@@ -75,6 +75,11 @@
       "version": "1.1.10",
       "date": "2026-12-25",
       "notes": "New pictures, fixed code formatting in quiz cards, and shorter answers on the definition cards."
+    },
+    {
+      "version": "1.2.0",
+      "date": "2026-12-25",
+      "notes": "Fixed code that was wrongly marked true and added cards on indentation, comments, comparisons and files."
     }
   ],
   "toc": [

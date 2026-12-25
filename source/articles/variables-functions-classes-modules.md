@@ -23,6 +23,17 @@ A class is a blueprint for creating objects that share the same data and behavio
 ## Module {#module}
 A module is a single file of Python code that you can import and reuse elsewhere with `import`, instead of copying its content wherever you need it. The standard library is a large collection of modules, such as `math` and `random`. You can write your own too, because any file ending in `.py` is a module.
 
+## Comment {#comment}
+A comment is a note for people who read the code. It starts with `#`, and Python ignores the rest of that line. Use one to say why the code does something.
+
+```python
+price = 20  # before tax
+print(price)  # 20
+```
+
+## Running a file {#running-a-file}
+Save your code in a file whose name ends in `.py`, such as `hello.py`. Then type `python hello.py` in a terminal, in the folder that holds the file. On some systems the command is `python3`.
+
 ## A worked example {#example}
 Let's build a small program that computes the price of an order, step by step.
 

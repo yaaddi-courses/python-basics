@@ -1,18 +1,18 @@
 id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,explanation
 1,1,short_answer,main,,What function prints text to the console in Python?,print|print(),,,,"`print()` is one of the very first functions every Python programmer learns. A single = assigns a value to a variable without declaring a type, e.g. x = 5. The variable's type (int, float, str, bool) is whatever value it holds, and `type(x)` shows it, e.g. `<class 'str'>`. A class is a blueprint for objects."
 2,1,select_blank,exercise,1,`___('hello')` prints the text hello.,`print`|`input`|`write`|`return`,0,,,`print()` takes whatever you pass it and writes it to the console.
-3,1,true_false,exercise,1,Python variables don't need a declared type.,,true,,,"You never write the type when creating a variable — Python figures it out from the value, and it can even change later."
+3,1,true_false,exercise,1,A Python variable needs its type declared first.,,false,,,"You just assign a value. Python works out the type, which can change later."
 4,1,multiple_choice,exercise,1,Which of these is Python's floating-point number type?,int|float|str|bool,1,,,"float represents numbers with a decimal point, like 3.14."
 5,1,multiple_choice,exercise,1,What is the type of `True`?,int|str|bool|float,2,,,`True` and `False` are the two values of the bool type.
 6,1,select_blank,exercise,1,x ___ 5 assigns the number 5 to x.,`=`|`==`|`:`|`=>`,0,,,A single = assigns a value to a name — no declaration keyword needed.
 7,1,multiple_choice,exercise,1,What does `print(type('five'))` show?,`<class 'str'>`|`<class 'int'>`|`str`|`five`,0,,,"`type()` shows a value's type. Text is `str`, so it prints `<class 'str'>`."
-8,2,multiple_choice,main,,Which operator performs floor (integer) division in Python?,`//`|`/`|`%`|`**`,0,,,"// divides and rounds down to the nearest whole number, discarding any remainder. Related operators: % (modulo) gives the remainder instead, ** raises to a power, == checks equality (returning `True`/`False`, even comparing an int to an equal float), and and/or combine boolean conditions — and needs both sides true, or needs just one. The ** operator raises a number to a power. Exponentiation (**) raises a number to a power."
+8,2,multiple_choice,main,,Which operator performs floor (integer) division in Python?,`//`|`/`|`%`|`**`,0,,,"`//` divides and rounds down, `%` gives the remainder and `**` raises to a power. `and`/`or` combine boolean conditions: both sides, or just one."
 9,2,command_output,exercise,8,Compare with Modulo: what does this print?,print(7 // 2)|3,,,,"7 divided by 2 is 3.5, and // rounds that down to 3."
 10,2,multiple_choice,exercise,8,"What does this print?
 ```python
 print(7 % 2)
 ```",`1`|`0`|`3.5`|`2`,0,,,% gives the remainder after division — 7 divided by 2 leaves a remainder of 1.
-11,2,true_false,exercise,8,"In Python, == compares values while = assigns a value.",,true,,,"Mixing these up is one of the most common beginner typos — = stores a value, == checks equality."
+11,2,true_false,exercise,8,"In Python, `=` compares two values.",,false,,,`=` assigns a value; `==` compares two values.
 12,2,multiple_choice,exercise,8,Which operator raises a number to a power?,`^`|`**`|`pow`|`%%`,1,,,"** is Python's exponentiation operator — 2 ** 3 is 8. ^ is actually bitwise XOR in Python, not power."
 13,2,select_blank,exercise,8,"If A ___ B, both must be `True`.",`and`|`or`|`not`|`is`,0,,,`and` requires both sides to evaluate as `True` for the whole condition to be true.
 14,2,true_false,exercise,8,"This prints `True`:
@@ -54,7 +54,7 @@ if x:
 else:
     print('falsy')
 ```",falsy|truthy|0|Error,0,,,"0 is one of Python's falsy values, so the else branch runs."
-24,4,true_false,exercise,22,An empty list [] is falsy in a Python if-condition.,,true,,,"Any empty collection — [], (), {}, '' — is falsy; a non-empty one is truthy."
+24,4,true_false,exercise,22,"In an `if`, an empty list is truthy.",,false,,,"Empty collections such as `[]`, `()`, `{}` and `''` are falsy."
 25,4,select_blank,exercise,22,`'yes' ___ flag else 'no'` is a ternary expression.,`if`|`when`|`while`|`and`,0,,,The ternary form reads as: value_if_true if condition else value_if_false.
 26,4,multiple_choice,exercise,22,"What prints?
 ```python
@@ -74,7 +74,7 @@ else:
 for i in range(3):
     print(i)
 ```","0,1,2|1,2,3|0,1,2,3|3",0,,,"`range(3)` counts 0, 1, 2 — three values, stopping before 3."
-31,5,true_false,exercise,29,A `while` loop runs while its condition is true.,,true,,,"Once the condition becomes false, the loop stops — if it never does, you get an infinite loop."
+31,5,true_false,exercise,29,A `while` loop runs until its condition becomes true.,,false,,,It runs while the condition is true and stops once it becomes false.
 32,5,select_blank,exercise,29,`if i == 2: ___` skips this iteration.,continue|break|pass|return,0,,,"continue jumps straight to the next iteration, skipping any code left in the current one."
 33,5,select_blank,exercise,29,`if i == 2: ___` exits the loop entirely.,break|continue|pass|return,0,,,"break stops the loop immediately, even if there were more items left to go through."
 34,5,multiple_choice,exercise,29,"What does this print?
@@ -84,7 +84,7 @@ for i in range(3):
 else:
     print('done')
 ```","0,1,2,done|0,1,2|done|Error",0,,,A `for` loop's `else` block runs automatically once the loop finishes normally (no break).
-35,5,true_false,exercise,29,break skips a `for` loop's `else` block.,,true,,,The else only runs when the loop completes all its iterations — break skips it entirely.
+35,5,true_false,exercise,29,"After `break`, a `for` loop's `else` block still runs.",,false,,,`break` skips the `else`. It runs when the loop finishes without `break`.
 36,6,select_blank,main,,Lists are ___ — you can change them.,mutable|immutable|constant|frozen,0,,,"You can add, remove, or change items in a list without creating a new one, unlike a tuple or string. That mutation happens through `append()` (add to end; changes the list in place and returns `None`), `sort()` (rearrange in place), and `pop()` (remove and return the last item), plus `len()` to count items and slicing (nums[1:]) to grab a range."
 37,6,multiple_choice,exercise,36,Which function adds one item to list end?,`append()`|`add()`|`push()`|`insert()`,0,,,"`append()` adds exactly one item to the end — for adding several items at once, `extend()` is what you want instead."
 38,6,multiple_choice,exercise,36,"What does this print?
@@ -110,7 +110,7 @@ nums = [1, 2, 3]
 print(nums[1:])
 ```","`[2, 3]`|`[1, 2]`|`[1, 2, 3]`|`[3]`",0,,,"Leaving off the end of a slice means ""go all the way to the end""."
 42,6,multiple_choice,exercise,36,What does `nums.append(4)` return?,`None`|`4`|`[4]`|`True`,0,,,`append` changes the list in place and returns `None`.
-43,7,select_blank,main,,Tuples are ___ — their contents can't change.,immutable|mutable|dynamic|editable,0,,,"Tuples are written with parentheses, e.g. (1, 2), and are useful exactly because they can't be accidentally modified. It also allows assigning multiple values from a sequence to multiple variables in one line. Unpacking assigns a tuple's items to separate names. Changing a tuple raises a TypeError."
+43,7,select_blank,main,,Tuples are ___ — their contents can't change.,immutable|mutable|dynamic|editable,0,,,"Tuples use parentheses, like `(1, 2)`. Unpacking assigns each item to its own variable. Changing a tuple raises a TypeError."
 44,7,select_blank,exercise,43,"x,y=___ unpacks a tuple into x and y.","`(1, 2)`|`(1,2,3)`|`(1,)`|`()`",0,,,"Unpacking needs one name per item. Two names need a two-item tuple, so x gets 1 and y gets 2."
 45,7,multiple_choice,exercise,46,"What does this print?
 ```python
@@ -165,7 +165,7 @@ print([x * 2 for x in [1, 2, 3]])
 print([x for x in range(5) if x % 2 == 0])
 ```","`[0, 2, 4]`|`[1, 3]`|`[0, 1, 2, 3, 4]`|`[2, 4]`",0,,,"Only even numbers pass the `if` filter, so only they make it into the result."
 60,9,select_blank,exercise,57,{n:n**2 ___ n in nums} is a dict comprehension.,`for`|`in`|`while`|`if`,0,,,"A dict comprehension uses the same `for` keyword as a list comprehension, just with key: value syntax."
-61,9,true_false,exercise,57,"Set comprehensions use curly braces, like dicts.",,true,,,"Python tells them apart by content: a single expression makes a set, a key:value pair makes a dict."
+61,9,true_false,exercise,57,`{x for x in items}` builds a dictionary.,,false,,,That is a set comprehension. A dict comprehension has `key: value` pairs.
 62,9,multiple_choice,exercise,57,"Comprehension over an Iterable: what prints?
 ```python
 print({x for x in [1, 1, 2, 2, 3]})
@@ -187,7 +187,7 @@ def greet(name='World'):
 
 print(greet())
 ```","Hi, World|Hi, name|Hi,|Error",0,,,"name has a default value of 'World', used automatically when no argument is passed."
-67,10,true_false,exercise,64,A function with no explicit `return` statement returns `None`.,,true,,,"If a function never hits a return, Python implicitly returns `None`."
+67,10,true_false,exercise,64,A function with no `return` statement gives back `0`.,,false,,,It returns `None`.
 68,10,multiple_choice,exercise,64,"What does this print?
 ```python
 def area(w, h=2):
@@ -195,8 +195,8 @@ def area(w, h=2):
 
 print(area(3))
 ```",6|5|3|Error,0,,,"`h` defaults to 2, so `area(3)` is 3 * 2 = 6."
-69,10,select_blank,exercise,64,"`add(2, ___=3)` passes b by keyword.",`b`|`a`|`kwarg`|`key`,0,,,Writing the parameter name before = passes that argument by keyword instead of position.
-70,10,true_false,exercise,64,Positional args must come before keyword args.,,true,,,"Once you switch to keyword arguments in a call, every argument after it must also be keyword-based."
+69,10,select_blank,exercise,64,"For `def add(a, b):`, pass the second value by name: `add(2, ___=3)`",`b`|`a`|`kwarg`|`key`,0,,,Writing the parameter name before = passes that argument by keyword instead of position.
+70,10,true_false,exercise,64,"In a call, keyword arguments go before positional ones.",,false,,,"Positional arguments come first. After a keyword argument, the rest must be keywords too."
 71,11,select_blank,main,,`def total(___args):` collects extra positional arguments.,`*`|`**`|`...`|`&`,0,,,"Inside the function, *args collects any number of extra positional arguments into a tuple named args. Returning several values separated by commas, return a, b, packs them into a tuple the same way, which you can unpack straight into two variables."
 72,11,select_blank,main,,`def show(___kwargs):` collects extra keyword arguments.,`**`|`*`|`...`|`&&`,0,,,"**kwargs collects any number of extra keyword arguments into a dictionary named kwargs. Python also has lambda — a small, unnamed, single-expression function, like lambda x: x*2."
 73,11,multiple_choice,exercise,71,"What does this print?
@@ -219,7 +219,7 @@ def minmax(n):
 
 print(minmax([3, 1, 2]))
 ```","`(1, 3)`|`(3, 1)`|`[1, 3]`|`1, 3`",0,,,Returning two values separated by a comma automatically packs them into a tuple.
-77,12,multiple_choice,main,,"Name the scope order: Local, Enclosing, Global, Built-in.",LEGB|GEBL|BLEG|LGEB,0,,,"Python checks each scope in that exact order until it finds the name — Local first, Built-in last. Assigning to a name inside a function makes it local by default; writing global x first tells Python that x refers to the outer, module-level variable instead. The LEGB rule is Local, Enclosing, Global, Built-in."
+77,12,multiple_choice,main,,Which short name gives Python's scope search order?,LEGB|GEBL|BLEG|LGEB,0,,,"Python checks each scope in that exact order until it finds the name — Local first, Built-in last. Assigning to a name inside a function makes it local by default; writing global x first tells Python that x refers to the outer, module-level variable instead. The LEGB rule is Local, Enclosing, Global, Built-in."
 78,12,multiple_choice,exercise,77,"What does this print?
 ```python
 x = 1
@@ -232,7 +232,7 @@ f()
 print(x)
 ```","2,1|2,2|1,1|1,2",0,,,The x inside `f()` is a separate local variable — it doesn't affect the global x at all.
 79,12,true_false,exercise,77,A variable set inside a function is local by default.,,true,,,"Assigning to a name inside a function makes Python treat it as local, unless you say otherwise with global."
-80,12,select_blank,exercise,77,`___ x` inside f edits the global `x`.,global|nonlocal|import|static,0,,,"global tells Python that x inside this function refers to the module-level variable, not a new local one."
+80,12,select_blank,exercise,77,`___ x` in `f` edits the module's `x`.,global|nonlocal|import|static,0,,,"global tells Python that x inside this function refers to the module-level variable, not a new local one."
 81,12,multiple_choice,exercise,77,"What does this print?
 ```python
 x = 1
@@ -243,9 +243,9 @@ f()
 print(x)
 ```",2|1|None|Error,0,,,"global lets the function actually reassign the outer x, so the change is visible after the call."
 82,12,multiple_choice,exercise,77,"In the LEGB rule, which scope is checked first?",Built-in|Global|Enclosing|Local,3,,,Local is checked first — Python looks in the innermost scope before working its way outward.
-83,12,true_false,exercise,77,Reading a global var needs no `global` keyword.,,true,,,global is only needed when you want to assign to the outer variable — just reading it works without any keyword.
+83,12,true_false,exercise,77,Reading a global variable inside a function needs `global`.,,false,,,`global` is needed to assign to it. Reading works without it.
 84,13,select_blank,main,,___ math import sqrt imports just sqrt from math.,from|import|using|with,0,,,"from ... import lets you pull in just the specific names you need, instead of the whole module. as lets you alias a module (import numpy as np). `__name__` equals '__main__' only when a file is run directly, which is why if `__name__` == '__main__': guards code from running on import — and Python only runs a module's top-level code once, reusing it on later imports."
-85,13,select_blank,exercise,84,`import numpy ___ np` aliases numpy as `np`.,`as`|`to`|`alias`|`->`,0,,,"as lets you reference a module under a shorter, more convenient name."
+85,13,select_blank,exercise,84,`import numpy ___ np` lets you write `np.array()`.,`as`|`to`|`alias`|`->`,0,,,"as lets you reference a module under a shorter, more convenient name."
 86,13,multiple_choice,exercise,84,"What does this print?
 ```python
 import math
@@ -254,8 +254,8 @@ print(math.floor(3.7))
 87,13,multiple_choice,exercise,84,What variable equals '__main__' when run directly?,__name__|__main__|__file__|__module__,0,,,`__name__` is '__main__' only when the file is run directly — it's the module's own name when it's imported elsewhere.
 88,13,true_false,exercise,84,A module only runs once; later imports reuse it.,,true,,,"Python caches imported modules, so importing the same one twice doesn't re-run its top-level code."
 89,13,select_blank,exercise,84,`if __name__ == ___: main()` is the direct-run guard.,`'__main__'`|`__main__`|`'main'`|`'__init__'`,0,,,This guard is standard practice — it stops your script's main logic from running when the file is only imported.
-90,14,multiple_choice,main,,Which function reads a typed line from the user?,`input()`|`read()`|`scan()`|`get_input()`,0,,,"`input()` pauses the program, waits for user input, and returns it as text. Converting this text (e.g., using `int()`) might fail if the text isn't a valid number; this failure can be handled with 'except ValueError:'. A similar error occurs when accessing an invalid index in a sequence. Type conversion turns text into a number, as int() does. A position that does not exist raises an IndexError."
-91,14,true_false,exercise,90,`input()` always returns a string.,,true,,,Whatever the user types comes back as text — you need `int()` or `float()` to use it as a number.
+90,14,multiple_choice,main,,Which function reads a typed line from the user?,`input()`|`read()`|`scan()`|`get_input()`,0,,,"`input()` returns text. `int()` turns digits into a number, and bad text raises a ValueError. A missing list position raises an IndexError."
+91,14,true_false,exercise,90,`input()` returns an `int` when the user types digits.,,false,,,It returns a string. Convert it with `int()` or `float()`.
 92,14,select_blank,exercise,90,`age = ___(input())` converts input to an integer.,`int`|`str`|`float`|`num`,0,,,Wrapping `input()` in `int()` converts the typed text straight into a whole number.
 93,14,command_output,exercise,90,What does this print?,print(int('42') + 1)|43,,,,"`int('42')` converts the string to the number 42, which can then be added to 1."
 94,14,multiple_choice,exercise,90,"What does this print?
@@ -273,7 +273,7 @@ except ZeroDivisionError:
     print('caught')
 ```",caught|Error|0|None,0,,,"Dividing by zero raises a ZeroDivisionError, which the `except` block catches."
 99,15,true_false,exercise,97,"finally always runs, error or not.",,true,,,finally is the right place for cleanup code that absolutely must run no matter what happened.
-100,15,select_blank,exercise,97,___ `ValueError('bad input')` raises a new exception.,raise|throw|except|error,0,,,"raise triggers an exception yourself, the same way a built-in error would be triggered."
+100,15,select_blank,exercise,97,___ `ValueError('bad input')` causes an error on purpose.,raise|throw|except|error,0,,,"raise triggers an exception yourself, the same way a built-in error would be triggered."
 101,15,multiple_choice,exercise,97,"What does this print?
 ```python
 try:
@@ -288,10 +288,10 @@ else:
 104,16,select_blank,main,,___ `open('data.txt')` as f: safely opens a file.,with|using|open|try,0,,,"`with` creates a context manager that closes the file for you when the block ends, even if an error happens inside it. The mode you pass to `open()` matters: 'w' erases existing content, 'a' appends to it. `read()` pulls in the whole file as one string, while `readlines()` splits it into a list of lines."
 105,16,multiple_choice,exercise,104,"Which mode opens a file, erasing old content?",`'w'`|`'r'`|`'a'`|`'x'`,0,,,'w' mode starts the file empty — any existing content is erased. Use 'a' if you want to keep it.
 106,16,multiple_choice,exercise,104,Which mode appends to a file's end?,`'a'`|`'w'`|`'r'`|`'+'`,0,,,"'a' mode writes new content after whatever's already in the file, without erasing it."
-107,16,true_false,exercise,104,with closes a file even if an error occurs.,,true,,,This is the main reason to prefer with over a plain `open()`/`close()` pair.
+107,16,true_false,exercise,104,`with` leaves the file open if an error occurs.,,false,,,"`with` closes the file when the block ends, even after an error."
 108,16,select_blank,exercise,104,f.___() reads the whole file as one string.,`read`|`readline`|`readlines`|`load`,0,,,`read()` pulls in the entire file's contents as a single string.
 109,16,select_blank,exercise,104,f.___() reads a file as a list of lines.,`readlines`|`read`|`readline`|`split`,0,,,"`readlines()` splits the file into a list, one string per line."
-110,16,true_false,exercise,104,File I/O: forgetting `close()` can leak a handle.,,true,,,"This is exactly the kind of bug with prevents — the file gets closed automatically, so there's nothing to forget."
+110,16,true_false,exercise,104,File I/O: forgetting `close()` can leak a handle.,,true,,,"`with` prevents this: the file closes automatically, so there is nothing to forget."
 111,17,code_fill,main,,Complete the class definition for a class named Dog.,"___ Dog:
     pass|class",,,,"`class` starts every class definition, followed by its name. A class is a blueprint for objects; other keywords like `def` or `import` serve different purposes. Calling `Dog()` creates a new instance; methods are called on it (`d.bark()`), with `self` referring to it automatically, and each instance keeps its own data."
 112,17,select_blank,exercise,111,An instance method's first parameter is named ___.,`self`|`this`|`instance`,0,,,`self` is just a convention (not a keyword) — Python automatically passes the instance as the first argument.
@@ -304,9 +304,9 @@ class Dog:
 Dog().bark()
 ```
 What prints?",Woof|bark|None|Error,0,,,Calling an instance function automatically sets the first argument (`self`) to the object.
-114,17,true_false,exercise,111,Calling `Dog()` creates a new Dog instance.,,true,,,Calling a class like a function is how you create a new instance of it.
+114,17,true_false,exercise,111,Calling `Dog()` returns the `Dog` class itself.,,false,,,It creates and returns a new instance of the class.
 115,17,select_blank,exercise,111,"To call `bark()` on object d, write ___.",`d.bark()`|`bark(d)`|`bark(self)`|`Dog.bark()`,0,,,"Call an instance method on the object itself, `d.bark()`. Python passes `self` automatically."
-116,17,true_false,exercise,111,Object data doesn't affect others?,,true,,,"Each object has its own independent data, separate from others."
+116,17,true_false,exercise,111,Changing one object's instance data changes other objects too.,,false,,,Each object keeps its own instance data.
 117,18,short_answer,main,,"Name Python's constructor, run when an instance is made.",__init__|__init__(),,,,"`__init__` is a method that runs automatically right after a new instance is created, typically to set up its initial attributes via `self`.attr = value. A class attribute lives on the class itself, so every instance sees the same value, until one instance is given its own, which only overrides it for that one instance."
 118,18,select_blank,exercise,117,`self.name = ___` stores name as an instance attribute.,`name`|`self.name`|Name|`'name'`,0,,,Assigning to `self`.name stores the value on this specific instance.
 119,18,multiple_choice,exercise,117,"What does this print?
@@ -316,7 +316,7 @@ class Dog:
         s.name = n
 
 print(Dog('Rex').name)
-```",Rex|name|None|Error,0,,,'Rex' was passed into `__init__` and stored as d.name.
+```",Rex|name|None|Error,0,,,"`'Rex'` is passed to `__init__` and stored as `s.name`, so reading `.name` gives `Rex`."
 120,18,true_false,exercise,117,A class attribute is shared unless overridden per-instance.,,true,,,"This is correct because class attributes belong to the entire class definition, meaning all instances share that single value until one instance explicitly changes it."
 121,18,multiple_choice,exercise,117,"What does this print?
 ```python
@@ -329,11 +329,11 @@ a.count = 5
 print(b.count)
 ```",0|5|Error|None,0,,,Setting a.count = 5 creates a new instance attribute on a alone — it doesn't touch the shared class attribute b still sees.
 122,18,true_false,exercise,117,Instance attributes are usually set inside `__init__`.,,true,,,"This is the standard, expected place to initialize an instance's own data."
-123,19,select_blank,main,,`class Cat(___):` makes `Cat` inherit from `Animal`.,Animal|Cat|object|super,0,,,Putting the parent class name in parentheses makes Cat inherit all of Animal's attributes and methods. Cat can override any of them by redefining a method with the same name — and `super().method()` still reaches Animal's original version from inside that override. Different subclasses answering the same method call differently is polymorphism. Inheritance lets a class reuse its parent's code. Overriding replaces a parent's method in the subclass.
+123,19,select_blank,main,,`class Cat___:` makes `Cat` inherit from `Animal`.,` extends Animal`|`(Animal)`|`: Animal`|`<Animal>`,1,,,Putting the parent class name in parentheses makes Cat inherit all of Animal's attributes and methods. Cat can override any of them by redefining a method with the same name — and `super().method()` still reaches Animal's original version from inside that override. Different subclasses answering the same method call differently is polymorphism. Inheritance lets a class reuse its parent's code. Overriding replaces a parent's method in the subclass.
 124,19,short_answer,exercise,123,Which function calls a parent class's method?,super()|super,,,,"`super()` gives you access to the parent class's version of a method, even after you've overridden it."
 125,19,true_false,exercise,123,A subclass instance uses its own override.,,true,,,"Dog overrides `speak()`, so calling it on a Dog instance uses Dog's version, not Animal's."
 126,19,true_false,exercise,123,Overriding means a subclass redefines a parent method.,,true,,,The subclass's version replaces the parent's when called on an instance of the subclass.
-127,19,true_false,exercise,123,`super()` calls the parent's version of a method.,,true,,,"`super().speak()` calls Animal's original version first, then Dog's override adds ' -> Woof' to it."
+127,19,true_false,exercise,123,`super()` calls the parent's version of a method.,,true,,,"`super().speak()` runs the parent's version, so a subclass can add to it instead of replacing it."
 128,19,true_false,exercise,123,Polymorphism lets classes answer one call differently.,,true,,,"Calling `.speak()` works the same way regardless of the exact class, but each class can answer differently."
 129,20,multiple_choice,main,,Which prefix marks an attribute as non-public by convention?,_name|$name|ALL_CAPS|name_,0,,,"A single leading underscore is a hint to other developers: ""treat this as internal,"" nothing more — nothing stops code outside the class from actually accessing it. A double leading underscore goes a step further, triggering name mangling that makes the attribute harder to reach by accident. Encapsulation keeps an object's data behind its methods."
 130,20,true_false,exercise,129,"A single underscore is convention, not enforced privacy.",,true,,,"Nothing stops code outside the class from accessing a _underscored attribute — it's a social contract, not a lock."
@@ -348,8 +348,8 @@ class C:
     def area(s):return(3.14*s._r**2)
 print(C(2).area)
 ```",`12.56`|`6.28`|`4`|`Error`,0,,,area is accessed like an attribute (no parentheses) even though it's actually computed by a method.
-134,20,true_false,exercise,132,A @property getter is read without parentheses.,,true,,,That's the whole point of @property — it hides the fact that a value is actually computed by a method.
-135,21,select_blank,main,,"list(`___(f,nums)`) applies a function to every item.",`map`|`filter`|`apply`|`reduce`,0,,,"`map()` applies a function to every item in an iterable and returns an iterator of the results — one of Python's higher-order functions, alongside `filter()` (keeps matching items), `zip()` (pairs iterables together by position), `enumerate()` (adds indices), and `any()`/`all()` (check truthiness across a collection)."
+134,20,true_false,exercise,132,"A `@property` value is read with parentheses, like `c.area()`.",,false,,,Read it like an attribute: `c.area`.
+135,21,select_blank,main,,"`list(___(f, nums))` applies a function to every item.",`map`|`filter`|`apply`|`reduce`,0,,,"`map()` applies a function to every item in an iterable and returns an iterator of the results — one of Python's higher-order functions, alongside `filter()` (keeps matching items), `zip()` (pairs iterables together by position), `enumerate()` (adds indices), and `any()`/`all()` (check truthiness across a collection)."
 136,21,multiple_choice,exercise,135,"What does this print?
 ```python
 print(list(map(lambda x: x * 2, [1, 2, 3])))
@@ -394,62 +394,62 @@ print(sorted(w, key=len))
 147,22,true_false,exercise,142,`key=` is a function applied per item to sort.,,true,,,"`sorted()` calls that function once per item and sorts by the returned values, not the raw items."
 148,22,multiple_choice,exercise,142,"Which module has itemgetter, an alternative sort key?",operator|functools|itertools|collections,0,,,operator.itemgetter `and` operator.attrgetter are often faster and more readable than an equivalent lambda.
 149,23,short_answer,main,,Which built-in Python module creates an isolated virtual environment?,venv,,,,`python -m venv myenv` creates a self-contained environment with its own package installs.
-150,23,true_false,exercise,149,A venv isolates a project's packages from others.,,true,,,This means two projects can depend on different versions of the same package without conflicting.
-151,23,short_answer,main,,Which command-line tool is used to install Python packages?,pip,,,,`pip install` <package> is how you add third-party packages to your environment. It is used to list all necessary external packages for a project. requirements.txt lists a project's packages.
+150,23,true_false,exercise,149,Packages in one venv are shared with other venvs.,,false,,,Each venv keeps its own packages.
+151,23,short_answer,main,,Which command-line tool is used to install Python packages?,pip,,,,`pip install <package>` adds a third-party package. A `requirements.txt` file lists a project's dependencies.
 152,23,multiple_choice,exercise,151,What file conventionally lists a project's dependencies?,`requirements.txt`|`dependencies.txt`|`packages.json`|`pipfile.txt`,0,,,Sharing this file lets anyone recreate the exact same set of installed packages.
-153,23,select_blank,exercise,151,`pip install -r ___` installs packages from `requirements.txt`.,`requirements.txt`|`packages.txt`|`-e`|`setup.py`,0,,,`-r` tells pip to read package names from a file instead of the command line.
+153,23,select_blank,exercise,151,`pip install -r ___` installs a project's listed dependencies.,`requirements.txt`|`packages.txt`|`-e`|`setup.py`,0,,,`-r` tells pip to read package names from a file instead of the command line.
 154,23,true_false,exercise,149,"Without a venv, pip installs affect your whole system.",,true,,,This is exactly the problem virtual environments solve — keeping each project's dependencies separate.
 155,24,select_blank,main,,`def greet(age) -> ___:` returns a string.,str|int|None|Any,0,,,A type hint says which type is expected. The -> arrow annotates a function's return type. `Optional[int]` means an int or `None`. Python doesn't enforce hints at runtime; tools like mypy check them.
-156,24,true_false,exercise,155,Type hints aren't enforced by Python at runtime.,,true,,,"Nothing stops you from passing the wrong type at runtime — hints are checked by tools like mypy, not by Python itself."
+156,24,true_false,exercise,155,Type hints stop wrong values at runtime.,,false,,,Python ignores hints while running. Tools like mypy check them.
 157,24,select_blank,exercise,155,scores:list[___]=[] types a list of integers.,int|str|list|Integer,0,,,list[int] documents that every item in the list is expected to be an int.
 158,24,select_blank,main,,Python's official style guide is called ___.,PEP 8|PEP 20|Black,0,,,"PEP 8 is the community-standard style guide most Python code follows. It names functions in lower_snake_case. A docstring is a string placed at the beginning of a function, class, or module to document its purpose."
 159,24,true_false,exercise,158,"A docstring documents a function, class, or module.",,true,,,"Docstrings are readable via `help()` and by most editors' tooltips, making them the standard way to document code."
 160,24,select_blank,exercise,155,"`count: ___[int] = None` types an int, or `None`.",`Optional`|`Maybe`|`Nullable`|`Union`,0,,,"Optional[int] is shorthand for ""either an int, or `None`""."
-161,1,media_card,exercise,1,A variable is:,Named value|Fixed value|Loop type|Return value,0,,variable.wav,"Full meaning of ""variable"": a name that refers to a stored value, which can change over the program's lifetime."
+161,1,media_card,exercise,1,A variable is:,Named value|Fixed value|Data type|Return value,0,,variable.wav,"Full meaning of ""variable"": a name that refers to a stored value, which can change over the program's lifetime."
 162,2,media_card,exercise,8,The modulo operator gives:,Rounded-up quotient|A product|Equality check|The remainder,3,,modulo.wav,"Full meaning of ""modulo"": returns the remainder of a division."
 163,3,media_card,exercise,15,A string is:,Key-value pairs|True/false|Text characters|Whole number,2,,string.wav,"Full meaning of ""string"": a sequence of characters used for text."
 164,4,media_card,exercise,22,A boolean value is:,Unique items|True/False value|Whole number|Character sequence,1,,boolean.wav,"Full meaning of ""boolean"": a value that is either True or False."
 165,5,media_card,exercise,29,Iteration means:,Repeating steps|Running once|Storing permanently|Converting types,0,,iteration.wav,"Full meaning of ""iteration"": repeating a block of code once per item in a sequence."
 166,6,media_card,exercise,36,A list is:,Unchangeable set|Key-value map|Single character|Changeable sequence,3,,list.wav,"Full meaning of ""list"": an ordered, mutable collection of items."
 167,7,media_card,exercise,43,A tuple is:,Unique items|Single boolean|Unchangeable sequence|Changeable sequence,2,,tuple.wav,"Full meaning of ""tuple"": an ordered, immutable collection of items."
-168,8,media_card,exercise,50,A dictionary maps:,"Code blocks|Keys, values|Ordered items|Single numbers",1,,dictionary.wav,"Full meaning of ""dictionary"": a collection that maps keys to values."
-169,9,media_card,exercise,57,A list comprehension is:,Compact syntax|Input reader|Math operator|Network call,0,,comprehension.wav,"Full meaning of ""comprehension"": a compact syntax for building a collection from a loop and expression."
-170,10,media_card,exercise,64,A function is:,Text variable|Loop type|Disk file|Reusable code,3,,function.wav,"Full meaning of ""function"": a reusable, named block of code that can take inputs and return a value."
-171,11,media_card,exercise,72,A lambda is:,Loop type|Slow loop|Anonymous function|Multi-statement function,2,,lambda.wav,"Full meaning of ""lambda"": a small, anonymous, single-expression function."
+168,8,media_card,exercise,50,A dictionary maps:,Names→files|Keys→values|Items→slots|Values→types,1,,dictionary.wav,"Full meaning of ""dictionary"": a collection that maps keys to values."
+169,9,media_card,exercise,57,A list comprehension is:,List builder|Text formatter|Sorting method|Loop exit,0,,comprehension.wav,"Full meaning of ""comprehension"": a compact syntax for building a collection from a loop and expression."
+170,10,media_card,exercise,64,A function is:,Stored value|Python file|Object blueprint|Reusable code,3,,function.wav,"Full meaning of ""function"": a reusable, named block of code that can take inputs and return a value."
+171,11,media_card,exercise,72,A lambda is:,Built-in module|Named constant|Anonymous function|Multi-statement function,2,,lambda.wav,"Full meaning of ""lambda"": a small, anonymous, single-expression function."
 172,12,media_card,exercise,77,Variable scope means:,File location|Visibility region|Variable type|Call result,1,,scope.wav,"Full meaning of ""scope"": the region of code where a variable name is visible and usable."
-173,13,media_card,exercise,84,A module is:,Importable file|Single variable|Loop type|Built-in type,0,,module.wav,"Full meaning of ""module"": a file of Python code that can be imported and reused."
+173,13,media_card,exercise,84,A module is:,Importable file|Class method|Installed tool|Built-in type,0,,module.wav,"Full meaning of ""module"": a file of Python code that can be imported and reused."
 174,14,media_card,exercise,90,Type conversion means:,Comparing values|Repeating code|Sorting lists|Changing types,3,,typeconversion.wav,"Full meaning of ""type conversion"": converting a value from one data type to another."
-175,15,media_card,exercise,97,An exception is:,Loop type|Stored variable|Runtime error|Code comment,2,,exception.wav,"Full meaning of ""exception"": an error that occurs during a program's execution, which can be caught and handled."
+175,15,media_card,exercise,97,An exception is:,Syntax rule|Return value|Runtime error|Code comment,2,,exception.wav,"Full meaning of ""exception"": an error that occurs during a program's execution, which can be caught and handled."
 176,16,media_card,exercise,104,File I/O means:,Sorting lists|Reading/writing files|Sending packets|Parsing numbers,1,,fileio.wav,"Full meaning of ""file I/O"": reading data from or writing data to a file."
 177,17,media_card,exercise,111,A class is:,Object blueprint|Single value|Loop type|Built-in function,0,,class.wav,Think of a class as a template or blueprint; it defines what kind of object will be created (like a car) without being the actual object itself.
-178,18,media_card,exercise,117,A constructor is:,Deleting method|Loop type|Module function|Setup method,3,,constructor.wav,"Full meaning of ""constructor"": a special method that runs automatically to set up a new object."
+178,18,media_card,exercise,117,A constructor is:,Deleting method|Printing method|Module function|Setup method,3,,constructor.wav,"Full meaning of ""constructor"": a special method that runs automatically to set up a new object."
 179,19,media_card,exercise,123,Inheritance means:,Converting types|Catching errors|Reusing classes|Copying values,2,,inheritance.wav,"Full meaning of ""inheritance"": a mechanism where one class reuses and extends another class's behavior."
 180,20,media_card,exercise,129,Encapsulation means:,Sorting lists|Bundling data|Splitting files|Repeating code,1,,encapsulation.wav,"Full meaning of ""encapsulation"": bundling data and the methods that operate on it inside a class, hiding internal details."
-181,21,media_card,exercise,135,A higher-order function:,Handles functions|Lacks parameters|Returns numbers|Sits inside,0,,higherorderfunction.wav,A higher-order function is any function that treats other functions as values—meaning it either accepts a function as an argument or returns a function itself.
+181,21,media_card,exercise,135,A higher-order function:,Takes functions|Many parameters|Nested definition|Calls itself,0,,higherorderfunction.wav,A higher-order function is any function that treats other functions as values—meaning it either accepts a function as an argument or returns a function itself.
 182,22,media_card,exercise,142,A sort key is:,First item|Ascending flag|Unique identifier|Ordering function,3,,sortkey.wav,"Full meaning of ""sort key"": a function applied to each item to decide the sort order."
 183,23,media_card,exercise,149,A virtual environment is:,OS sandbox|Graphics machine|Isolated packages|Cloud server,2,,virtualenvironment.wav,"Full meaning of ""virtual environment"": an isolated Python environment with its own installed packages."
 184,24,media_card,exercise,155,A type hint is:,Default value|Type annotation|Runtime check|Code comment,1,,typehint.wav,"Full meaning of ""type hint"": an optional annotation documenting a variable or function's expected type."
-185,1,true_false,preview,1,`print`('hi') shows text on the screen.,,true,,,Yes. `print` sends the text you give it to the screen.
+185,1,true_false,preview,1,`print('hi')` shows text on the screen.,,true,,,Yes. `print` sends the text you give it to the screen.
 186,2,true_false,preview,8,The `//` operator floor-divides in Python.,,true,,,"True. `//` divides and rounds down to the nearest whole number, so `7 // 2` is `3`."
-187,3,true_false,preview,15,"F'Hello, {name}!' is how f-strings embed a variable.",,true,,,Yes. An `f` before the quotes lets you put a variable inside `{}` and have its value inserted.
+187,3,true_false,preview,15,"`f'Hello, {name}!'` is how f-strings embed a variable.",,true,,,Yes. An `f` before the quotes lets you put a variable inside `{}` and have its value inserted.
 188,4,true_false,preview,22,A conditional chain always starts with if.,,true,,,True. A conditional chain begins with `if`; `elif` and `else` can only follow it.
-189,5,true_false,preview,29,For i in `range`(5): counts 0 through 4.,,true,,,"Yes. `range(5)` produces 0, 1, 2, 3, 4 and stops before 5, so the loop runs five times."
+189,5,true_false,preview,29,`for i in range(5):` counts 0 through 4.,,true,,,"Yes. `range(5)` produces 0, 1, 2, 3, 4 and stops before 5, so the loop runs five times."
 190,6,true_false,preview,36,A list is mutable — you can change it.,,true,,,"Yes. Lists are mutable: you can add, remove or replace items after creating them."
 191,7,true_false,preview,43,A tuple is immutable — its contents can't change.,,true,,,Yes. A tuple cannot be changed after it is created; trying to assign to an item raises an error.
-192,8,true_false,preview,50,`Person = {'name': 'Ada'}` is a dict with key 'name'.,,true,,,Yes. Curly braces with `key: value` pairs make a dict; here `'name'` is the key and `'Ada'` its value.
+192,8,true_false,preview,50,`person = {'name': 'Ada'}` is a dict with key `'name'`.,,true,,,Yes. Curly braces with `key: value` pairs make a dict; here `'name'` is the key and `'Ada'` its value.
 193,9,true_false,preview,57,`squares=[n ** 2 for n in nums]` is a comprehension.,,true,,,"Yes. A list comprehension builds a new list from an expression, here each `n ** 2` for `n` in `nums`."
 194,10,true_false,preview,64,`def greet(name):` defines the function greet.,,true,,,"Yes. `def` starts a function definition, and `greet` is the name you call it by."
 195,11,true_false,preview,71,`def total(*args):` gathers extra positional args.,,true,,,Yes. `*args` collects any extra positional arguments into a tuple inside the function.
 196,12,true_false,preview,77,Python searches scopes in LEGB order.,,true,,,"Python searches for names in the specific order of Local, then Enclosing (for nested functions), then Global, and finally Built-in scope."
-197,13,true_false,preview,84,From math import sqrt pulls sqrt from math.,,true,,,You must use `from` to specify that you are pulling a particular item (like `sqrt`) directly out of another module (`math`).
+197,13,true_false,preview,84,`from math import sqrt` pulls `sqrt` from math.,,true,,,You must use `from` to specify that you are pulling a particular item (like `sqrt`) directly out of another module (`math`).
 198,14,true_false,preview,90,`input()` reads a line from the user.,,true,,,The built-in `input()` function is the standard way in Python to pause execution and read a line of text entered by the user from the console.
 199,15,true_false,preview,97,A `try` block always comes before except.,,true,,,Yes; the code that might fail must be placed inside the `try` block so that the `except` block can catch any resulting error.
 200,16,true_false,preview,104,`with open('data.txt') as f:` is the safe pattern.,,true,,,"You must use the `with` statement because it creates a context manager that guarantees the file is properly closed automatically, even if an error occurs."
-201,17,true_false,preview,111,Class Dog: defines the class Dog.,,true,,,"You must use the keyword `class` to tell Python that you are defining a new blueprint for an object, like Dog. The other keywords serve different purposes entirely."
-202,18,true_false,preview,117,Def `__init__`(`self`): is Python's constructor method.,,true,,,The `__init__` method is Python's constructor; it runs automatically right after an object is created and is used to set up its initial attributes.
+201,17,true_false,preview,111,`class Dog:` defines the class `Dog`.,,true,,,"You must use the keyword `class` to tell Python that you are defining a new blueprint for an object, like Dog. The other keywords serve different purposes entirely."
+202,18,true_false,preview,117,`def __init__(self):` starts Python's constructor.,,true,,,The `__init__` method is Python's constructor; it runs automatically right after an object is created and is used to set up its initial attributes.
 203,19,true_false,preview,123,`class Cat(Animal):` makes Cat inherit from Animal.,,true,,,"When you want a class to inherit features from another, put the parent class name inside the parentheses after your own class name."
 204,20,true_false,preview,129,A `_name` prefix marks a non-public attribute.,,true,,,"In Python, prefixing an attribute with a single underscore (like _name) is the convention used to signal that it should be treated as protected or non-public by other developers."
-205,21,true_false,preview,135,"List(`map`(f,nums)) runs a function on every item.",,true,,,The `map()` function applies the given function to every single item in an iterable and collects all the results into a new sequence.
+205,21,true_false,preview,135,"`list(map(f, nums))` runs `f` on every item.",,true,,,The `map()` function applies the given function to every single item in an iterable and collects all the results into a new sequence.
 206,22,true_false,preview,142,`sorted()` copies; `list.sort()` sorts in place.,,true,,,True. `sorted()` returns a new sorted list and leaves the original alone; `list.sort()` reorders the list itself.
 207,23,true_false,preview,149,`python -m venv myenv` creates an isolated environment.,,true,,,"The module used to create virtual environments in Python is 'venv', so the command must be `python -m venv myenv`."
 208,24,true_false,preview,155,`def greet(age:int)->str:` shows the return type.,,true,,,"The arrow syntax (->) is used for type hinting to specify what a function is expected to return, so 'str' indicates the return type."
@@ -473,7 +473,7 @@ class C:
     def x(s):return 5
 print(C().x)
 ```",`5`|`<method>`|`Error`|`None`,0,,,"x is read like an attribute, without calling it as `x()`."
-306,23,select_blank,exercise,151,`pip ___` requests installs the requests package.,install|get|add|fetch,0,,,`pip install` <package> is the standard way to add a package.
+306,23,select_blank,exercise,151,`pip ___ requests` adds the requests package.,install|get|add|fetch,0,,,`pip install` <package> is the standard way to add a package.
 307,24,multiple_choice,exercise,158,Which is a PEP 8 naming convention for functions?,lower_snake_case|UpperCamelCase|ALLCAPS|mixedCase,0,,,PEP 8 recommends lower_snake_case for function and variable names.
 308,24,true_false,exercise,158,A docstring sits right after a def or class line.,,true,,,"A docstring is the first statement in a function/class/module body, right after the signature, before any code."
 309,11,multiple_choice,exercise,71,"What does this print?
@@ -484,10 +484,10 @@ def f(*a):
 print(f(1, 2, 3, 4))
 ```",4|3|1|Error,0,,,"*args collects every positional argument into a tuple — here, 4 of them."
 310,20,true_false,exercise,129,A double leading underscore triggers name mangling.,,true,,,"Python renames __balance internally, making it harder (not impossible) to access from outside the class."
-311,23,select_blank,exercise,149,`python -m` venv ___ creates a venv named env.,env|`env.py`|new|-env,0,,,"`python -m venv env` creates a new, isolated environment in a folder called env."
+311,23,select_blank,exercise,149,`python -m ___ env` creates a virtual environment.,`pip`|`env`|`venv`|`virtual`,2,,,"`python -m venv env` creates a new, isolated environment in a folder called `env`."
 312,9,order,exercise,57,Order a comprehension's parts as written.,expression|for clause|if clause,,,,"A comprehension reads expression first, then the `for` clause that iterates, then an optional `if` clause that filters — e.g. [n**2 for n in nums if n>0]."
 313,2,order,exercise,8,"Order these by precedence, highest first.",parentheses|Exponentiation **|multiplication *|addition +,,,,"Parentheses are evaluated first, then exponentiation, then multiplication/division, then addition/subtraction — the same order taught in arithmetic."
-314,10,order,exercise,64,"Order how a call fills parameters, first to last.",values given by position bind first|keyword arguments bind by name|defaults fill anything still missing,,,,"Python matches values given by position first, then values given by name by name, and only falls back to a parameter's default if nothing else filled it."
+314,10,order,exercise,64,"Order how a call fills parameters, first to last.",values given by position bind first|keyword arguments bind by name|defaults fill anything still missing,,,,"Python fills parameters from positional values first, then keyword arguments, and uses a default when nothing else filled it."
 315,11,multiple_choice,exercise,72,"Inside the function, `kwargs` is a what?",dict|list|tuple|set,0,,,`**kwargs` collects the extra keyword arguments into a dictionary.
 316,25,true_false,preview,317,This recap revisits Modulo.,,true,,,"Right: Modulo means remainder operator, and the cards that follow revisit it with other terms."
 317,25,match_pairs,main,,Match each term to its meaning.,Modulo↔Remainder operator|Exponentiation↔Raise to power|F-string↔Embedded-variable string|Indexing↔Pick by position,,,,Each term is paired with its plain-language meaning.
@@ -499,46 +499,185 @@ print(f(1, 2, 3, 4))
 323,25,match_pairs,exercise,322,Pair every term with its gloss.,"Overriding↔Replace parent method|Polymorphism↔Many behaviours|Encapsulation↔Bundle data, methods|Name mangling↔Renamed private attribute",,,,Each term is paired with its plain-language meaning.
 324,25,match_pairs,exercise,322,Which meaning fits each term?,Decorator↔Wraps a function|Higher-order function↔Takes functions|Sort key↔Decides sort order|Virtual environment↔Isolated packages,,,,Each term is paired with its plain-language meaning.
 325,25,match_pairs,exercise,322,Connect the terms to what they mean.,requirements.txt↔Dependency list|Type hint↔Expected type note|Docstring↔Built-in documentation|PEP 8↔Style guide,,,,Each term is paired with its plain-language meaning.
-326,1,multiple_choice,exam,,Which function prints text to the console?,`print()`|`input()`|`open()`,0,,,`print()` shows text on the screen.
-327,2,multiple_choice,exam,,Which operator does floor division?,`**`|`//`|`%`,1,,,"`//` divides and rounds down, discarding any remainder."
+326,1,multiple_choice,exam,,"What does this print?
+```python
+x = 2
+x = 'two'
+print(type(x))
+```",`<class 'str'>`|`<class 'int'>`|`Error`,0,,,A variable takes the type of its current value.
+327,2,multiple_choice,exam,,"What does this print?
+```python
+print(17 // 5)
+```",`3.4`|`3`|`2`,1,,,`//` rounds the result down.
 328,2,multiple_choice,exam,,Which operator gives the remainder?,`//`|`**`|`%`,2,,,The modulo operator returns what is left after division.
 329,2,true_false,exam,,`2 ** 3` raises 2 to the power of 3.,,true,,,Exponentiation gives 8.
 330,3,multiple_choice,exam,,Which string embeds the variable name?,`'name'`|`f'{name}'`|`'{name}'`,1,,,An f-string places variables in curly braces.
-331,6,true_false,exam,,Strings in Python can be changed in place.,,false,,,Strings are immutable; you create a new one.
+331,6,true_false,exam,,"This prints `[1, 2]`:
+```python
+a = [1, 2]
+b = a
+b.append(3)
+print(a)
+```",,false,,,"`a` and `b` are the same list, so it prints `[1, 2, 3]`."
 332,4,multiple_choice,exam,,A conditional chain always starts with:,`if`|`elif`|`else`,0,,,It can have any number of `elif` branches and may end with `else`.
-333,9,multiple_choice,exam,,Which branch runs when nothing else matched?,`if`|`else`|`elif`,1,,,`else` is the optional last branch.
-334,5,multiple_choice,exam,,`range(5)` produces how many numbers?,Four|Six|Five,2,,,"It gives 0, 1, 2, 3, 4."
+333,9,multiple_choice,exam,,"What does this print?
+```python
+print([n * n for n in [1, 2, 3] if n > 1])
+```","`[1, 4, 9]`|`[4, 9]`|`[2, 3]`",1,,,"The filter keeps 2 and 3, then each is squared."
+334,5,multiple_choice,exam,,"What does this print?
+```python
+total = 0
+for i in range(4):
+    total = total + i
+print(total)
+```",`10`|`6`|`4`,1,,,"The loop adds 0, 1, 2 and 3."
 335,5,true_false,exam,,`range(5)` includes the number 5.,,false,,,It stops before 5.
 336,6,multiple_choice,exam,,Lists are:,Constant|Mutable|Immutable,1,,,"You can add, remove or change items."
-337,17,multiple_choice,exam,,Which method adds an item to a list's end?,`add()`|`push()`|`append()`,2,,,`append()` adds one item at the end.
+337,17,multiple_choice,exam,,"What does this print?
+```python
+class Counter:
+    def __init__(self):
+        self.n = 0
+    def add(self):
+        self.n = self.n + 1
+
+c = Counter()
+c.add()
+c.add()
+print(c.n)
+```",`1`|`0`|`2`,2,,,Both calls change the same object.
 338,7,multiple_choice,exam,,Tuples are:,Immutable|Mutable|Sorted,0,,,Their contents cannot change after creation.
 339,7,multiple_choice,exam,,A set automatically removes:,Strings|Duplicates|Numbers,1,,,Every element in a set is unique.
-340,8,multiple_choice,exam,,A dictionary maps keys to:,Indexes|Types|Values,2,,,You look values up by key.
+340,8,multiple_choice,exam,,"What does this print?
+```python
+stock = {'tea': 3}
+print(stock.get('milk', 0) + stock['tea'])
+```",`3`|`0`|`KeyError`,0,,,`get()` gives 0 for the missing key.
 341,8,true_false,exam,,Dictionary keys must be unique.,,true,,,A repeated key overwrites the earlier value.
-342,9,multiple_choice,exam,,What does a list comprehension build?,A string|A list|A tuple,1,,,A comprehension packs a loop and a transformation into one line.
-343,10,multiple_choice,exam,,Which keyword starts a function definition?,`func`|`fn`|`def`,2,,,It is followed by the name and parameters.
+342,9,multiple_choice,exam,,"What does this print?
+```python
+print({n % 2 for n in [1, 2, 3, 4]})
+```","`[1, 0, 1, 0]`|`{0, 1}`|`{1, 2, 3, 4}`",1,,,A set keeps each remainder once.
+343,10,multiple_choice,exam,,"What does this print?
+```python
+def double(x):
+    x * 2
+
+print(double(4))
+```",`8`|`Error`|`None`,2,,,"Without `return`, the function gives back `None`."
 344,10,true_false,exam,,A function without `return` gives back `None`.,,true,,,"It still finishes, but with no explicit value."
-345,11,multiple_choice,exam,,`*args` collects extra:,Return values|Positional arguments|Keyword arguments,1,,,They arrive as a tuple.
+345,11,multiple_choice,exam,,"What does this print?
+```python
+def f(first, *rest):
+    return len(rest)
+
+print(f('a', 'b', 'c'))
+```",`2`|`3`|`1`,0,,,`first` takes `'a'`; `rest` gets the other two.
 346,11,multiple_choice,exam,,`**kwargs` collects extra:,Positional arguments|Imports|Keyword arguments,2,,,They arrive as a dictionary.
-347,12,multiple_choice,exam,,Python looks up names in which order?,LEGB|Alphabetical|Random,0,,,"Local, Enclosing, Global, Built-in."
+347,12,multiple_choice,exam,,"What does this print?
+```python
+x = 'global'
+def outer():
+    x = 'outer'
+    def inner():
+        print(x)
+    inner()
+outer()
+```",`global`|`outer`|`Error`,1,,,The enclosing scope is searched before the global one.
 348,13,multiple_choice,exam,,Which keyword imports just one name?,`include`|`from`|`export`,1,,,`from math import sqrt` pulls just that name into your code.
-349,14,multiple_choice,exam,,Which function reads typed user input?,`print()`|`open()`|`input()`,2,,,It always returns text.
+349,14,multiple_choice,exam,,"What does this print?
+```python
+a = '2'
+b = '3'
+print(a + b)
+```",`5`|`Error`|`23`,2,,,"Text is joined, not added. Convert with `int()` first."
 350,14,true_false,exam,,`input()` returns a number automatically.,,false,,,It returns a string; convert it with `int()` or `float()`.
-351,15,multiple_choice,exam,,"In exception handling, `try` comes before:",`else`|`except`|`finally`,1,,,"The order is try, except, else, finally."
+351,15,multiple_choice,exam,,"What does this print?
+```python
+try:
+    int('x')
+except ValueError:
+    print('bad')
+finally:
+    print('end')
+```","`bad`, then `end`|Only `bad`|Only `end`",0,,,`except` handles the error and `finally` runs after it.
 352,15,multiple_choice,exam,,Which block always runs at the end?,`else`|`except`|`finally`,2,,,It runs whether or not an error happened.
 353,16,multiple_choice,exam,,Which statement closes a file automatically?,`with`|`while`|`for`,0,,,It closes the file even if an error happens.
-354,17,multiple_choice,exam,,Which keyword starts a class definition?,`type`|`class`|`object`,1,,,Calling the class creates a new instance.
-355,18,multiple_choice,exam,,`__init__` runs when an instance is:,Deleted|Printed|Created,2,,,It is Python's constructor method.
+354,17,multiple_choice,exam,,Which line creates an object from `class Dog:`?,`d = Dog`|`d = Dog()`|`d = class Dog`,1,,,Calling the class creates a new instance.
+355,18,multiple_choice,exam,,"What does this print?
+```python
+class P:
+    def __init__(self, name):
+        self.name = name
+
+p = P('Ada')
+print(p.name)
+```",`name`|`P`|`Ada`,2,,,`__init__` stores the value on the new object.
 356,18,true_false,exam,,`self` refers to the current instance.,,true,,,It is the first parameter of an instance method.
 357,19,multiple_choice,exam,,"In `class Cat(Animal)`, `Animal` is the:",Module|Parent class|Child class,1,,,Cat inherits its attributes and methods.
-358,20,multiple_choice,exam,,A leading underscore means an attribute is:,Private forever|Deleted|Non-public,2,,,It is only a convention for other developers.
+358,20,multiple_choice,exam,,Which attribute name tells others it is internal?,`_balance`|`balance_`|`Balance`,0,,,A leading underscore is the convention.
 359,20,multiple_choice,exam,,Which decorator makes a method act like an attribute?,`@property`|`@static`|`@method`,0,,,You can call it without parentheses.
-360,21,multiple_choice,exam,,Which function applies another function to every item?,`sum()`|`map()`|`zip()`,1,,,It returns an iterator of the results.
-361,22,multiple_choice,exam,,Which function returns a sorted copy?,`list.sort()`|`print()`|`sorted()`,2,,,`list.sort()` sorts in place instead.
+360,21,multiple_choice,exam,,"What does this print?
+```python
+print(list(map(len, ['ab', 'c'])))
+```","`['ab', 'c']`|`[2, 1]`|`3`",1,,,`map()` applies `len` to each string.
+361,22,multiple_choice,exam,,"What does this print?
+```python
+n = [2, 1]
+m = sorted(n)
+print(n, m)
+```","`[1, 2] [1, 2]`|`[1, 2] [2, 1]`|`[2, 1] [1, 2]`",2,,,`sorted()` leaves the original list alone.
 362,22,true_false,exam,,`list.sort()` returns a new sorted list.,,false,,,It sorts in place and returns `None`.
 363,23,multiple_choice,exam,,Which module creates virtual environments?,`sys`|`venv`|`pip`,1,,,`python -m venv myenv` creates an isolated environment.
-364,23,multiple_choice,exam,,Which tool installs third-party packages?,`venv`|`def`|`pip`,2,,,`pip install` adds a package to your environment.
+364,23,multiple_choice,exam,,Which command installs what `requirements.txt` lists?,`pip install -r requirements.txt`|`pip freeze requirements.txt`|`python -m venv requirements.txt`,0,,,`-r` reads the package names from the file.
 365,24,multiple_choice,exam,,Type hint `-> str` marks the function's:,Return type|Parameter type|Docstring,0,,,The arrow annotates what the function returns.
 366,24,multiple_choice,exam,,Python's official style guide is:,PEP 1|PEP 8|PEP 20,1,,,Most Python code follows it.
 367,25,multiple_choice,exam,,Modulo is the operator for the:,Quotient|Power|Remainder,2,,,It is written `%`.
-368,25,multiple_choice,exam,,A ZeroDivisionError comes from dividing by:,Zero|One|Ten,0,,,Python stops with that error.
+368,25,multiple_choice,exam,,Which line raises a ZeroDivisionError?,`0 / 10`|`10 % 0`|`10 ** 0`,1,,,"`%` divides too, so a zero divisor fails."
+369,1,multiple_choice,main,,Which symbol starts a comment in Python?,`#`|`//`|`--`|`/*`,0,,,Python ignores everything from `#` to the end of the line. A comment is a note for people reading the code.
+370,1,true_false,preview,369,"In `# add tax`, the `#` makes it a comment.",,true,,,Yes. Python skips a comment when the code runs.
+371,1,multiple_choice,exercise,369,"What does this print?
+```python
+x = 5  # x = 10
+print(x)
+```",`10`|`5`|`15`|`Error`,1,,,"Everything after `#` is skipped, so `x` stays 5."
+372,1,true_false,exercise,369,Python runs code written after `#` on the same line.,,false,,,"It is a comment, so Python ignores it."
+373,1,select_blank,main,,`___ hello.py` in a terminal runs the file.,`run`|`open`|`python`|`import`,2,,,Save code in a `.py` file and run `python hello.py`. Some systems use the command `python3`.
+374,1,true_false,preview,373,`python hello.py` runs the code in `hello.py`.,,true,,,Yes. Python reads the file and runs it from top to bottom.
+375,1,multiple_choice,exercise,373,Which of these is a Python source file?,`app.python`|`app.pt`|`app.exe`|`app.py`,3,,,Python source files end in `.py`.
+376,1,true_false,exercise,373,`python hello.py` opens the file in a text editor.,,false,,,It runs the code. An editor is a separate program.
+377,4,multiple_choice,main,,What shows which lines belong inside an `if` block?,Indentation|Curly braces|Semicolons|`end` lines,0,,,"Python groups lines by indentation, usually four spaces. The line that starts the block ends with a colon."
+378,4,true_false,preview,377,Lines indented under `if x > 0:` belong to that block.,,true,,,Yes. The block ends where the indentation stops.
+379,4,multiple_choice,exercise,377,"What does this print?
+```python
+x = 1
+if x > 5:
+    print('big')
+print('done')
+```","`big`, then `done`|`done`|`big`|Nothing",1,,,"The last line is not indented, so it runs either way."
+380,4,true_false,exercise,377,Python ignores indentation at the start of a line.,,false,,,Indentation sets the blocks. A wrong indent can raise an error.
+381,2,multiple_choice,main,,"Which operator means ""is not equal to""?",`<>`|`=!`|`!=`|`~=`,2,,,"`!=` means not equal; `<=` and `>=` include equality. `not` flips `True` and `False`, and `or` needs one true side."
+382,2,true_false,preview,381,`5 != 3` gives `True`.,,true,,,Yes. The two values differ.
+383,2,multiple_choice,exercise,381,"What does this print?
+```python
+print(4 >= 4, 3 <= 2)
+```",`False False`|`True True`|`False True`|`True False`,3,,,"4 equals 4, so `>=` holds. 3 is not at most 2."
+384,2,multiple_choice,exercise,381,"What does this print?
+```python
+x = 7
+print(x < 5 or not x == 7)
+```",`False`|`True`|`7`|`Error`,0,,,"`x < 5` is false, and `not x == 7` is false too."
+385,2,true_false,exercise,381,`not 2 > 1` gives `True`.,,false,,,"`2 > 1` is true, and `not` flips it to `False`."
+386,16,select_blank,main,,`f.___('hi')` writes text to an open file.,`print`|`write`|`append`|`send`,1,,,"Open with mode `'w'` or `'a'`, then call `write()`. It adds no newline by itself."
+387,16,true_false,preview,386,`f.write('hi')` writes `hi` into the file.,,true,,,"Yes, if the file was opened for writing or appending."
+388,16,multiple_choice,exercise,386,"What is in `n.txt` afterwards?
+```python
+with open('n.txt', 'w') as f:
+    f.write('a')
+    f.write('b')
+```","`a b`|`b`|`ab`|`a`, then `b` on a new line",2,,,Each `write()` continues where the last one stopped.
+389,16,true_false,exercise,386,`f.write('hi')` also adds a newline after `hi`.,,false,,,Add `\n` yourself when you want a new line.
+390,23,multiple_choice,main,,What makes your terminal use a new venv?,Importing it|Renaming it|Freezing it|Activating it,3,,,"On Windows run `.venv\Scripts\activate`; on macOS or Linux, `source .venv/bin/activate`. Then `pip` installs into that venv."
+391,23,true_false,preview,390,"After activating a venv, `pip install` adds packages there.",,true,,,Yes. Activation puts the venv's tools first in the terminal.
+392,23,multiple_choice,exercise,390,Which bash command activates `.venv`?,`source .venv/bin/activate`|`python .venv`|`pip activate .venv`|`import .venv`,0,,,`source` runs the activation script in your current shell.
+393,23,true_false,exercise,390,Creating a venv also activates it in your terminal.,,false,,,Activation is a separate step.

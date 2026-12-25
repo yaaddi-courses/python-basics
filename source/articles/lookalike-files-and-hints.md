@@ -59,7 +59,7 @@ print(hasattr(typing, "Maybe"))  # False
 print(hasattr(typing, "Nullable"))  # False
 ```
 
-`Optional` is in the `typing` module and `Maybe` and `Nullable` are not. A hint with an unknown name fails at once when the module loads, so such a mistake does not survive for long.
+`Optional` is in the `typing` module and `Maybe` and `Nullable` are not. Up to Python 3.13, a hint with an unknown name fails as soon as the function is defined. From Python 3.14, hints are evaluated only when something reads them, so the file may run without complaint. Let an editor or type checker catch such mistakes.
 
 Files. A new project uses the convention from the start:
 

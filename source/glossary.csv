@@ -127,13 +127,13 @@ Higher-order functions,"Functions that take other functions as input or return t
 Virtual environments,Isolated Python setups with their own installed packages.,https://docs.python.org/3/tutorial/venv.html,149,virtual-environments-and-pip#virtual-environment
 Type hints,"Optional notes about the types a function expects and returns, not enforced at runtime.",https://docs.python.org/3/library/typing.html,155,type-hints-and-code-style#type-hint
 downcase(),"Not a Python function; the real way to lowercase text is lower(). E.g. ""Hi"".downcase in Ruby returns ""hi"".",https://docs.python.org/3/library/stdtypes.html,15,lookalike-functions#downcase
-casefold_all(),"Not a Python function; the real way to lowercase text is lower(). E.g. casefold_all([""A"", ""B""]) returns [""a"", ""b""].",https://docs.python.org/3/library/stdtypes.html,15,lookalike-functions#casefold-all
+casefold_all(),"Not a Python function. To lowercase text, use lower(). E.g. ""Hi"".lower() returns ""hi"".",https://docs.python.org/3/library/stdtypes.html,15,lookalike-functions#casefold-all
 add(),A set method that adds an item; a list uses append() instead. E.g. s.add('apple') inserts 'apple' into set s.,https://docs.python.org/3/tutorial/datastructures.html,36,lookalike-functions#add
 find(),A string method that returns a position; dictionaries use get() to look up safely. E.g. 'hello'.find('ll') returns index 2 (or -1 if not found).,https://docs.python.org/3/library/stdtypes.html,50,lookalike-functions#find
-lookup(),"Not a Python dictionary function; the safe lookup is get(). E.g. lookup(users, ""ada"") fetches Ada's record.",https://docs.python.org/3/library/stdtypes.html,50,lookalike-functions#lookup
+lookup(),"Not a Python dictionary method; the safe lookup is get(). E.g. users.get(""ada"") returns that entry, or None.",https://docs.python.org/3/library/stdtypes.html,50,lookalike-functions#lookup
 ...,"The ellipsis literal, which is not how extra arguments are collected.",https://docs.python.org/3/library/constants.html,71,lookalike-functions#ellipsis
-scan(),Not a Python function; reading a typed line is done with input(). E.g. scan(lines) iterates through lines to extract tokens.,https://docs.python.org/3/library/functions.html,90,lookalike-functions#scan
-get_input(),Not a Python function; reading a typed line is done with input(). E.g. val = get_input() prompts and returns the user's input string.,https://docs.python.org/3/library/functions.html,90,lookalike-functions#get-input
+scan(),Not a Python function; reading a typed line is done with input(). E.g. line = input() reads one line.,https://docs.python.org/3/library/functions.html,90,lookalike-functions#scan
+get_input(),"Not a built-in Python function; use input(). E.g. val = input(""Name: "") prompts and returns the typed text.",https://docs.python.org/3/library/functions.html,90,lookalike-functions#get-input
 bark(),The sample method of the Dog class that returns its sound. E.g. dog.bark() calls the bark method on a Dog instance.,https://docs.python.org/3/tutorial/classes.html,111,classes-and-objects#bark
 sort_by,Not a real sorted() parameter; sorting by a rule uses key=.,https://docs.python.org/3/library/functions.html,142,lookalike-files-and-hints#sort-by
 dependencies.txt,Not the conventional name for a pip requirements file.,https://pip.pypa.io/en/stable/user_guide/,151,lookalike-files-and-hints#dependencies-txt
@@ -143,3 +143,6 @@ packages.txt,Not the conventional name for a pip requirements file.,https://pip.
 env.py,"A Python file name, not the name of a virtual environment folder.",https://docs.python.org/3/library/venv.html,149,lookalike-files-and-hints#env-py
 Maybe,Not a Python type hint; the real hint for a type or None is Optional.,https://docs.python.org/3/library/typing.html,155,lookalike-files-and-hints#maybe
 Nullable,Not a Python type hint; the real hint for a type or None is Optional.,https://docs.python.org/3/library/typing.html,155,lookalike-files-and-hints#nullable
+Comment,A note in code that starts with # and is ignored when the program runs.,https://docs.python.org/3/tutorial/introduction.html,369,variables-functions-classes-modules#comment
+Indentation,"The spaces at the start of a line, which Python uses to group lines into blocks.",https://docs.python.org/3/reference/lexical_analysis.html#indentation,377,conditions-truthiness-and-none#indentation
+write(),The file method that writes a string to an open file. It adds no newline.,https://docs.python.org/3/library/io.html#io.TextIOBase.write,386,reading-and-writing-files#write

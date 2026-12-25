@@ -17,6 +17,18 @@ The opposite group counts as no. The falsy values are `0`, `0.0`, the empty stri
 ## Ternary expression {#ternary-expression}
 When a choice is small, a full block feels heavy. A ternary expression is a one-line shortcut for an `if` and `else` that produces a value. The form is `value_if_true if condition else value_if_false`. Keep it for simple choices, and write a full block for anything longer, because the block is easier to read.
 
+## Indentation {#indentation}
+How does Python know which lines belong to an `if`? By indentation, the spaces at the start of a line. The line that opens a block ends with a colon, and the lines of the block are indented by the same amount, usually four spaces.
+
+```python
+x = 1
+if x > 5:
+    print("big")
+print("done")  # done
+```
+
+Only the indented line depends on the condition. A missing or uneven indent raises an error or changes what the program does.
+
 ## A worked example {#example}
 Let's start with a full `if` chain:
 
