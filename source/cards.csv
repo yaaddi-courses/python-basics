@@ -6,7 +6,7 @@ id,unit_id,type,role,related_main_id,prompt,options,correct_index,image,audio,ex
 5,1,multiple_choice,exercise,1,What is the type of `True`?,int|str|bool|float,2,,,`True` and `False` are the two values of the bool type.
 6,1,select_blank,exercise,1,x ___ 5 assigns the number 5 to x.,`=`|`==`|`:`|`=>`,0,,,A single = assigns a value to a name — no declaration keyword needed.
 7,1,multiple_choice,exercise,1,What does `print(type('five'))` show?,`<class 'str'>`|`<class 'int'>`|`str`|`five`,0,,,"`type()` shows a value's type. Text is `str`, so it prints `<class 'str'>`."
-8,2,multiple_choice,main,,Which operator performs floor (integer) division in Python?,`//`|`/`|`%`|`**`,0,,,"`//` divides and rounds down, `%` gives the remainder and `**` raises to a power. `and`/`or` combine boolean conditions: both sides, or just one."
+8,2,multiple_choice,main,,Which operator performs floor (integer) division in Python?,`//`|`/`|`%`|`**`,0,,,"`//` floor-divides, modulo (`%`) gives the remainder, exponentiation (`**`) raises powers, and `and`/`or` combine boolean values."
 9,2,command_output,exercise,8,Compare with Modulo: what does this print?,print(7 // 2)|3,,,,"7 divided by 2 is 3.5, and // rounds that down to 3."
 10,2,multiple_choice,exercise,8,"What does this print?
 ```python
@@ -14,7 +14,7 @@ print(7 % 2)
 ```",`1`|`0`|`3.5`|`2`,0,,,% gives the remainder after division — 7 divided by 2 leaves a remainder of 1.
 11,2,true_false,exercise,8,"In Python, `=` compares two values.",,false,,,`=` assigns a value; `==` compares two values.
 12,2,multiple_choice,exercise,8,Which operator raises a number to a power?,`^`|`**`|`pow`|`%%`,1,,,"** is Python's exponentiation operator — 2 ** 3 is 8. ^ is actually bitwise XOR in Python, not power."
-13,2,select_blank,exercise,8,"If A ___ B, both must be `True`.",`and`|`or`|`not`|`is`,0,,,`and` requires both sides to evaluate as `True` for the whole condition to be true.
+13,2,select_blank,exercise,8,Boolean check: A ___ B needs both `True`.,`and`|`or`|`not`|`is`,0,,,`and` requires both sides to evaluate as `True` for the whole condition to be true.
 14,2,true_false,exercise,8,"This prints `True`:
 ```python
 print(3 == 3.0)
@@ -196,7 +196,7 @@ def area(w, h=2):
 print(area(3))
 ```",6|5|3|Error,0,,,"`h` defaults to 2, so `area(3)` is 3 * 2 = 6."
 69,10,select_blank,exercise,64,"For `def add(a, b):`, pass the second value by name: `add(2, ___=3)`",`b`|`a`|`kwarg`|`key`,0,,,Writing the parameter name before = passes that argument by keyword instead of position.
-70,10,true_false,exercise,64,"In a call, keyword arguments go before positional ones.",,false,,,"Positional arguments come first. After a keyword argument, the rest must be keywords too."
+70,10,true_false,exercise,64,Keyword arguments come before position-based values.,,false,,,"Values passed by position come first. After a keyword argument, the rest must be keywords too."
 71,11,select_blank,main,,`def total(___args):` collects extra positional arguments.,`*`|`**`|`...`|`&`,0,,,"Inside the function, *args collects any number of extra positional arguments into a tuple named args. Returning several values separated by commas, return a, b, packs them into a tuple the same way, which you can unpack straight into two variables."
 72,11,select_blank,main,,`def show(___kwargs):` collects extra keyword arguments.,`**`|`*`|`...`|`&&`,0,,,"**kwargs collects any number of extra keyword arguments into a dictionary named kwargs. Python also has lambda — a small, unnamed, single-expression function, like lambda x: x*2."
 73,11,multiple_choice,exercise,71,"What does this print?
@@ -254,7 +254,7 @@ print(math.floor(3.7))
 87,13,multiple_choice,exercise,84,What variable equals '__main__' when run directly?,__name__|__main__|__file__|__module__,0,,,`__name__` is '__main__' only when the file is run directly — it's the module's own name when it's imported elsewhere.
 88,13,true_false,exercise,84,A module only runs once; later imports reuse it.,,true,,,"Python caches imported modules, so importing the same one twice doesn't re-run its top-level code."
 89,13,select_blank,exercise,84,`if __name__ == ___: main()` is the direct-run guard.,`'__main__'`|`__main__`|`'main'`|`'__init__'`,0,,,This guard is standard practice — it stops your script's main logic from running when the file is only imported.
-90,14,multiple_choice,main,,Which function reads a typed line from the user?,`input()`|`read()`|`scan()`|`get_input()`,0,,,"`input()` returns text. `int()` turns digits into a number, and bad text raises a ValueError. A missing list position raises an IndexError."
+90,14,multiple_choice,main,,Which function reads a typed line from the user?,`input()`|`read()`|`scan()`|`get_input()`,0,,,`input()` returns text; type conversion like `int()` turns digits into numbers. Bad text raises ValueError; bad index raises IndexError.
 91,14,true_false,exercise,90,`input()` returns an `int` when the user types digits.,,false,,,It returns a string. Convert it with `int()` or `float()`.
 92,14,select_blank,exercise,90,`age = ___(input())` converts input to an integer.,`int`|`str`|`float`|`num`,0,,,Wrapping `input()` in `int()` converts the typed text straight into a whole number.
 93,14,command_output,exercise,90,What does this print?,print(int('42') + 1)|43,,,,"`int('42')` converts the string to the number 42, which can then be added to 1."
@@ -408,7 +408,7 @@ print(sorted(w, key=len))
 161,1,media_card,exercise,1,A variable is:,Named value|Fixed value|Data type|Return value,0,,variable.wav,"Full meaning of ""variable"": a name that refers to a stored value, which can change over the program's lifetime."
 162,2,media_card,exercise,8,The modulo operator gives:,Rounded-up quotient|A product|Equality check|The remainder,3,,modulo.wav,"Full meaning of ""modulo"": returns the remainder of a division."
 163,3,media_card,exercise,15,A string is:,Key-value pairs|True/false|Text characters|Whole number,2,,string.wav,"Full meaning of ""string"": a sequence of characters used for text."
-164,4,media_card,exercise,22,A boolean value is:,Unique items|True/False value|Whole number|Character sequence,1,,boolean.wav,"Full meaning of ""boolean"": a value that is either True or False."
+164,4,media_card,exercise,22,A boolean value is:,Unique items|True/False|Whole number|Character sequence,1,,boolean.wav,"Full meaning of ""boolean"": a value that is either True or False."
 165,5,media_card,exercise,29,Iteration means:,Repeating steps|Running once|Storing permanently|Converting types,0,,iteration.wav,"Full meaning of ""iteration"": repeating a block of code once per item in a sequence."
 166,6,media_card,exercise,36,A list is:,Unchangeable set|Key-value map|Single character|Changeable sequence,3,,list.wav,"Full meaning of ""list"": an ordered, mutable collection of items."
 167,7,media_card,exercise,43,A tuple is:,Unique items|Single boolean|Unchangeable sequence|Changeable sequence,2,,tuple.wav,"Full meaning of ""tuple"": an ordered, immutable collection of items."
@@ -655,14 +655,14 @@ if x > 5:
     print('big')
 print('done')
 ```","`big`, then `done`|`done`|`big`|Nothing",1,,,"The last line is not indented, so it runs either way."
-380,4,true_false,exercise,377,Python ignores indentation at the start of a line.,,false,,,Indentation sets the blocks. A wrong indent can raise an error.
-381,2,multiple_choice,main,,"Which operator means ""is not equal to""?",`<>`|`=!`|`!=`|`~=`,2,,,"`!=` means not equal; `<=` and `>=` include equality. `not` flips `True` and `False`, and `or` needs one true side."
+380,4,true_false,exercise,377,Python ignores indentation at the start of a line.,,false,,,Indentation marks the blocks. A wrong indent can raise an error.
+381,2,multiple_choice,main,,"Which operator means ""is not equal to""?",`<>`|`=!`|`!=`|`~=`,2,,,Comparison operator `!=` means not equal; `<=` and `>=` include equality. `not` flips `True` and `False`; `or` needs one true side.
 382,2,true_false,preview,381,`5 != 3` gives `True`.,,true,,,Yes. The two values differ.
-383,2,multiple_choice,exercise,381,"What does this print?
+383,2,multiple_choice,exercise,381,"What does this comparison print?
 ```python
 print(4 >= 4, 3 <= 2)
 ```",`False False`|`True True`|`False True`|`True False`,3,,,"4 equals 4, so `>=` holds. 3 is not at most 2."
-384,2,multiple_choice,exercise,381,"What does this print?
+384,2,multiple_choice,exercise,381,"What does this comparison print?
 ```python
 x = 7
 print(x < 5 or not x == 7)

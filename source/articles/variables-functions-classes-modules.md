@@ -1,6 +1,6 @@
 # Variables, functions, classes and modules
 
-**Covers:** Variable, Function, Class, Module
+**Covers:** Variable, Function, Class, Module, Comment
 
 ## Four ways to organize a program {#overview}
 A program is a sequence of instructions, but a long sequence is hard to understand and harder to change. Python gives you four tools to give your code structure: variables to name values, functions to name actions, classes to name kinds of things, and modules to name files. This article introduces all four in the order you will meet them.

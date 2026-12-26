@@ -1,6 +1,6 @@
 # Conditions, truthiness and None
 
-**Covers:** Truthy, Falsy, Ternary expression, None
+**Covers:** Truthy, Falsy, Ternary expression, None, Indentation
 
 ## Letting a program choose {#overview}
 A program becomes useful when it can choose between actions. Python does this with `if`, `elif` and `else`. Here is something that surprises many beginners: the condition after `if` does not have to be a comparison. You can use any value there, and Python decides whether it counts as yes or no. Let's see how it decides.

@@ -1,6 +1,6 @@
 # Reading and writing files
 
-**Covers:** File I/O, open(), read(), readlines(), close()
+**Covers:** File I/O, open(), read(), readlines(), close(), write()
 
 ## Data that outlives the program {#overview}
 Variables disappear when a program ends. To keep information, a program writes it to a file, and to use it later, it reads the file back. Python makes this short, but a few details decide whether it is safe, and this article walks you through them.
