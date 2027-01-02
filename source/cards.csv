@@ -490,15 +490,15 @@ print(f(1, 2, 3, 4))
 314,10,order,exercise,64,"Order how a call fills parameters, first to last.",values given by position bind first|keyword arguments bind by name|defaults fill anything still missing,,,,"Python fills parameters from positional values first, then keyword arguments, and uses a default when nothing else filled it."
 315,11,multiple_choice,exercise,72,"Inside the function, `kwargs` is a what?",dict|list|tuple|set,0,,,`**kwargs` collects the extra keyword arguments into a dictionary.
 316,25,true_false,preview,317,This recap revisits Modulo.,,true,,,"Right: Modulo means remainder operator, and the cards that follow revisit it with other terms."
-317,25,match_pairs,main,,Match each term to its meaning.,Modulo↔Remainder operator|Exponentiation↔Raise to power|F-string↔Embedded-variable string|Indexing↔Pick by position,,,,Each term is paired with its plain-language meaning.
-318,25,match_pairs,exercise,317,Pair every term with its gloss.,Falsy↔Counts as False|Ternary expression↔One-line if/else|Slicing↔Pull out range|Unpacking↔Assign each item,,,,Each term is paired with its plain-language meaning.
-319,25,match_pairs,exercise,317,Which meaning fits each term?,Hashable↔Usable as key|List comprehension↔One-line list builder|Generator↔Values on demand|Positional argument↔Matched by order,,,,Each term is paired with its plain-language meaning.
-320,25,match_pairs,exercise,317,Connect the terms to what they mean.,Scope↔Where names work|LEGB rule↔Name lookup order|Type conversion↔Change data type|IndexError↔Bad position,,,,Each term is paired with its plain-language meaning.
+317,25,match_pairs,main,,🔗,Modulo↔Remainder operator|Exponentiation↔Raise to power|F-string↔Embedded-variable string|Indexing↔Pick by position,,,,Each term is paired with its plain-language meaning.
+318,25,match_pairs,exercise,317,🔗,Falsy↔Counts as False|Ternary expression↔One-line if/else|Slicing↔Pull out range|Unpacking↔Assign each item,,,,Each term is paired with its plain-language meaning.
+319,25,match_pairs,exercise,317,🔗,Hashable↔Usable as key|List comprehension↔One-line list builder|Generator↔Values on demand|Positional argument↔Matched by order,,,,Each term is paired with its plain-language meaning.
+320,25,match_pairs,exercise,317,🔗,Scope↔Where names work|LEGB rule↔Name lookup order|Type conversion↔Change data type|IndexError↔Bad position,,,,Each term is paired with its plain-language meaning.
 321,25,true_false,preview,322,This recap revisits ZeroDivisionError.,,true,,,"Right: ZeroDivisionError means divided by zero, and the cards that follow revisit it with other terms."
-322,25,match_pairs,main,,Match each term to its meaning.,"ZeroDivisionError↔Divided by zero|File I/O↔Reading, writing files|Constructor↔Runs on creation|Inheritance↔Reuse parent class",,,,Each term is paired with its plain-language meaning.
-323,25,match_pairs,exercise,322,Pair every term with its gloss.,"Overriding↔Replace parent method|Polymorphism↔Many behaviours|Encapsulation↔Bundle data, methods|Name mangling↔Renamed private attribute",,,,Each term is paired with its plain-language meaning.
-324,25,match_pairs,exercise,322,Which meaning fits each term?,Decorator↔Wraps a function|Higher-order function↔Takes functions|Sort key↔Decides sort order|Virtual environment↔Isolated packages,,,,Each term is paired with its plain-language meaning.
-325,25,match_pairs,exercise,322,Connect the terms to what they mean.,requirements.txt↔Dependency list|Type hint↔Expected type note|Docstring↔Built-in documentation|PEP 8↔Style guide,,,,Each term is paired with its plain-language meaning.
+322,25,match_pairs,main,,🔗,"ZeroDivisionError↔Divided by zero|File I/O↔Reading, writing files|Constructor↔Runs on creation|Inheritance↔Reuse parent class",,,,Each term is paired with its plain-language meaning.
+323,25,match_pairs,exercise,322,🔗,"Overriding↔Replace parent method|Polymorphism↔Many behaviours|Encapsulation↔Bundle data, methods|Name mangling↔Renamed private attribute",,,,Each term is paired with its plain-language meaning.
+324,25,match_pairs,exercise,322,🔗,Decorator↔Wraps a function|Higher-order function↔Takes functions|Sort key↔Decides sort order|Virtual environment↔Isolated packages,,,,Each term is paired with its plain-language meaning.
+325,25,match_pairs,exercise,322,🔗,requirements.txt↔Dependency list|Type hint↔Expected type note|Docstring↔Built-in documentation|PEP 8↔Style guide,,,,Each term is paired with its plain-language meaning.
 326,1,multiple_choice,exam,,"What does this print?
 ```python
 x = 2
