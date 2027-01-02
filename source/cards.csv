@@ -69,7 +69,7 @@ else:
 27,4,multiple_choice,exercise,22,Which value is truthy?,`0`|`''`|`None`|`'False'`,3,,,"'False' is a non-empty string — even though it reads like the word ""false"", any non-empty string is truthy."
 28,4,multiple_choice,exercise,22,What comes right after value in a ternary?,if|then|when|where,0,,,The keyword if sits right after the value that's used when the condition is true.
 29,5,select_blank,main,,`for i in ___(5):` loops from 0 through 4.,`range`|`len`|`iter`|`enumerate`,0,,,"`range(5)` produces 0, 1, 2, 3, 4 — five numbers starting at 0, stopping before 5. While loops (while condition:) keep running until the condition goes false. break exits a loop immediately; continue skips the rest of the current iteration. A `for` loop's `else` clause runs only if the loop completes normally, without hitting a break."
-30,5,multiple_choice,exercise,29,"What does this print?
+30,5,multiple_choice,exercise,29,"What does this print, one line per value?
 ```python
 for i in range(3):
     print(i)
@@ -77,7 +77,7 @@ for i in range(3):
 31,5,true_false,exercise,29,A `while` loop runs until its condition becomes true.,,false,,,It runs while the condition is true and stops once it becomes false.
 32,5,select_blank,exercise,29,`if i == 2: ___` skips this iteration.,continue|break|pass|return,0,,,"continue jumps straight to the next iteration, skipping any code left in the current one."
 33,5,select_blank,exercise,29,`if i == 2: ___` exits the loop entirely.,break|continue|pass|return,0,,,"break stops the loop immediately, even if there were more items left to go through."
-34,5,multiple_choice,exercise,29,"What does this print?
+34,5,multiple_choice,exercise,29,"What does this print, one line per value?
 ```python
 for i in range(3):
     print(i)
@@ -92,7 +92,7 @@ else:
 nums = [3, 1, 2]
 nums.sort()
 print(nums)
-```","[1,2,3]|[3,1,2]|[3,2,1]|None",0,,,"`sort()` rearranges the list in place, from smallest to largest by default."
+```","[1, 2, 3]|[3, 1, 2]|[3, 2, 1]|None",0,,,"`sort()` rearranges the list in place, from smallest to largest by default."
 39,6,multiple_choice,exercise,36,"What does this print?
 ```python
 nums = [1, 2, 3]
@@ -220,7 +220,7 @@ def minmax(n):
 print(minmax([3, 1, 2]))
 ```","`(1, 3)`|`(3, 1)`|`[1, 3]`|`1, 3`",0,,,Returning two values separated by a comma automatically packs them into a tuple.
 77,12,multiple_choice,main,,Which short name gives Python's scope search order?,LEGB|GEBL|BLEG|LGEB,0,,,"Python checks each scope in that exact order until it finds the name — Local first, Built-in last. Assigning to a name inside a function makes it local by default; writing global x first tells Python that x refers to the outer, module-level variable instead. The LEGB rule is Local, Enclosing, Global, Built-in."
-78,12,multiple_choice,exercise,77,"What does this print?
+78,12,multiple_choice,exercise,77,"What does this print, one line per value?
 ```python
 x = 1
 
@@ -362,7 +362,7 @@ print(list(filter(lambda x: x > 1, [1, 2, 3])))
 ```python
 print(list(zip([1, 2], ['a', 'b'])))
 ```","`[(1, 'a'), (2, 'b')]`|`[(1, 2), ('a', 'b')]`|`[1, 2, 'a', 'b']`|`{(1, 'a'), (2, 'b')}`",0,,,`zip()` pairs up items from each iterable by position.
-139,21,multiple_choice,exercise,135,"What does this print?
+139,21,multiple_choice,exercise,135,"What does this print, one line per value?
 ```python
 for i, v in enumerate(['a', 'b']):
     print(i, v)
@@ -380,7 +380,7 @@ print(all([True, True, False]))
 ```python
 nums = [3, 1, 2]
 print(sorted(nums))
-```","[1,2,3]|[3,1,2]|[3,2,1]|None",0,,,`sorted()` returns a brand-new list in ascending order by default.
+```","[1, 2, 3]|[3, 1, 2]|[3, 2, 1]|None",0,,,`sorted()` returns a brand-new list in ascending order by default.
 144,22,multiple_choice,exercise,142,"What does this print?
 ```python
 print(sorted([3, 1, 2], reverse=True))
@@ -681,3 +681,1438 @@ with open('n.txt', 'w') as f:
 391,23,true_false,preview,390,"After activating a venv, `pip install` adds packages there.",,true,,,Yes. Activation puts the venv's tools first in the terminal.
 392,23,multiple_choice,exercise,390,Which bash command activates `.venv`?,`source .venv/bin/activate`|`python .venv`|`pip activate .venv`|`import .venv`,0,,,`source` runs the activation script in your current shell.
 393,23,true_false,exercise,390,Creating a venv also activates it in your terminal.,,false,,,Activation is a separate step.
+394,1,true_false,preview,395,Python code is run by an interpreter.,,true,,,The interpreter reads your source code and executes it.
+395,1,select_blank,main,,___ translates everything before running.,Interpreter|Debugger|Compiler|Editor,2,,,A compiler translates everything first. An interpreter works through the program as it runs.
+396,1,multiple_choice,exercise,395,What runs Python source code step by step?,Text editor|Interpreter|Linter|Compiler,1,,,"Python's interpreter first makes bytecode, then executes it."
+397,1,multiple_choice,exercise,395,What does CPython turn source code into first?,Machine code|Source code|Assembly text|Bytecode,3,,,"CPython compiles source to bytecode, then its virtual machine interprets that bytecode."
+398,1,select_blank,exercise,395,A runtime error appears when the line ___.,runs|saves|prints|indents,0,,,A runtime error appears only when execution reaches the faulty line.
+399,1,multiple_choice,exercise,395,A compiler reports syntax errors ___.,Before running|After running|Never|While printing,0,,,"It must translate the whole program first, so it finds them up front."
+400,1,true_false,preview,401,"Lexis, syntax and semantics describe a language.",,true,,,"Lexis is the words, syntax the arrangement rules, semantics the meaning."
+401,1,select_blank,main,,___ covers the allowed words.,Lexis|Syntax|Semantics|Logic,0,,,Lexis is the vocabulary: every word and symbol the language accepts.
+402,1,select_blank,exercise,401,___ covers how words are arranged.,Lexis|Semantics|Syntax|Spelling,2,,,Syntax rules say what order and punctuation are valid.
+403,1,select_blank,exercise,401,___ covers what code means.,Semantics|Lexis|Syntax|Indentation,0,,,Semantics is meaning. Code can be well formed yet meaningless.
+404,1,multiple_choice,exercise,401,A missing colon after `if` breaks:,Semantics|Syntax|Lexis|Indentation,1,,,"The words are valid, but they are arranged wrongly: a syntax error."
+405,1,multiple_choice,exercise,401,`7 / 'two'` is well formed but breaks:,Semantics|Syntax|Lexis|Indentation,0,,,"The line can be parsed, but dividing a number by text has no meaning."
+406,1,multiple_choice,exercise,401,The unknown symbol `$` breaks Python's:,Lexis|Semantics|Logic|Indentation,0,,,`$` is not part of Python's vocabulary of symbols.
+407,1,multiple_choice,exercise,401,Which error is `print('a'` missing `)`?,Semantic error|Lexical error|Type error|Syntax error,3,,,"The words are valid, but the arrangement is incomplete."
+408,1,true_false,preview,409,A Python keyword cannot be a variable name.,,true,,,Keywords such as `for` and `class` are reserved.
+409,1,select_blank,main,,___ is a valid variable name.,`2_total`|`total-2`|`class`|`total_2`,3,,,"An identifier uses letters, digits and underscores, cannot start with a digit, and cannot be a keyword."
+410,1,select_blank,exercise,409,`___` is a Python keyword.,`while`|`print`|`len`|`name`,0,,,"`while` is reserved. `print` and `len` are built-in names, not keywords."
+411,1,multiple_choice,exercise,409,Which name is not allowed?,`lives9`|`9lives`|`_lives`|`Lives`,1,,,A name cannot begin with a digit.
+412,1,multiple_choice,exercise,409,Are `age` and `Age` the same variable?,"No, different|Yes, identical|Only locally|Only globally",0,,,"Python is case-sensitive, so these are two different names."
+413,1,multiple_choice,exercise,409,What happens with `for = 3`?,`for` becomes 3|Nothing|NameError|SyntaxError,3,,,"A keyword cannot be assigned, so Python rejects the line before running it."
+414,1,true_false,preview,415,`3e2` means 3 times 10 squared.,,true,,,"The `e` stands for ""times ten to the power of""."
+415,1,multiple_choice,main,,What is the value of `3e2`?,`300.0`|`32.0`|`9.0`|`300`,0,,,"Scientific notation: `3e2` is 3 × 10², and a number written with `e` is always a float."
+416,1,multiple_choice,exercise,415,What is the value of `5e-2`?,`0.05`|`-10.0`|`500.0`|`3.0`,0,,,A negative exponent divides: 5 / 100 = 0.05.
+417,1,select_blank,exercise,415,`1e3` has the type ___.,int|float|str|bool,1,,,"Numbers written with `e` are floats, even when whole."
+418,1,true_false,preview,419,"`0b`, `0o` and `0x` mark binary, octal, hexadecimal.",,true,,,The prefix tells Python which base the digits use.
+419,1,select_blank,main,,The prefix ___ marks a hexadecimal number.,`0x`|`0b`|`0o`|`0h`,0,,,"`0x` is base 16, `0o` base 8 and `0b` base 2."
+420,1,multiple_choice,exercise,419,"What does this print?
+```python
+print(0b101)
+```",`101`|`3`|`6`|`5`,3,,,Binary 101 is 4 + 0 + 1.
+421,1,multiple_choice,exercise,419,"What does this print?
+```python
+print(0o10)
+```",`8`|`10`|`2`|`16`,0,,,Octal 10 is one eight and zero ones.
+422,1,multiple_choice,exercise,419,"What does this print?
+```python
+print(0x1F)
+```",`16`|`31`|`115`|`17`,1,,,Hex 1F is 1 × 16 plus 15.
+423,1,multiple_choice,exercise,419,"What does this print?
+```python
+print(0b11 + 0x10)
+```",`19`|`21`|`13`|`27`,0,,,Binary 11 is 3 and hex 10 is 16.
+424,1,multiple_choice,exercise,419,Which literal equals eight?,`0b10`|`0o10`|`0x10`|`10e0`,1,,,Octal 10 is 8. Binary 10 is 2 and hex 10 is 16.
+425,1,multiple_choice,exercise,419,"What does this print?
+```python
+print(0xA)
+```",`0xA`|`A`|`10`|`1010`,2,,,"`print()` shows integers in decimal, whatever base you typed."
+426,1,true_false,preview,427,`sep=` controls the text between printed values.,,true,,,"Without it, `print()` separates values with one space."
+427,1,select_blank,main,,"`print(1, 2, ___='-')` displays `1-2`.",`end`|`join`|`split`|`sep`,3,,,`sep` goes between the values.
+428,1,multiple_choice,exercise,427,"What does this print?
+```python
+print('a', 'b', 'c', sep='+')
+```",`a b c`|`a+b+c`|`+abc`|`a+b+c+`,1,,,"The separator appears only between values, never after the last."
+429,1,multiple_choice,exercise,427,"What does this print?
+```python
+print(4, 5, sep='')
+```","`45`|`4 5`|`9`|`4,5`",0,,,An empty separator glues the values together.
+430,1,true_false,preview,431,`end=` controls what `print()` writes last.,,true,,,By default it writes a newline.
+431,1,select_blank,main,,"`print('Hi', ___='!')` displays `Hi!`.",`sep`|`last`|`end`|`stop`,2,,,`end` replaces the usual newline.
+432,1,multiple_choice,exercise,431,"What does this print?
+```python
+print('a', end='')
+print('b')
+```","`a b`|`ab`|`a`, then `b`|`ba`",1,,,"With an empty `end`, the next print continues the same line."
+433,1,multiple_choice,exercise,431,"What does this print?
+```python
+print(1, 2, sep=':', end=';')
+print(3)
+```",`1:2;3`|`1:2:3`|`1 2;3`|`1:2;` then `3`,0,,,"`sep` sits between 1 and 2, and `end` follows 2."
+434,2,true_false,preview,435,`/` always gives a float.,,true,,,Even `6 / 2` gives `3.0`.
+435,2,multiple_choice,main,,What does `6 / 2` give?,`3`|`3.0`|`2`|`12`,1,,,"Arithmetic: `/` always gives a float, `*` binds before `+`, parentheses go first, and mixing int with float gives a float."
+436,2,multiple_choice,exercise,435,"What does this print?
+```python
+print(2 + 3 * 4)
+```",`20`|`24`|`14`|`9`,2,,,Multiplication binds before addition.
+437,2,multiple_choice,exercise,435,"What does this print?
+```python
+print((2 + 3) * 4)
+```",`20`|`14`|`24`|`9`,0,,,Parentheses are worked out first.
+438,2,multiple_choice,exercise,435,"What does this print?
+```python
+print(7 - 2.0)
+```",`5.0`|`5`|`4.0`|`9.0`,0,,,Mixing an int with a float gives a float.
+439,2,true_false,preview,440,`**` is evaluated from right to left.,,true,,,`2 ** 3 ** 2` means `2 ** (3 ** 2)`.
+440,2,multiple_choice,main,,What does `-3 ** 2` give?,`-9`|`9`|`-6`|`6`,0,,,"Operator binding: `**` binds tighter than the unary minus, so this is -(3 ** 2). Operators of equal priority run left to right."
+441,2,multiple_choice,exercise,440,"What does this print?
+```python
+print(2 ** 3 ** 2)
+```",`64`|`512`|`36`|`12`,1,,,The right power goes first: 2 ** 9.
+442,2,multiple_choice,exercise,440,"What does this print?
+```python
+print(17 // 5 * 2 % 4)
+```",`6`|`1`|`3`|`2`,3,,,"These share one priority and run left to right: 3, then 6, then 2."
+443,2,select_blank,exercise,440,The minus in `-x` is ___.,Binary|Bitwise|Boolean|Unary,3,,,It works on a single operand.
+444,2,multiple_choice,exercise,440,"What does this print?
+```python
+print((-3) ** 2)
+```",`-9`|`-6`|`9`|`6`,2,,,Parentheses make the minus apply before the power.
+445,3,true_false,preview,446,`x += 2` means `x = x + 2`.,,true,,,A shortcut operator updates a variable in place.
+446,3,multiple_choice,main,,What does `'ab' * 2` give?,`'ab2'`|`'aabb'`|TypeError|`'abab'`,3,,,String operators: `*` repeats and `+` joins. A shortcut operator such as `x += 2` updates `x`.
+447,3,multiple_choice,exercise,446,"What does this print?
+```python
+x = 5
+x *= 3
+x -= 1
+print(x)
+```",`10`|`15`|`9`|`14`,3,,,"5 becomes 15, then 14."
+448,3,multiple_choice,exercise,446,"What does this print?
+```python
+x = 2
+x *= 3 + 1
+print(x)
+```",`7`|`9`|`8`|`6`,2,,,The right side is worked out first: x = x * (3 + 1).
+449,3,multiple_choice,exercise,446,"What does this print?
+```python
+print('1' + '2')
+```",`3`|`1 2`|`12`|TypeError,2,,,Plus joins strings; it does not add their digits.
+450,3,multiple_choice,exercise,446,What does `'a' + 1` cause?,a1|An error|2|a,1,,,Python will not join text and a number.
+451,2,true_false,preview,452,Floats can carry tiny rounding errors.,,true,,,Many decimals have no exact binary form.
+452,2,multiple_choice,main,,What does `0.1 + 0.2 == 0.3` give?,`True`|`False`|`0.3`|Error,1,,,Float accuracy is limited: the sum is 0.30000000000000004. Use `round()` on the values before comparing.
+453,2,select_blank,exercise,452,___ rounds floats before you compare them.,`int()`|`round()`|`str()`|`len()`,1,,,Round both sides to a few decimals before comparing.
+454,2,multiple_choice,exercise,452,"What does this print?
+```python
+print(round(0.1 + 0.2, 1) == 0.3)
+```",`True`|`False`|`0.3`|`0.30000000000000004`,0,,,Rounding removes the tiny error.
+455,2,true_false,preview,456,"Bitwise `&`, `|`, `^` compare binary digits.",,true,,,"`&` needs both bits, `|` either, `^` exactly one."
+456,2,multiple_choice,main,,What does `6 & 3` give?,`7`|`5`|`2`|`9`,2,,,"Bitwise AND `&` needs both bits, OR `|` either bit, XOR `^` exactly one. Here 110 AND 011 gives 010."
+457,2,multiple_choice,exercise,456,"What does this print?
+```python
+print(6 | 3)
+```",`2`|`5`|`9`|`7`,3,,,OR keeps every bit that is 1 in either number.
+458,2,multiple_choice,exercise,456,"What does this print?
+```python
+print(6 ^ 3)
+```",`7`|`2`|`5`|`216`,2,,,XOR keeps bits that differ: 101.
+459,2,multiple_choice,exercise,456,"What does this print?
+```python
+print(12 & 10)
+```",`14`|`6`|`22`|`8`,3,,,1100 and 1010 share only the 8 bit.
+460,2,multiple_choice,exercise,456,"What does this print?
+```python
+print(5 ^ 5)
+```",`5`|`10`|`0`|`25`,2,,,No bit differs between a number and itself.
+461,2,multiple_choice,exercise,456,"What does this print?
+```python
+print(4 | 1)
+```",`5`|`4`|`1`|`0`,0,,,The bits 100 and 001 combine to 101.
+462,2,select_blank,exercise,456,"`^` is bitwise XOR, not ___.",`power`|`addition`|`division`|`subtraction`,0,,,Python writes powers as `**`.
+463,2,true_false,preview,464,`<<` and `>>` shift bits left or right.,,true,,,"Each left shift doubles; each right shift halves, rounding down."
+464,2,multiple_choice,main,,What does `1 << 3` give?,`3`|`6`|`4`|`8`,3,,,"Bit shifts move bits: `<<` doubles per step, `>>` halves. Bitwise NOT `~x` gives -x - 1."
+465,2,multiple_choice,exercise,464,"What does this print?
+```python
+print(20 >> 2)
+```",`10`|`5`|`80`|`18`,1,,,Two right shifts divide by 4.
+466,2,multiple_choice,exercise,464,"What does this print?
+```python
+print(~5)
+```",`-5`|`6`|`-6`|`4`,2,,,Bitwise NOT gives -x - 1.
+467,2,multiple_choice,exercise,464,"What does this print?
+```python
+print(7 >> 1)
+```",`4`|`3`|`14`|`3.5`,1,,,Shifting right halves and drops the remainder.
+468,2,multiple_choice,exercise,464,"What does this print?
+```python
+print(3 << 2)
+```",`6`|`9`|`1`|`12`,3,,,3 × 2 × 2 = 12.
+469,2,true_false,preview,470,Boolean priority: `not` flips a value before `or`.,,true,,,`or` needs only one true side.
+470,2,multiple_choice,main,,What does `not True or True` give?,`False`|`None`|Error|`True`,3,,,"`not` runs before `and`, and `and` before `or`."
+471,2,multiple_choice,exercise,470,"What does this print?
+```python
+print(True or False and False)
+```",`True`|`False`|`None`|`0`,0,,,"`and` runs first, leaving `True or False`."
+472,2,multiple_choice,exercise,470,"What does this print?
+```python
+print(not (True or False))
+```",`False`|`True`|`None`|Error,0,,,"The bracket is `True`, and `not` flips it."
+473,2,select_blank,exercise,470,"Between `and` and `or`, ___ runs first.",`or`|Left one|`and`|Right one,2,,,"Priority is `not`, then `and`, then `or`."
+474,2,multiple_choice,exercise,470,"What does this print?
+```python
+print(False or not False)
+```",`False`|`None`|`True`|Error,2,,,"`not False` is `True`, and one true side is enough for `or`."
+475,3,true_false,preview,476,A backslash starts an escape sequence.,,true,,,"It lets you put quotes, tabs or new lines inside strings."
+476,3,select_blank,main,,The escape ___ starts a new line.,`\t`|`\\`|`\n`|`/n`,2,,,"`\n` is the newline escape, `\t` a tab and `\\` a backslash."
+477,3,multiple_choice,exercise,476,"What does this print?
+```python
+print('It\'s')
+```",`It\'s`|`Its`|Error|`It's`,3,,,`\'` places a quote inside a single-quoted string.
+478,3,multiple_choice,exercise,476,"What does this print?
+```python
+print(""Say 'hi'"")
+```","`Say hi`|`""Say 'hi'""`|Error|`Say 'hi'`",3,,,The other kind of quote needs no escape.
+479,3,multiple_choice,exercise,476,"What does this print?
+```python
+print('a\\b')
+```",`a\b`|`a\\b`|`ab`|`a b`,0,,,Two backslashes print as one.
+480,3,multiple_choice,exercise,476,"What is `len('a\nb')`?
+```python
+print(len('a\nb'))
+```",`3`|`4`|`2`|`1`,0,,,The escape `\n` counts as a single character.
+481,3,true_false,preview,482,Triple quotes can span several lines.,,true,,,"`'''` or `""""""` starts and ends a multi-line string."
+482,3,multiple_choice,main,,"What does `s[0] = 'C'` cause?
+```python
+s = 'Map'
+s[0] = 'C'
+```",Cap|C|An error|Map,2,,,Immutability: a string cannot be changed. Build a new one from slices. Triple quotes make multi-line strings.
+483,3,multiple_choice,exercise,482,"What does this print?
+```python
+s = '''a
+b'''
+print(len(s))
+```",`2`|`4`|`5`|`3`,3,,,The line break inside triple quotes is one character.
+484,3,multiple_choice,exercise,482,"What does this print?
+```python
+s = 'pin'
+t = 'b' + s[1:]
+print(s, t)
+```",`pin bin`|`bin bin`|`pin pin`|Error,0,,,A slice builds a new string; the original never changes.
+485,3,select_blank,exercise,482,Triple quotes keep the line ___ you type.,`breaks`|`numbers`|`colors`|`names`,0,,,Every newline inside them becomes part of the string.
+486,3,multiple_choice,exercise,482,"What does this print?
+```python
+s = """"""x
+y""""""
+print(s[-1])
+```","`x`|`""`|`y`|Error",2,,,The last character is `y`; the quotes are not stored.
+487,3,true_false,preview,488,`in` checks whether text contains a part.,,true,,,It gives `True` or `False`.
+488,3,multiple_choice,main,,What does `'Python'[::-1]` give?,`Python`|`n`|Error|`nohtyP`,3,,,"A step of -1 walks backwards. `in` tests for a part of the text, and `len` counts every character."
+489,3,multiple_choice,exercise,488,"What does this print?
+```python
+print('th' in 'Python')
+```",`False`|`2`|`True`|`th`,2,,,`th` appears inside `Python`.
+490,3,multiple_choice,exercise,488,"What does this print?
+```python
+print('py' in 'Python')
+```",`True`|`0`|Error|`False`,3,,,The check is case-sensitive.
+491,3,multiple_choice,exercise,488,"What does this print?
+```python
+print(len('a b'))
+```",`2`|`4`|`3`|`1`,2,,,Spaces count as characters.
+492,3,multiple_choice,exercise,488,"What does this print?
+```python
+print('abcdef'[1::2])
+```",`bdf`|`ace`|`bcd`|`bf`,0,,,"Start at index 1, then take every second character."
+493,3,multiple_choice,exercise,488,"What does this print?
+```python
+print('abc'[-2:])
+```",`ab`|`cb`|`b`|`bc`,3,,,A start of -2 keeps the last two characters.
+494,3,multiple_choice,exercise,488,"What does this print?
+```python
+s = 'abc'
+print('b' not in s, len(s))
+```",`True 3`|`False 2`|`False 3`|`True 2`,2,,,"`b` is in `s`, and `s` has three characters."
+495,3,true_false,preview,496,`upper()` returns a copy in capital letters.,,true,,,The original text never changes.
+496,3,multiple_choice,main,,What does `'new york'.title()` give?,`New york`|`New York`|`NEW YORK`|`new York`,1,,,"`title()` capitalizes each word, `capitalize()` only the first, and `swapcase()` flips every letter."
+497,3,multiple_choice,exercise,496,"What does this print?
+```python
+print('pYTHON'.capitalize())
+```",`Python`|`PYTHON`|`PYthon`|`python`,0,,,"First letter up, all the rest down."
+498,3,multiple_choice,exercise,496,"What does this print?
+```python
+print('Hi'.swapcase())
+```",`HI`|`hi`|`Hi`|`hI`,3,,,Each letter flips its case.
+499,3,multiple_choice,exercise,496,"What does this print?
+```python
+s = 'go'
+s.upper()
+print(s)
+```",`go`|`GO`|`Go`|`None`,0,,,"The result was not saved, and `s` itself cannot change."
+500,3,multiple_choice,exercise,496,"What does this print?
+```python
+print('ab'.upper())
+```",`Ab`|`AB`|`ab`|`BA`,1,,,Every letter becomes a capital.
+501,3,true_false,preview,502,`join()` glues list items into one string.,,true,,,The string before the dot goes between items.
+502,3,multiple_choice,main,,"What does `'-'.join(['a', 'b'])` give?",`ab-`|`-ab`|`a-b`|`['a-b']`,2,,,"`join` puts the separator between items, `find` gives the first index or -1, and `replace` returns a changed copy."
+503,3,multiple_choice,exercise,502,"What does this print?
+```python
+print('banana'.find('na'))
+```",`3`|`2`|`4`|`True`,1,,,`find()` gives the index of the first match.
+504,3,multiple_choice,exercise,502,"What does this print?
+```python
+print('abc'.find('z'))
+```",`0`|`-1`|`None`|Error,1,,,"A missing piece gives -1, not an error."
+505,3,multiple_choice,exercise,502,"What does this print?
+```python
+print('aaa'.replace('a', 'b'))
+```",`baa`|`aaa`|`b`|`bbb`,3,,,`replace()` swaps every match by default.
+506,3,multiple_choice,exercise,502,"What does this print?
+```python
+print('+'.join('abc'))
+```",`+abc+`|`abc+`|`a b c`|`a+b+c`,3,,,"A string is a sequence of characters, so each one is joined."
+507,3,multiple_choice,exercise,502,"What does this print?
+```python
+s = 'pin'
+print(s.replace('p', 'b'), s)
+```",`bin bin`|`pin bin`|`bpin pin`|`bin pin`,3,,,`replace()` returns a new string; `s` is unchanged.
+508,3,multiple_choice,exercise,502,"What does this print?
+```python
+print('Hello'.find('l'))
+```",`2`|`3`|`1`|`-1`,0,,,Only the first match is reported.
+509,3,true_false,preview,510,`'{}'.format(5)` puts 5 into the slot.,,true,,,Each `{}` is filled in order.
+510,3,multiple_choice,main,,"What does `'{}-{}'.format(1, 2)` give?",`{}-{}`|`1-2`|`2-1`|`12`,1,,,`format` fills the braces in order; `lstrip` trims the left end and `rstrip` the right. f-strings and `%` also format.
+511,3,multiple_choice,exercise,510,"What does this print?
+```python
+print('xxhixx'.lstrip('x'))
+```",`xxhi`|`hi`|`xxhixx`|`hixx`,3,,,`lstrip()` trims only the left end.
+512,3,multiple_choice,exercise,510,"What does this print?
+```python
+print('xxhixx'.rstrip('x'))
+```",`hixx`|`hi`|`xxhixx`|`xxhi`,3,,,`rstrip()` trims only the right end.
+513,3,multiple_choice,exercise,510,"What does this print?
+```python
+print('%s is %d' % ('Al', 7))
+```",`%s is %d`|`Al is %d`|`Al is 7`|Error,2,,,The old `%` style fills `%s` with text and `%d` with a number.
+514,3,multiple_choice,exercise,510,"What does this print?
+```python
+n = 3
+print(f'{n * 2} hats')
+```",`3 hats`|`6 hats`|`{n * 2} hats`|`33 hats`,1,,,An f-string evaluates the expression inside the braces.
+515,4,true_false,preview,516,An `if` can sit inside another `if`.,,true,,,The inner test runs only when the outer one passes.
+516,4,multiple_choice,main,,"What does this print?
+```python
+x = 8
+if x > 5:
+    if x > 10:
+        print('A')
+    else:
+        print('B')
+```","`A`|Nothing|`A`, then `B`|`B`",3,,,"Nested if: the outer test passes and the inner fails. In elif order, only the first true branch runs."
+517,4,multiple_choice,exercise,516,"What does this print?
+```python
+x = 3
+if x > 5:
+    if x > 1:
+        print('A')
+else:
+    print('B')
+```",`A`|Nothing|`B`|`AB`,2,,,The `else` lines up with the outer `if`.
+518,4,multiple_choice,exercise,516,"What does this print?
+```python
+x = 20
+if x > 5:
+    print('big')
+elif x > 10:
+    print('huge')
+```","`huge`|`big`, then `huge`|Nothing|`big`",3,,,"Only the first true branch runs, so `huge` is unreachable."
+519,4,multiple_choice,exercise,516,"What does this print?
+```python
+x = 4
+if x > 0:
+    print('p', end='')
+if x % 2 == 0:
+    print('e', end='')
+```",`p`|`e`|`pe`|Nothing,2,,,Both separate `if` tests run.
+520,4,multiple_choice,exercise,516,Which `elif` can never run after `if n > 0:`?,`elif n == 0:`|`elif n < 0:`|`elif n != 1:`|`elif n > 5:`,3,,,Every number above 5 is already caught by `n > 0`.
+521,5,true_false,preview,522,"`range(2, 5)` gives 2, 3 and 4.",,true,,,It starts at 2 and stops before 5.
+522,5,multiple_choice,main,,"What is `list(range(2, 9, 3))`?","`[2, 5]`|`[2, 5, 8]`|`[3, 6, 9]`|`[2, 9, 3]`",1,,,"The three numbers are start, stop and step."
+523,5,multiple_choice,exercise,522,"What does this print?
+```python
+print(list(range(5, 0, -2)))
+```","`[5, 3, 1, -1]`|`[5, 3, 1]`|`[0, 2, 4]`|`[]`",1,,,A negative step counts down and stops before 0.
+524,5,multiple_choice,exercise,522,"What does this print?
+```python
+print(list(range(5, 2)))
+```","`[]`|`[5, 4, 3]`|`[2, 3, 4]`|`[5]`",0,,,"The default step is +1, so nothing lies between 5 and 2."
+525,5,multiple_choice,exercise,522,"What does this print?
+```python
+for ch in 'hi':
+    print(ch, end='.')
+```",`hi.`|`h.i.`|`h.i`|`.h.i`,1,,,A `for` loop visits each character in turn.
+526,5,true_false,preview,527,A `while` loop repeats while its test holds.,,true,,,The test is checked before every pass.
+527,5,multiple_choice,main,,"What does this print?
+```python
+n = 3
+while n > 0:
+    print(n, end='')
+    n -= 1
+```",`3210`|`321`|`210`|`123`,1,,,"A while loop stops when its test is false. If it never becomes false, it is an infinite loop unless `break` leaves it."
+528,5,select_blank,exercise,527,___ stops a `while True:` loop.,`pass`|`break`|`continue`|`else`,1,,,"Without `break`, a test that stays true loops forever."
+529,5,multiple_choice,exercise,527,"What does this print?
+```python
+i = 0
+while i < 10:
+    i += 4
+print(i)
+```",`10`|`12`|`8`|`4`,1,,,"`i` goes 4, 8, 12, and 12 fails the test."
+530,5,multiple_choice,exercise,527,"What is wrong with this loop?
+```python
+i = 1
+while i > 0:
+    i += 1
+    if i == 5:
+        break
+```","Nothing, it ends|It never ends|Syntax error|Runs zero times",0,,,"The test stays true, but `break` ends the loop at 5."
+531,5,select_blank,exercise,527,A loop whose test stays true is ___.,Nested|Empty|Skipped|Infinite,3,,,Forgetting to update the control variable is the usual cause.
+532,5,true_false,preview,533,`pass` does nothing at all.,,true,,,Use it where code is required but nothing should happen.
+533,5,select_blank,main,,`if x > 0: ___` is a valid empty branch.,`skip`|`pass`|`none`|`stop`,1,,,`pass` is the placeholder statement.
+534,5,multiple_choice,exercise,533,"What does this print?
+```python
+for i in range(3):
+    if i == 1:
+        pass
+    print(i, end='')
+```",`02`|`0`|`012`|`1`,2,,,"`pass` does not skip anything, unlike `continue`."
+535,5,multiple_choice,exercise,533,"What does this print?
+```python
+for i in range(3):
+    if i == 1:
+        continue
+    print(i, end='')
+```",`012`|`0`|`02`|`1`,2,,,`continue` jumps to the next item.
+536,5,true_false,preview,537,An inner loop restarts for every outer pass.,,true,,,Two loops of 3 and 2 run the body 6 times.
+537,5,multiple_choice,main,,"What does this print?
+```python
+for i in range(2):
+    for j in range(2):
+        print(i, j, sep='', end=' ')
+```",`00 01 10 11`|`00 11`|`01 10`|`00 10 01 11`,0,,,"In nested loops the inner loop runs fully for each outer pass, so `j` finishes before `i` changes."
+538,5,multiple_choice,exercise,537,"What does this print?
+```python
+c = 0
+for i in range(3):
+    for j in range(4):
+        c += 1
+print(c)
+```",`7`|`12`|`4`|`3`,1,,,The body runs 3 × 4 times.
+539,5,multiple_choice,exercise,537,"What does this print?
+```python
+for i in range(3):
+    for j in range(3):
+        if j == 1:
+            break
+        print(i, end='')
+```",`0`|`000111222`|`01`|`012`,3,,,`break` leaves only the inner loop.
+540,5,multiple_choice,exercise,537,"What does this print?
+```python
+for i in range(1, 4):
+    print('*' * i, end=' ')
+```",`*** ** *`|`*** *** ***`|`* ** ***`|`1 2 3`,2,,,`*` repeats the star `i` times.
+541,5,true_false,preview,542,A `while` loop may have an `else`.,,true,,,It runs when the test becomes false.
+542,5,multiple_choice,main,,"What does this print?
+```python
+n = 0
+while n < 2:
+    n += 1
+else:
+    print(n)
+```",`0`|`1`|`2`|Nothing,2,,,"The test failed at 2, so the `else` block ran."
+543,5,multiple_choice,exercise,542,"What does this print?
+```python
+n = 0
+while n < 5:
+    break
+else:
+    print('e')
+print(n)
+```","`e`, then `0`|`0`|`e`|`5`",1,,,`break` skips the loop's `else`.
+544,5,multiple_choice,exercise,542,"What does this print?
+```python
+while False:
+    print('a')
+else:
+    print('b')
+```","`b`|`a`|`a`, then `b`|Nothing",0,,,"The test is false at once, so only `else` runs."
+545,6,true_false,preview,546,`nums[-1]` is the last item.,,true,,,Negative indexes count from the end.
+546,6,multiple_choice,main,,"What does `[1, 2, 3, 4][::2]` give?","`[2, 4]`|`[1, 2]`|`[4, 3]`|`[1, 3]`",3,,,"List indexing starts at 0, negative indexes count from the end, and a step of 2 takes every second item."
+547,6,multiple_choice,exercise,546,"What does this print?
+```python
+a = [5, 6, 7]
+print(a[-2])
+```",`5`|`7`|Error|`6`,3,,,"-1 is 7, so -2 is 6."
+548,6,multiple_choice,exercise,546,"What does this print?
+```python
+a = ['x', 'y']
+print(a[::-1])
+```","`['x', 'y']`|`['y']`|`['x']`|`['y', 'x']`",3,,,A step of -1 reverses the copy.
+549,6,multiple_choice,exercise,546,"What does `[1, 2][5]` cause?",None|1|2|An error,3,,,An index past the end is an error.
+550,6,multiple_choice,exercise,546,"What does this print?
+```python
+print([1, 2, 3][1:10])
+```","IndexError|`[1, 2, 3]`|`[2]`|`[2, 3]`",3,,,A slice past the end is simply cut short.
+551,6,true_false,preview,552,`insert()` adds an item at a chosen position.,,true,,,The first number is the position.
+552,6,multiple_choice,main,,"What does this print?
+```python
+a = [1, 3]
+a.insert(1, 2)
+print(a)
+```","`[1, 2, 3]`|`[2, 1, 3]`|`[1, 3, 2]`|`[1, 1, 2]`",0,,,The new item goes before index 1.
+553,6,multiple_choice,exercise,552,"What does this print?
+```python
+print(['a', 'b', 'a'].index('a'))
+```",`2`|`1`|`True`|`0`,3,,,`index()` reports the first match only.
+554,6,multiple_choice,exercise,552,"What does this print?
+```python
+a = [1, 2]
+a.insert(0, 9)
+print(a)
+```","`[0, 9, 1]`|`[1, 9, 2]`|`[9, 2]`|`[9, 1, 2]`",3,,,Position 0 puts the item at the front.
+555,6,multiple_choice,exercise,552,"What does `[1, 2].index(5)` cause?",An error|-1|0|None,0,,,Asking for a missing value is an error.
+556,6,multiple_choice,exercise,552,"What does this print?
+```python
+a = [1]
+a.append([2, 3])
+print(len(a))
+```",`3`|`2`|`1`|`4`,1,,,`append()` adds the whole list as one item.
+557,6,true_false,preview,558,`del a[0]` deletes the first item.,,true,,,`del` removes by position.
+558,6,select_blank,main,,`a.___(3)` deletes the first value 3.,`remove`|`pop`|`del`|`cut`,0,,,`remove()` takes a value; `pop()` and `del` use a position.
+559,6,multiple_choice,exercise,558,"What does this print?
+```python
+a = [1, 2, 3]
+del a[0]
+print(a)
+```","`[1, 2]`|`[2, 3]`|`[1, 3]`|`[0, 2, 3]`",1,,,The item at index 0 is gone.
+560,6,multiple_choice,exercise,558,"What does this print?
+```python
+a = [4, 5, 4]
+a.remove(4)
+print(a)
+```","`[5]`|`[4, 5]`|`[4, 4]`|`[5, 4]`",3,,,Only the first 4 is removed.
+561,6,multiple_choice,exercise,558,"What does this print?
+```python
+a = [1, 2, 3]
+print(a.pop(0), a)
+```","`3 [1, 2]`|`1 [2, 3]`|`0 [1, 2, 3]`|`[2, 3] 1`",1,,,`pop(0)` removes and returns the first item.
+562,6,multiple_choice,exercise,558,"What does this print?
+```python
+a = [1, 2, 3, 4]
+del a[1:3]
+print(a)
+```","`[1, 4]`|`[2, 3]`|`[1, 3, 4]`|`[1]`",0,,,`del` can remove a whole slice.
+563,6,true_false,preview,564,`in` tests whether a list holds a value.,,true,,,It gives `True` or `False`.
+564,6,multiple_choice,main,,"What does `3 not in [1, 2]` give?",`False`|`3`|`True`|Error,2,,,"3 is missing, so `not in` is true."
+565,6,multiple_choice,exercise,564,"What does this print?
+```python
+print(2 in [1, 2, 3])
+```",`True`|`False`|`1`|`2`,0,,,The list contains 2.
+566,6,multiple_choice,exercise,564,"What does this print?
+```python
+print('a' in ['ab', 'c'])
+```",`False`|`True`|`0`|Error,0,,,"A list is searched item by item, not inside each item."
+567,6,multiple_choice,exercise,564,"What does this print?
+```python
+t = 0
+for n in [2, 4, 6]:
+    t += n
+print(t)
+```",`12`|`6`|`246`|`0`,0,,,"Start a total at 0, then add each item."
+568,6,multiple_choice,exercise,564,"What does this print?
+```python
+print(5 not in [5, 6])
+```",`True`|`False`|`5`|Error,1,,,"5 is in the list, so `not in` is false."
+569,6,true_false,preview,570,`b = a` gives one list two names.,,true,,,No copy is made.
+570,6,select_blank,main,,___ makes a separate copy of `a`.,`a[:]`|`a`|`b = a`|`a.sort()`,0,,,A full slice makes a copy. Plain `b = a` is aliasing: two names for one list.
+571,6,multiple_choice,exercise,570,"What does this print?
+```python
+a = [1]
+b = a
+b.append(2)
+print(a)
+```","`[1]`|`[2]`|`[1, 2]`|Error",2,,,`a` and `b` are the same list.
+572,6,multiple_choice,exercise,570,"What does this print?
+```python
+a = [1]
+b = a[:]
+b.append(2)
+print(a)
+```","`[1]`|`[1, 2]`|`[2]`|`[]`",0,,,Changing the copy leaves the original alone.
+573,6,multiple_choice,exercise,570,"What does this print?
+```python
+a = [[1], 2]
+b = a[:]
+b[0].append(9)
+print(a)
+```","`[[1, 9], 2]`|`[[1], 2]`|`[[1], 2, 9]`|Error",0,,,A slice copies only the outer list; inner lists are shared.
+574,6,multiple_choice,exercise,570,"What does this print?
+```python
+x = ['a']
+y = x
+x = ['b']
+print(y)
+```","`['b']`|`['a']`|`['a', 'b']`|`[]`",1,,,Giving `x` a new list leaves the list `y` refers to unchanged.
+575,6,true_false,preview,576,A list can hold other lists.,,true,,,"Lists of lists make tables, called matrices."
+576,6,multiple_choice,main,,"What is `m[1][0]` here?
+```python
+m = [[1, 2], [3, 4]]
+print(m[1][0])
+```",`2`|`1`|`4`|`3`,3,,,"A matrix is a list of rows, indexed as row then column. A cube adds a third level and a third index."
+577,6,multiple_choice,exercise,576,"What does this print?
+```python
+m = [[0] * 2 for i in range(2)]
+m[0][0] = 5
+print(m)
+```","`[[5, 0], [5, 0]]`|`[[5, 0], [0, 0]]`|`[[5, 5], [0, 0]]`|`[5, 0]`",1,,,The comprehension builds two separate rows.
+578,6,multiple_choice,exercise,576,"What does this print?
+```python
+c = [[[1, 2]], [[3, 4]]]
+print(c[1][0][1])
+```",`3`|`2`|`4`|`1`,2,,,"Three indexes reach into a three-level list, often called a cube."
+579,6,multiple_choice,exercise,576,"What does this print?
+```python
+m = [[1, 2], [3, 4], [5, 6]]
+print(len(m), len(m[0]))
+```",`2 3`|`6 6`|`3 2`|`3 3`,2,,,"Three rows, each with two columns."
+580,6,multiple_choice,exercise,576,"What does this print?
+```python
+m = [[1, 2], [3, 4]]
+m[0][1] = 9
+print(m[0])
+```","`[9, 2]`|`[1, 2]`|`[1, 9]`|`[3, 4]`",2,,,"Row 0, column 1 was replaced."
+581,7,true_false,preview,582,"`(5,)` is a tuple with one item.",,true,,,The comma makes the tuple.
+582,7,select_blank,main,,___ is a one-item tuple.,"`(5)`|`[5]`|`{5}`|`(5,)`",3,,,"A one-item tuple needs a comma: `(5,)`. A nested tuple holds tuples or lists, reached with two indexes."
+583,7,multiple_choice,exercise,582,"What does this print?
+```python
+t = (1, 2, 3)
+print(t[-1], t[:2])
+```","`3 (1, 2)`|`1 (2, 3)`|`3 [1, 2]`|Error",0,,,Tuples are indexed and sliced like lists.
+584,7,multiple_choice,exercise,582,"What does this print?
+```python
+t = (1, [2, 3])
+t[1].append(4)
+print(t)
+```","`(1, [2, 3, 4])`|`(1, [2, 3])`|TypeError|`(1, 2, 3, 4)`",0,,,"The tuple keeps the same list, and that list can change."
+585,7,multiple_choice,exercise,582,"What does this print?
+```python
+print(type((5)))
+```",`<class 'tuple'>`|`<class 'list'>`|`<class 'set'>`|`<class 'int'>`,3,,,Parentheses alone do not create a tuple.
+586,7,multiple_choice,exercise,582,"What does this print?
+```python
+t = ((1, 2), (3, 4))
+print(t[1][0])
+```",`2`|`4`|`1`|`3`,3,,,The second inner tuple starts with 3.
+587,7,multiple_choice,exercise,582,"What does this print?
+```python
+print((1, 2) + (3,))
+```","`(4, 5)`|`(1, 2, (3,))`|Error|`(1, 2, 3)`",3,,,"Plus builds a new, longer tuple."
+588,7,true_false,preview,589,`set()` creates an empty set.,,true,,,`{}` creates an empty dict instead.
+589,7,select_blank,main,,`s.___(4)` puts 4 into set `s`.,`append`|`insert`|`push`|`add`,3,,,"An empty set is `set()`. Use `add` to insert, `discard` to remove quietly and `remove` to remove strictly."
+590,7,select_blank,exercise,589,`{}` creates an ___.,Empty set|Empty list|Empty dict|Empty tuple,2,,,Use `set()` for an empty set.
+591,7,multiple_choice,exercise,589,"What does this print?
+```python
+s = {1, 2}
+s.discard(5)
+print(len(s))
+```",`2`|`1`|`3`|KeyError,0,,,`discard()` ignores a missing value.
+592,7,multiple_choice,exercise,589,What does `{1}.remove(2)` cause?,Nothing|An error|`None`|`{1}`,1,,,`remove()` insists that the value exists.
+593,7,multiple_choice,exercise,589,"What does `{1, 2}[0]` cause?",TypeError|`1`|IndexError|KeyError,0,,,"Sets have no positions, so they cannot be indexed."
+594,7,multiple_choice,exercise,589,"What does this print?
+```python
+s = set()
+s.add(3)
+s.add(3)
+print(3 in s, len(s))
+```",`True 2`|`False 1`|`True 1`|`3 2`,2,,,"A set keeps each value once, and `in` tests membership."
+595,7,multiple_choice,exercise,589,"What does this print?
+```python
+s = {1, 2}
+s.remove(1)
+print(1 not in s)
+```",`False`|KeyError|`True`|`1`,2,,,"`remove()` took 1 out, so it is no longer a member."
+596,8,true_false,preview,597,Assigning to a new key adds it.,,true,,,Assigning to an existing key replaces its value.
+597,8,multiple_choice,main,,"What does this print?
+```python
+d = {'a': 1}
+d['b'] = 2
+d['a'] = 3
+print(d)
+```","`{'a': 1, 'b': 2}`|`{'b': 2, 'a': 3}`|`{'a': 1, 'a': 3}`|`{'a': 3, 'b': 2}`",3,,,Add key: assigning a new one. Delete key: `del d[key]`. A repeated key keeps its place and takes the new value.
+598,8,multiple_choice,exercise,597,"What does this print?
+```python
+d = {'a': 1, 'b': 2}
+del d['a']
+print(d)
+```","`{'a': 1}`|`{'b': 2}`|`{'a': None, 'b': 2}`|Error",1,,,`del` removes the whole key-value pair.
+599,8,multiple_choice,exercise,597,"What does this print?
+```python
+d = {'a': 1}
+print(d.pop('a'), d)
+```",`1 {}`|`a {}`|`1 {'a': 1}`|`{} 1`,0,,,`pop()` returns the value and removes the pair.
+600,8,multiple_choice,exercise,597,What does `{'a': 1}['z']` cause?,`None`|KeyError|IndexError|`0`,1,,,Reading a missing key is an error.
+601,8,multiple_choice,exercise,597,"What does this print?
+```python
+d = {}
+d[1] = 'x'
+d[1] = 'y'
+print(len(d), d[1])
+```",`2 y`|`1 x`|`1 y`|`2 x`,2,,,The second assignment replaced the value.
+602,8,true_false,preview,603,`'a' in d` checks the keys of `d`.,,true,,,Values are not searched.
+603,8,select_blank,main,,`list(d.___())` collects only the values.,`keys`|`values`|`items`|`get`,1,,,"`keys()` gives keys, `values()` values, `items()` pairs."
+604,8,multiple_choice,exercise,603,"What does this print?
+```python
+d = {'x': 'y'}
+print('y' in d)
+```",`False`|`True`|`'x'`|Error,0,,,"`in` looks at keys, and `'y'` is a value."
+605,8,multiple_choice,exercise,603,"What does this print?
+```python
+d = {'a': 2, 'b': 3}
+print(sum(d.values()))
+```",`2`|`ab`|`5`|`23`,2,,,The values 2 and 3 are added.
+606,8,multiple_choice,exercise,603,"What does this print?
+```python
+for k in {'a': 1, 'b': 2}:
+    print(k, end='')
+```",`ab`|`12`|`a1b2`|Error,0,,,Looping over a dictionary visits its keys.
+607,8,multiple_choice,exercise,603,"What does this print?
+```python
+print('k' not in {'k': 0})
+```",`True`|`0`|`False`|KeyError,2,,,"`k` is a key, whatever its value."
+608,10,true_false,preview,609,A parameter receives the argument you pass.,,true,,,"A parameter is in the definition, an argument in the call."
+609,10,select_blank,main,,"In `f(5)`, the 5 is called: ___.",Parameter|Return value|Argument|Keyword,2,,,"A parameter is in the definition, an argument is in the call, and a function without a returned value gives None."
+610,10,select_blank,exercise,609,"In `def f(x):`, `x` is called: ___.",Argument|Parameter|Module|Literal,1,,,The name in the definition is a parameter.
+611,10,multiple_choice,exercise,609,"What does this print?
+```python
+def f(x):
+    print(x)
+r = f(1)
+print(r)
+```","`1`, then `1`|`None`|`1`, then `None`|`1`",2,,,"The function prints but returns nothing, so `r` is `None`."
+612,10,multiple_choice,exercise,609,"What does this print?
+```python
+def f():
+    return
+    print('a')
+print(f())
+```","`a`|`None`|`a`, then `None`|Error",1,,,"`return` ends the call at once, and a bare one gives `None`."
+613,10,select_blank,exercise,609,___ stands for no result.,`0`|`''`|`None`|`False`,2,,,`None` is Python's object for the absence of a value.
+614,10,multiple_choice,exercise,609,"What does `f(1)` cause when `def f(a, b):`?",`None`|TypeError|NameError|ValueError,1,,,A required argument is missing.
+615,10,multiple_choice,exercise,609,"How many values does `f(1, b=2)` pass?",One|Two|Zero|Three,1,,,One is passed by position and one by name.
+616,10,true_false,preview,617,A recursive function calls itself.,,true,,,It needs a base case to stop.
+617,10,multiple_choice,main,,"What does this print?
+```python
+def f(n):
+    if n <= 1:
+        return 1
+    return n * f(n - 1)
+print(f(4))
+```",`10`|`24`|`4`|`12`,1,,,"Recursion: the function calls itself until a base case, here 4 × 3 × 2 × 1."
+618,10,select_blank,exercise,617,Recursion stops at the: ___.,`pass`|Indentation|A comment|Base case,3,,,The base case returns without another call.
+619,10,multiple_choice,exercise,617,"What does this print?
+```python
+def s(n):
+    if n == 0:
+        return 0
+    return n + s(n - 1)
+print(s(3))
+```",`3`|`6`|`5`|`0`,1,,,3 + 2 + 1 + 0.
+620,10,select_blank,exercise,617,Endless recursion raises ___.,IndexError|RecursionError|ZeroDivisionError|KeyError,1,,,Python limits how deep calls can go.
+621,10,true_false,preview,622,`yield` turns a function into a generator.,,true,,,The generator produces values one at a time.
+622,10,select_blank,main,,`def g(): ___ 1` makes `g` a generator.,`return`|`print`|`raise`|`yield`,3,,,`yield` pauses the function and resumes it later.
+623,10,multiple_choice,exercise,622,"What does this print?
+```python
+def g():
+    yield 1
+    yield 2
+print(list(g()))
+```","`[1]`|`1 2`|`[1, 2]`|`[2]`",2,,,`list()` asks for every value in turn.
+624,10,multiple_choice,exercise,622,"What does this print?
+```python
+def g():
+    for i in range(3):
+        yield i * 2
+for v in g():
+    print(v, end='')
+```",`024`|`012`|`6`|`0`,0,,,Each loop pass receives the next yielded value.
+625,10,multiple_choice,exercise,622,"What does this print?
+```python
+def g():
+    yield 5
+print(next(g()))
+```",`5`|`[5]`|`None`|`g`,0,,,`next()` fetches one value from a generator.
+626,11,true_false,preview,627,A positional argument comes before a keyword argument.,,true,,,"`f(1, b=2)` is valid."
+627,11,multiple_choice,main,,Which call is a syntax error?,"`f(1, b=2)`|`f(a=1, b=2)`|`f(a=1, 2)`|`f(1, 2)`",2,,,"Argument order: positional values come first, then keyword ones; defaults, `*args` and `**kwargs` follow in the definition."
+628,11,multiple_choice,exercise,627,"What does this print?
+```python
+def f(a, b=2, *c, **d):
+    return a, b, c, d
+print(f(1, 3, 4, x=5))
+```","`(1, 2, (3, 4), {'x': 5})`|`(1, 3, 4, 5)`|Error|`(1, 3, (4,), {'x': 5})`",3,,,"Fill `a`, then `b`; extras go to the tuple and the dictionary."
+629,11,multiple_choice,exercise,627,"What does `f(1, a=2)` cause when `def f(a):`?",`1`|`2`|TypeError|NameError,2,,,`a` would receive two values.
+630,11,multiple_choice,exercise,627,"What does this print?
+```python
+def f(a, b):
+    return a - b
+print(f(b=1, a=5))
+```",`-4`|`4`|`6`|Error,1,,,"A keyword argument matches by name, not order."
+631,12,true_false,preview,632,A local name can hide a global name.,,true,,,This is called shadowing.
+632,12,multiple_choice,main,,"What does this print?
+```python
+x = 1
+def f(x):
+    x += 1
+    return x
+print(f(5), x)
+```",`2 1`|`6 6`|`6 1`|`2 2`,2,,,The parameter `x` is separate from the global `x`.
+633,12,multiple_choice,exercise,632,"What does this cause?
+```python
+def f():
+    y = 1
+f()
+print(y)
+```",1|None|0|An error,3,,,A local name does not exist outside its function.
+634,12,multiple_choice,exercise,632,"What error does this cause?
+```python
+n = 1
+def f():
+    n += 1
+f()
+```",None at all|TypeError|UnboundLocalError|KeyError,2,,,"Assigning makes `n` local, and it has no value yet."
+635,12,multiple_choice,exercise,632,Why avoid many global variables?,Slower typing|No loops|Hidden changes|Less memory,2,,,"Any function may change them, so bugs are hard to trace."
+636,13,true_false,preview,637,`import math` gives access to `math.sqrt()`.,,true,,,"Use the module name, a dot, then the function."
+637,13,multiple_choice,main,,What does `math.ceil(2.1)` give?,`3`|`2`|`2.0`|`2.1`,0,,,"`ceil()` rounds up, `floor()` down, `trunc()` toward zero."
+638,13,multiple_choice,exercise,637,"What does this print?
+```python
+import math
+print(math.sqrt(16))
+```",`4`|`4.0`|`8.0`|`256`,1,,,`sqrt()` always returns a float.
+639,13,multiple_choice,exercise,637,"What does this print?
+```python
+import math
+print(math.floor(-2.5), math.trunc(-2.5))
+```",`-3 -2`|`-2 -3`|`-2 -2`|`-3 -3`,0,,,Floor goes down; trunc just drops the fraction.
+640,13,multiple_choice,exercise,637,"What does this print?
+```python
+import math
+print(math.ceil(-2.5))
+```",`-3`|`-2`|`2`|`-2.5`,1,,,Rounding up from -2.5 gives -2.
+641,13,true_false,preview,642,The same seed repeats the same random numbers.,,true,,,Pseudorandom numbers follow a fixed recipe.
+642,13,multiple_choice,main,,`random.random()` returns a float:,`1 <= x <= 10`|`0 < x <= 1`|`x >= 1`|`0 <= x < 1`,3,,,"The random module's `random()` can return 0.0 but is always below 1.0. It also has `choice`, `sample` and `seed`."
+643,13,select_blank,exercise,642,`random.___(5)` makes results repeatable.,`choice`|`seed`|`sample`|`start`,1,,,`seed()` fixes the starting point.
+644,13,select_blank,exercise,642,___ picks one item from a list.,`random.sample()`|`random.seed()`|`random.choice()`|`random.random()`,2,,,`choice()` returns a single element.
+645,13,select_blank,exercise,642,___ picks several different positions.,`random.choice()`|`random.sample()`|`random.seed()`|`random.random()`,1,,,"`sample(seq, k)` returns a list of `k` picks without reuse."
+646,13,multiple_choice,exercise,642,"What does this print?
+```python
+import random
+print(len(random.sample([1, 2, 3, 4], 2)))
+```",`1`|`4`|`8`|`2`,3,,,The second argument is how many to pick.
+647,14,true_false,preview,648,`str(5)` turns the number into text.,,true,,,Text can then be joined with `+`.
+648,14,select_blank,main,,`'Age ' + ___(7)` builds a string.,`str`|`int`|`float`|`bool`,0,,,str conversion turns a number into text so it can be joined; `int` drops a fraction and `bool` tests truth.
+649,14,multiple_choice,exercise,648,"What does this print?
+```python
+print(str(1) + str(2))
+```",`3`|`1 2`|Error|`12`,3,,,Both numbers became text first.
+650,14,multiple_choice,exercise,648,"What does this print?
+```python
+print(int(3.9))
+```",`4`|`3.9`|`3`|Error,2,,,`int()` drops the fraction; it does not round.
+651,14,multiple_choice,exercise,648,"What does this print?
+```python
+print(bool(''), bool('0'))
+```",`False True`|`True False`|`False False`|`True True`,0,,,Only the empty string is falsy.
+652,15,true_false,preview,653,Each runtime problem has its own exception type.,,true,,,The name tells you what went wrong.
+653,15,select_blank,main,,Using an undefined name raises ___.,NameError|TypeError|KeyError|ValueError,0,,,"Common errors: NameError for an unknown name, TypeError for a wrong type, ValueError for a bad value, IndexError for a position."
+654,15,select_blank,exercise,653,`len(5)` raises ___.,ValueError|NameError|IndexError|TypeError,3,,,"An int has no length, so the type is wrong."
+655,15,select_blank,exercise,653,`int('abc')` raises ___.,TypeError|ValueError|NameError|KeyError,1,,,"The type is fine, but the text is not a number."
+656,15,select_blank,exercise,653,`[][0]` raises ___.,KeyError|ValueError|TypeError|IndexError,3,,,The list has no position 0.
+657,15,multiple_choice,exercise,653,An exception that nobody handles:,Is ignored|Stops execution|Restarts it|Returns zero,1,,,Normal flow is interrupted and Python shows a traceback.
+658,15,true_false,preview,659,`BaseException` is the root of all exceptions.,,true,,,`Exception` is one of its branches.
+659,15,select_blank,main,,___ is the root exception class.,`Exception`|`ArithmeticError`|`SystemExit`|`BaseException`,3,,,"BaseException is the root. Exception, SystemExit and KeyboardInterrupt are its direct branches."
+660,15,select_blank,exercise,659,Pressing Ctrl+C raises ___.,`SystemExit`|`ValueError`|`KeyboardInterrupt`|`NameError`,2,,,The key press interrupts the program.
+661,15,select_blank,exercise,659,`sys.exit()` raises ___.,`SystemExit`|`KeyboardInterrupt`|`Exception`|`KeyError`,0,,,Exiting works through an exception.
+662,15,multiple_choice,exercise,659,Is `SystemExit` a subclass of `Exception`?,"Yes, child|Yes, grandchild|Same class|No, sibling",3,,,It sits directly under BaseException.
+663,15,select_blank,exercise,659,`except Exception:` misses ___.,`ValueError`|`KeyError`|`TypeError`|`KeyboardInterrupt`,3,,,KeyboardInterrupt is outside the Exception branch.
+664,15,multiple_choice,exercise,659,"What does this print?
+```python
+print(issubclass(ValueError, Exception))
+```",`False`|`None`|Error|`True`,3,,,ValueError is one of the ordinary exceptions.
+665,15,multiple_choice,exercise,659,"What does this print?
+```python
+print(issubclass(Exception, BaseException))
+```",`True`|`False`|`None`|Error,0,,,Exception inherits from BaseException.
+666,15,multiple_choice,exercise,659,Which catches the most?,`except Exception:`|`except BaseException:`|`except ValueError:`|`except KeyError:`,1,,,The root class matches every exception.
+667,15,multiple_choice,exercise,659,`ValueError` is a subclass of:,`SystemExit`|`Exception`|`KeyboardInterrupt`|`LookupError`,1,,,Ordinary errors sit under Exception.
+668,15,true_false,preview,669,`LookupError` covers `IndexError` and `KeyError`.,,true,,,A parent class catches its children.
+669,15,select_blank,main,,`ZeroDivisionError` is a child of ___.,`LookupError`|`ArithmeticError`|`ValueError`|`TypeError`,1,,,Division by zero is an arithmetic problem.
+670,15,multiple_choice,exercise,669,"What does this print?
+```python
+try:
+    {}['a']
+except LookupError:
+    print('L')
+```",`L`|KeyError|Nothing|`a`,0,,,KeyError is a child of LookupError.
+671,15,multiple_choice,exercise,669,"What does this print?
+```python
+try:
+    1 % 0
+except ArithmeticError:
+    print('A')
+```",ZeroDivisionError|`A`|`0`|Nothing,1,,,ZeroDivisionError is caught by its parent.
+672,15,select_blank,exercise,669,`IndexError` is a child of ___.,`ArithmeticError`|`ValueError`|`NameError`|`LookupError`,3,,,Looking up a bad position is a lookup error.
+673,15,multiple_choice,exercise,669,A general parent like `ArithmeticError` is:,Custom exception|Abstract exception|Warning class|Syntax error,1,,,It groups errors; code normally raises a more exact child.
+674,15,true_false,preview,675,Python uses the first matching `except`.,,true,,,Later branches are skipped.
+675,15,select_blank,main,,Put ___ after the specific branches.,`except KeyError:`|`except IndexError:`|`except ValueError:`|`except Exception:`,3,,,"Except order matters: the first match wins, so a broad class such as Exception goes last."
+676,15,multiple_choice,exercise,675,"What does this print?
+```python
+try:
+    [1][3]
+except Exception:
+    print('E')
+except IndexError:
+    print('I')
+```","`I`|`E`, then `I`|`E`|Error",2,,,The broad branch matches first.
+677,15,multiple_choice,exercise,675,"What does this print?
+```python
+try:
+    int('x')
+except (TypeError, ValueError):
+    print('bad')
+```",ValueError|`bad`|Nothing|`x`,1,,,One branch can list several types in parentheses.
+678,15,multiple_choice,exercise,675,A bare `except:` must be:,First|Last|Alone|Inside `else`,1,,,Python rejects a bare `except` placed before others.
+679,15,multiple_choice,exercise,675,"What does this print?
+```python
+try:
+    x = 1 / 0
+except ValueError:
+    print('v')
+except ZeroDivisionError:
+    print('z')
+```","`z`|`v`|`v`, then `z`|Nothing",0,,,Only the matching branch runs.
+680,15,true_false,preview,681,An unhandled exception moves up to the caller.,,true,,,This is called propagation.
+681,15,multiple_choice,main,,"What does this print?
+```python
+def f():
+    return 1 / 0
+try:
+    f()
+except ZeroDivisionError:
+    print('caught')
+```",`caught`|Error|`None`|Nothing,0,,,Propagation: the error leaves the function and the caller handles it. Leaving it to the caller is called delegating.
+682,15,multiple_choice,exercise,681,"What does this print?
+```python
+def f():
+    try:
+        int('x')
+    except ValueError:
+        print('in', end=' ')
+        raise
+try:
+    f()
+except ValueError:
+    print('out')
+```",`in out`|`in`|`out`|`out in`,0,,,A bare `raise` passes the same exception on.
+683,15,multiple_choice,exercise,681,"What does this print?
+```python
+def a():
+    raise KeyError
+def b():
+    a()
+try:
+    b()
+except KeyError:
+    print('K')
+```",KeyError|`K`|Nothing|`None`,1,,,The exception travels through both functions.
+684,15,select_blank,exercise,681,Letting the caller handle an error is ___.,Shadowing|Recursion|Slicing|Delegating,3,,,The function delegates the job to the code that called it.
+685,15,multiple_choice,exercise,681,"What does this print?
+```python
+def f():
+    raise ValueError
+    print('a')
+try:
+    f()
+    print('b')
+except ValueError:
+    print('c')
+```","`a`, then `c`|`c`|`b`|`b`, then `c`",1,,,Execution jumps straight to the handler.
+686,16,true_false,preview,687,Reading a missing file raises an error.,,true,,,The error is `FileNotFoundError`.
+687,16,select_blank,main,,Reading a missing file raises ___.,`KeyError`|`FileNotFoundError`|`NameError`|`ValueError`,1,,,"File errors: read mode needs an existing file, while write and append modes create it."
+688,16,select_blank,exercise,687,The mode ___ creates a missing file.,`'w'`|`'r'`|`'r+'`|`'rb'`,0,,,Write and append modes create it.
+689,16,multiple_choice,exercise,687,Writing to a file opened with `'r'`:,Works|Appends|Fails|Erases,2,,,Read mode does not allow writing.
+690,16,select_blank,exercise,687,`open()` uses mode ___ by default.,`'w'`|`'r'`|`'a'`|`'x'`,1,,,"Without a mode, the file opens for reading text."
+691,16,true_false,preview,692,A CSV file stores one row per line.,,true,,,Commas separate the values in a row.
+692,16,multiple_choice,main,,`csv.reader()` gives each row as:,One string|Dictionary|String list|Number tuple,2,,,Every value arrives as text.
+693,16,select_blank,exercise,692,"`w.___(['a', 1])` writes one CSV row.",`write`|`writerow`|`append`|`addrow`,1,,,A writer object has `writerow()`.
+694,16,multiple_choice,exercise,692,"What does this print?
+```python
+import csv
+print(next(csv.reader(['a,1'])))
+```","`['a', 1]`|`a,1`|`['a', '1']`|`('a', '1')`",2,,,The number stays a string until you convert it.
+695,16,select_blank,exercise,692,___ loads the CSV tools.,`import table`|`from file import csv`|`import csv`|`open csv`,2,,,`csv` is part of the standard library.
+696,1,true_false,preview,697,An expression produces a value.,,true,,,A statement is an instruction; an expression gives back a value.
+697,1,multiple_choice,main,,Which one is an expression?,`x = 5`|`pass`|`del x`|`2 + 3`,3,,,An expression produces a value. Each other line is a statement that performs an action.
+698,1,select_blank,exercise,697,One statement example is ___.,`x + 5`|`x = 5`|`5 > 2`|`'hi'`,1,,,"An assignment performs an action, so it is a statement."
+699,1,select_blank,exercise,697,An expression always produces a ___.,value|comment|keyword|module,0,,,That value can be printed or stored.
+700,1,select_blank,exercise,697,"In `# print(1)`, the `#` ___ it.",runs|prints|disables|stores,2,,,A leading `#` switches a line off without deleting it.
+701,1,multiple_choice,exercise,697,A wrongly indented line causes:,NameError|ValueError|KeyError|IndentationError,3,,,Python reads the leading spaces to see where blocks begin and end.
+702,24,true_false,preview,703,PEP 8 names variables like `item_count`.,,true,,,"PEP 8 asks for lowercase names joined by underscores, and spaces around `=`."
+703,24,multiple_choice,main,,Which line follows PEP 8 names and spacing?,`ItemCount=3`|`itemCount =3`|`ITEM-COUNT = 3`|`item_count = 3`,3,,,"PEP 8 names are lowercase with underscores, and assignment spacing puts one space around `=`."
+704,24,select_blank,exercise,703,A PEP 8 variable name is ___.,`TotalPrice`|`total_price`|`totalPrice`|`Total_Price`,1,,,Lowercase words joined by underscores.
+705,24,select_blank,exercise,703,Correct PEP 8 spacing is ___.,`x=1`|`x = 1`|`x =1`|`x= 1`,1,,,One space on each side of `=`.
+706,24,multiple_choice,exercise,703,"What does this print?
+```python
+a = 7
+b = a
+a = a * 3
+print(b, a)
+```",`7 21`|`21 21`|`7 7`|Error,0,,,`b` still refers to the value it was given.
+707,24,multiple_choice,exercise,703,"What does this print?
+```python
+x = y = 0
+x += 1
+print(x, y)
+```",`1 1`|`0 0`|`0 1`|`1 0`,3,,,`x` now refers to a new value; `y` keeps the old one.
+708,5,true_false,preview,709,The walrus operator `:=` assigns inside an expression.,,true,,,It stores a value and hands it back at once.
+709,5,multiple_choice,main,,"What does this print?
+```python
+data = [3, 2, 0, 5]
+i = 0
+while (x := data[i]) != 0:
+    print(x, end='')
+    i += 1
+```",`3205`|`32`|`320`|`5`,1,,,The walrus operator stores each item in `x`; 0 is the sentinel value that stops the loop.
+710,5,multiple_choice,exercise,709,"What does this print?
+```python
+if (n := len('abcd')) > 3:
+    print(n)
+```",`4`|`True`|`3`|Nothing,0,,,"`n` receives 4, and that value is then compared."
+711,5,multiple_choice,exercise,709,"What does this print?
+```python
+n = 10
+while (n := n - 3) > 0:
+    print(n, end=' ')
+```",`10 7 4 1`|`7 4 1`|`7 4 1 -2`|`4 1`,1,,,`n` drops by 3 before each test.
+712,5,select_blank,exercise,709,A loop ends when it reads the ___ value.,walrus|sentinel|default|global,1,,,A sentinel value marks the end of the data.
+713,5,multiple_choice,exercise,709,"What does this print?
+```python
+t = 0
+for v in [4, 5, -1, 9]:
+    if v == -1:
+        break
+    t += v
+print(t)
+```",`18`|`9`|`8`|`-1`,1,,,"Here -1 is the sentinel, so 9 is never added."
+714,5,true_false,preview,715,Nested loops can visit every cell of a grid.,,true,,,"The outer loop takes rows, the inner loop takes values."
+715,5,multiple_choice,main,,"What does this print?
+```python
+grid = [[1, 2], [3, 4]]
+for row in grid:
+    for v in row:
+        print(v, end='')
+```",`1324`|`12`|`34`|`1234`,3,,,"Grid loops read each row from left to right, one row after another."
+716,5,multiple_choice,exercise,715,"What does this print?
+```python
+t = 0
+for row in [[5, 5], [5]]:
+    for v in row:
+        t += v
+print(t)
+```",`15`|`10`|`5`|`3`,0,,,Every value in every row is added.
+717,5,multiple_choice,exercise,715,"What does this print?
+```python
+for row in [[1, 9], [7, 2]]:
+    best = 0
+    for v in row:
+        if v > best:
+            best = v
+    print(best, end=' ')
+```",`9 7`|`9 2`|`1 7`|`9`,0,,,`best` restarts for each row.
+718,6,true_false,preview,719,`[]` creates an empty list.,,true,,,One list may hold values of different types.
+719,6,multiple_choice,main,,"What does this print?
+```python
+items = []
+items.append(1)
+items.append('a')
+print(items)
+```","`['1', 'a']`|`[1a]`|`[1, 'a']`|Error",2,,,Start from an empty list; mixed types such as a number and text are allowed.
+720,6,multiple_choice,exercise,719,"What is `len([])`?
+```python
+print(len([]))
+```",`1`|`None`|Error|`0`,3,,,An empty list has no items.
+721,6,multiple_choice,exercise,719,"What does this print?
+```python
+a = [1, 'b', True]
+print(type(a[2]))
+```",`<class 'bool'>`|`<class 'int'>`|`<class 'str'>`|`<class 'list'>`,0,,,Each item keeps its own type.
+722,6,multiple_choice,exercise,719,"What does this print?
+```python
+a = ['x', 2]
+print(a[0], a[-1])
+```",`x 2`|`2 x`|`x x`|Error,0,,,The first and last items have different types.
+723,6,multiple_choice,exercise,719,"What does this print?
+```python
+if []:
+    print('full')
+else:
+    print('empty')
+```",`full`|`empty`|`[]`|Error,1,,,An empty list counts as false.
+724,7,true_false,preview,725,`()` creates an empty tuple.,,true,,,Tuple uses include any data that should not change.
+725,7,multiple_choice,main,,"What does this print?
+```python
+t = ()
+print(len(t), t)
+```",`1 ()`|`0 ()`|`0 []`|Error,1,,,"`()` is an empty tuple. Use a tuple for fixed data, a list for changing data."
+726,7,select_blank,exercise,725,Best for fixed coordinates: ___.,List|Set|Tuple|String,2,,,A tuple keeps its order and cannot be changed by accident.
+727,7,select_blank,exercise,725,Best for a growing basket: ___.,List|Tuple|Integer|Boolean,0,,,A list can grow and shrink.
+728,7,multiple_choice,exercise,725,"What does this print?
+```python
+t = () + (1,)
+print(t)
+```","`(1,)`|`()`|`1`|Error",0,,,Joining gives a new one-item tuple.
+729,7,multiple_choice,exercise,725,What does `().append(1)` cause?,"`(1,)`|IndexError|KeyError|An error",3,,,Tuples have no `append()`.
+730,10,true_false,preview,731,Functions let you reuse code.,,true,,,"Define once with `def`, then call many times."
+731,10,multiple_choice,main,,"What does this print?
+```python
+def hi():
+    print('b', end='')
+print('a', end='')
+hi()
+print('c', end='')
+```",`abc`|`bac`|`acb`|`ac`,0,,,"Functions split work into reusable parts. Output follows the order of the calls, but each function must be defined before the line that calls it."
+732,10,multiple_choice,exercise,731,"What does this print?
+```python
+def a():
+    print(1, end='')
+a()
+a()
+```",`11`|`1`|`12`|Nothing,0,,,The body runs once per call.
+733,10,multiple_choice,exercise,731,"What does this print?
+```python
+def f():
+    print('x')
+print('y')
+```","`x`|`x`, then `y`|Nothing|`y`",3,,,Defining a function does not run its body.
+734,10,select_blank,exercise,731,A valid function name is ___.,`2total`|`get-total`|`get_total`|`def`,2,,,Function names follow the same rules as variable names.
+735,10,select_blank,exercise,731,Functions make code ___ easier.,deletion|reuse|hiding|copying,1,,,One tested function can serve many places.
+736,11,true_false,preview,737,"Inside a function, `*args` is a tuple.",,true,,,And `**kwargs` is a dictionary.
+737,11,multiple_choice,main,,"What does this print?
+```python
+def f(*args, **kwargs):
+    print(args, kwargs)
+f(1, a=2)
+```","`[1] {'a': 2}`|`(1, 2) {}`|`(1,) {'a': 2}`|`1 2`",2,,,The args tuple holds positional values; the kwargs dict holds named ones.
+738,11,multiple_choice,exercise,737,"What does this print?
+```python
+def f(*nums):
+    t = 0
+    for n in nums:
+        t += n
+    print(t)
+f(2, 3, 4)
+```",`234`|`3`|Error|`9`,3,,,Loop over the tuple like any other.
+739,11,multiple_choice,exercise,737,"What does this print?
+```python
+def f(**kw):
+    for k, v in kw.items():
+        print(k, v, sep='=', end=';')
+f(x=1, y=2)
+```",`x;y;`|`1;2;`|Error|`x=1;y=2;`,3,,,`items()` gives each name and value.
+740,11,multiple_choice,exercise,737,"What does this print?
+```python
+def f(a, b=2, *args, **kwargs):
+    print(a, b, args, kwargs)
+f(1)
+```",`1 2`|`1 2 () {}`|`1 () {}`|Error,1,,,"Nothing extra was passed, so both collections are empty."
+741,11,select_blank,exercise,737,A valid function header is ___.,"`def f(**c, a):`|`def f(*b, **c, a):`|`def f(a, *b, **c):`|`def f(a, **c, *b):`",2,,,"The order is normal names, `*args`, then `**kwargs`."
+742,12,true_false,preview,743,Each function call gets its own namespace.,,true,,,A namespace is the set of names known in one place.
+743,12,multiple_choice,main,,"What does this print?
+```python
+x = 'g'
+def f():
+    x = 'l'
+    print(x, end='')
+f()
+print(x)
+```",`ll`|`lg`|`gg`|`gl`,1,,,The function's namespace holds its own `x`; the module's namespace keeps the other.
+744,12,multiple_choice,exercise,743,"What does this print?
+```python
+def f():
+    n = 1
+    return n
+def g():
+    n = 2
+    return n
+print(f(), g())
+```",`2 2`|`1 1`|Error|`1 2`,3,,,Each function has a separate `n`.
+745,12,multiple_choice,exercise,743,"What does this print?
+```python
+len = 3
+print(len + 1)
+```",Error|`4`|`len1`|`3`,1,,,The module name hides the built-in `len`.
+746,16,true_false,preview,747,A `for` loop reads CSV rows one by one.,,true,,,Each row is a list of strings.
+747,16,multiple_choice,main,,"What does this print?
+```python
+import csv
+t = 0
+for row in csv.reader(['a,2', 'b,3']):
+    t += int(row[1])
+print(t)
+```",`23`|`2`|Error|`5`,3,,,Process CSV rows in a loop and convert each value before doing maths.
+748,16,multiple_choice,exercise,747,"What does this print?
+```python
+import csv
+for row in csv.reader(['x,y']):
+    print(len(row), row[0])
+```","`2 x`|`1 x,y`|`2 y`|`3 x`",0,,,The comma splits the line into two values.
+749,16,multiple_choice,exercise,747,"What does this print?
+```python
+import csv, io
+f = io.StringIO()
+csv.writer(f).writerow([1, 'b'])
+print(f.getvalue().strip())
+```","`[1, 'b']`|`1 b`|`'1','b'`|`1,b`",3,,,The writer joins the values with commas.
+750,13,true_false,preview,751,`import` loads code someone already wrote.,,true,,,It saves you writing it again.
+751,13,multiple_choice,main,,"What does this print?
+```python
+import math
+print(math.pi > 3)
+```",`False`|`3`|Error|`True`,3,,,Importing a module lets you reach its objects with the module name and a dot.
+752,13,select_blank,exercise,751,Importing lets you ___ code.,delete|comment|reuse|hide,2,,,The work has already been written and tested.
+753,13,multiple_choice,exercise,751,"After `import math`, `sqrt(4)` causes:",An error|2.0|4|16,0,,,"Write `math.sqrt(4)`, or import the name itself."
+754,3,true_false,preview,755,`f'{x:.2f}'` shows two decimal places.,,true,,,The part after the colon controls the layout.
+755,3,multiple_choice,main,,"What does this print?
+```python
+x = 2.5
+print(f'{x:.2f}')
+```",`2.5`|`2.50`|`2.500`|`3`,1,,,Format specs such as `.2f` fix the decimals; format fields are the braces.
+756,3,multiple_choice,exercise,755,"What does this print?
+```python
+print('%.1f' % 3.14159)
+```",`3.14159`|`3.2`|`%.1f`|`3.1`,3,,,`%.1f` keeps one decimal place.
+757,3,multiple_choice,exercise,755,"What does this print?
+```python
+print('{1} {0}'.format('a', 'b'))
+```",`b a`|`a b`|`1 0`|Error,0,,,The numbers choose values by position.
+758,3,multiple_choice,exercise,755,"What does this print?
+```python
+print('{n} {w}'.format(w='hats', n=2))
+```",`hats 2`|`2 hats`|`n w`|Error,1,,,Named fields match the names you pass.
+759,3,multiple_choice,exercise,755,"What does this print?
+```python
+a, b = 3, 4
+print(f'{a}+{b}={a + b}')
+```",`a+b=7`|`3+4=34`|`3+4=7`|`a+b=a + b`,2,,,Each braced expression is replaced by its value.
+760,16,true_false,preview,761,Writing to a read-only file fails.,,true,,,The mode decides what you may do.
+761,16,multiple_choice,main,,"What does this cause?
+```python
+with open('a.txt', 'w') as f:
+    f.write('x')
+with open('a.txt') as f:
+    f.write('y')
+```",UnsupportedOperation|Nothing|TypeError|KeyError,0,,,Read mode raises UnsupportedOperation on writing. AttributeError means a missing name after a dot.
+762,16,multiple_choice,exercise,761,"What does this cause?
+```python
+with open('a.txt', 'w') as f:
+    f.write(5)
+```",Nothing|TypeError|ValueError|NameError,1,,,`write()` takes only strings.
+763,16,multiple_choice,exercise,761,"What does this cause?
+```python
+f = open('a.txt', 'w')
+f.close()
+f.write('a')
+```",Nothing|TypeError|ValueError|KeyError,2,,,A closed file cannot be used.
+764,16,multiple_choice,exercise,761,"What does this cause?
+```python
+import math
+print(math.cube(2))
+```",`8`|AttributeError|NameError|TypeError,1,,,The module has no such function.
+765,16,multiple_choice,exercise,761,"What does this print?
+```python
+import math
+print(math.pi > 3.1)
+```",`False`|`3.14`|`True`|Error,2,,,`math.pi` is a value stored in the module.
+766,7,true_false,preview,767,`set()` can build a set from a list.,,true,,,Repeated values are dropped.
+767,7,multiple_choice,main,,"What does this print?
+```python
+s = set([4, 4, 5])
+print(len(s))
+```",`3`|`2`|`1`|Error,1,,,A set from a list keeps each value once.
+768,7,multiple_choice,exercise,767,"What does this print?
+```python
+s = {7}
+s.remove(7)
+print(s)
+```",`{}`|`[]`|`None`|`set()`,3,,,An empty set prints as `set()`.
+769,7,multiple_choice,exercise,767,"What does this print?
+```python
+s = set([1, 2])
+print(2 in s, 3 not in s)
+```",`True False`|`True True`|`False True`|`False False`,1,,,Both membership tests succeed.
+770,16,true_false,preview,771,Some module calls can fail on bad values.,,true,,,The function checks what you give it.
+771,16,multiple_choice,main,,"What does this cause?
+```python
+import math
+print(math.sqrt(-1))
+```",ValueError|`-1.0`|TypeError|NameError,0,,,Module limits: a negative number has no real square root.
+772,16,multiple_choice,exercise,771,"What does this cause?
+```python
+import random
+print(random.sample([1, 2], 3))
+```","`[1, 2]`|KeyError|TypeError|ValueError",3,,,A sample cannot be larger than the list.
+773,16,multiple_choice,exercise,771,"What does this cause?
+```python
+import random
+print(random.choice([]))
+```",`None`|`[]`|TypeError|IndexError,3,,,There is nothing to choose from.
+774,16,true_false,preview,775,CSV quotes can protect a comma.,,true,,,A quoted value stays in one piece.
+775,16,multiple_choice,main,,"What does this print?
+```python
+import csv
+for r in csv.reader(['one,""two,three""']):
+    print(len(r))
+```",`3`|`2`|`1`|`4`,1,,,"In quoted CSV, a comma inside quotes does not split the value."
+776,16,multiple_choice,exercise,775,"What does this print?
+```python
+import csv
+for r in csv.reader(['""a,b"",c']):
+    print(r[0])
+```","`""a`|`a,b`|`a`|`c`",1,,,"The quotes keep `a,b` together."
+777,16,multiple_choice,exercise,775,"What does this print?
+```python
+import csv
+for r in csv.reader(['3,4']):
+    print(r[0] + r[1])
+```","`7`|`34`|`3,4`|Error",1,,,"CSV values are strings, so `+` joins them."
+778,3,multiple_choice,exam,,What does `len('a\tb')` give?,4|3|2,1,,,The escape `\t` is one character.
+779,6,multiple_choice,exam,,Which statement deletes `a[0]`?,`del a[0]`|`a.del(0)`|`delete a[0]`,0,,,"`del` is a statement, not a list function."
+780,10,multiple_choice,exam,,A function without `return` gives:,`0`|`False`|`None`,2,,,Python returns `None` implicitly.
+781,15,multiple_choice,exam,,Which class catches `KeyError` too?,`ArithmeticError`|`LookupError`|`ValueError`,1,,,KeyError is a child of LookupError.
+782,5,multiple_choice,exam,,"`range(2, 8, 3)` produces:","2, 5, 8|2, 5|3, 6",1,,,The stop value 8 is not included.
+783,3,multiple_choice,exam,,What does `f'{1.5:.2f}'` give?,'1.5'|'1.50'|'2',1,,,`.2f` keeps two decimal places.
+784,5,multiple_choice,exam,,Which operator assigns inside an expression?,:=|==|+=,0,,,The walrus operator is `:=`.
+785,7,multiple_choice,exam,,"`set([2, 2, 3])` holds how many values?",3|2|1,1,,,A set drops duplicates.
+786,12,multiple_choice,exam,,A variable made inside a function is:,local|global|built-in,0,,,It lives in that call's namespace.
+787,16,multiple_choice,exam,,Which mode adds text to a file's end?,'r'|'w'|'a',2,,,Mode `'a'` appends.
+788,1,true_false,preview,789,A `;` can separate two statements on one line.,,true,,,Each part is still its own instruction.
+789,1,multiple_choice,main,,"What does this print?
+```python
+a = 4; b = 5; print(a + b)
+```",`45`|`9`|`4`|Error,1,,,"Semicolons separate three instructions: two assignments, then a `print()`. One instruction per line is the usual style."
+790,1,multiple_choice,exercise,789,"How many statements are on this line?
+```python
+x = 1; x += 1; print(x)
+```",One|Two|Four|Three,3,,,"Each `;` ends one statement, so there are three."
+791,1,select_blank,exercise,789,`x = 1___ print(x)` puts two statements on one line.,"`;`|`:`|`,`|`.`",0,,,A semicolon separates statements. A colon starts a block.
+792,2,true_false,preview,793,"In arithmetic, `True` counts as 1 and `False` as 0.",,true,,,`bool` is a kind of `int`.
+793,2,multiple_choice,main,,"What does this print?
+```python
+print(True + True)
+```",`TrueTrue`|`True`|`2`|Error,2,,,Each `True` counts as 1.
+794,2,multiple_choice,exercise,793,"What does this print?
+```python
+print(False * 8)
+```",`0`|`False`|`8`|Error,0,,,"`False` counts as 0, so the product is 0."
+795,2,multiple_choice,exercise,793,"What does this print?
+```python
+print(10 + True)
+```",`10True`|`10`|Error|`11`,3,,,`True` adds 1.
+796,2,true_false,preview,797,`1 < x < 5` checks both sides of `x`.,,true,,,It means `1 < x and x < 5`.
+797,2,multiple_choice,main,,"What does this print?
+```python
+x = 3
+print(1 < x < 5)
+```",`True`|`False`|`3`|Error,0,,,A chained comparison is true only when every part holds.
+798,2,multiple_choice,exercise,797,"What does this print?
+```python
+x = 5
+print(0 < x < 5, 0 < x <= 5)
+```",`True True`|`False False`|`False True`|`True False`,2,,,"5 is not less than 5, but it is less than or equal to 5."
+799,2,select_blank,exercise,797,`0 <= n ___ 10` allows 0 to 10.,`<=`|`<`|`>=`|`==`,0,,,`<=` keeps 10 inside the range.
+800,5,true_false,preview,801,A `for` loop variable still exists after the loop.,,true,,,It keeps the last value it was given.
+801,5,multiple_choice,main,,"What does this print?
+```python
+for n in [3, 6, 9]:
+    pass
+print(n)
+```",`3`|`9`|`18`|Error,1,,,"After the loop, `n` still refers to the last item."
+802,5,multiple_choice,exercise,801,"What does this print?
+```python
+for i in range(2):
+    i = 7
+    print(i, end='')
+```",`01`|`7`|`77`|Error,2,,,Changing `i` inside the body does not change how many passes `range()` gives.
+803,5,multiple_choice,exercise,801,"What does this print?
+```python
+for k in range(4):
+    if k == 2:
+        break
+print(k)
+```",`2`|`3`|`1`|`4`,0,,,`break` leaves the loop while `k` is 2.
+804,5,true_false,preview,805,`break` is only allowed inside a loop.,,true,,,"Outside a loop, Python rejects the file before running it."
+805,5,multiple_choice,main,,"What does this cause?
+```python
+x = 1
+if x > 0:
+    break
+```",Nothing|SyntaxError|NameError|The `if` ends early,1,,,"An `if` is not a loop, so there is nothing to break out of."
+806,5,multiple_choice,exercise,805,"What does this cause?
+```python
+n = 0
+if n == 0:
+    continue
+```",Nothing|The line is skipped|SyntaxError|ValueError,2,,,`continue` also needs a surrounding loop.
+807,5,select_blank,exercise,805,`break` and `continue` must be inside a ___.,loop|function|module|class,0,,,Both control the loop around them.
+808,6,true_false,preview,809,`+` joins lists and `*` repeats them.,,true,,,Both work on tuples and strings too.
+809,6,multiple_choice,main,,"What does this print?
+```python
+print([1] + [2, 3], (4,) * 3)
+```","`[1, 2, 3] (4, 4, 4)`|`[3, 3] (12,)`|`[1, [2, 3]] (4, 4, 4)`|`[1, 2, 3] (12,)`",0,,,"`+` builds a longer list, and `*` repeats the tuple items."
+810,6,multiple_choice,exercise,809,"What does this print?
+```python
+row = [[0]] * 2
+row[0].append(1)
+print(row)
+```","`[[0, 1], [0]]`|`[[0, 1], [0, 1]]`|`[[0], [0], 1]`|`[[0, 1]]`",1,,,"`*` repeats the same inner list, so both positions show one change."
+811,6,multiple_choice,exercise,809,"What does this print?
+```python
+g = [[0, 0]] * 2
+g[1][1] = 5
+print(g)
+```","`[[0, 0], [0, 5]]`|`[[0, 5], [0, 0]]`|`[[5, 5], [5, 5]]`|`[[0, 5], [0, 5]]`",3,,,There is only one inner list. Use a comprehension to make separate rows.
+812,10,true_false,preview,813,Parameters with defaults come after those without.,,true,,,Otherwise a positional call could not be matched.
+813,10,multiple_choice,main,,Which function header is allowed?,"`def f(a=0, b):`|`def f(a, b=0):`|`def f(a=0, b, c=1):`|`def f(a, b=0, c):`",1,,,"`a` is required and `b` has a default, so the order is valid."
+814,10,multiple_choice,exercise,813,"What does this cause?
+```python
+def area(w=1, h):
+    return w * h
+```",Nothing|TypeError|SyntaxError|NameError,2,,,A required parameter cannot follow one with a default.
+815,10,select_blank,exercise,813,"In `def f(x, y___):` the default of `y` is 2.",`=2`|`:2`|`==2`|`->2`,0,,,A default is written with `=`.
+816,12,true_false,preview,817,A function can append to a global list without `global`.,,true,,,"It changes the object, not which object the name refers to."
+817,12,multiple_choice,main,,"What does this print?
+```python
+seen = []
+def add():
+    seen.append('a')
+add()
+add()
+print(seen)
+```","`[]`|`['a']`|`['a', 'a']`|UnboundLocalError",2,,,`append()` changes the one global list. No name is assigned in the function.
+818,12,multiple_choice,exercise,817,"What does this print?
+```python
+nums = [1]
+def clear():
+    nums = []
+clear()
+print(nums)
+```",`[1]`|`[]`|`None`|Error,0,,,Assigning makes a new local `nums`; the global list is untouched.
+819,12,select_blank,exercise,817,"To replace a list, declare its name ___.",`global`|`local`|`static`|`public`,0,,,"`global` is needed for assignment, not for changing an object."
+820,2,multiple_choice,exam,,What does `print(False + 3)` show?,`False3`|`3`|Error,1,,,`False` counts as 0.
+821,5,multiple_choice,exam,,`break` in a bare `if` causes:,Nothing|NameError|SyntaxError,2,,,It needs a surrounding loop.
+822,10,multiple_choice,exam,,Which header is invalid?,"`def f(a, b=1):`|`def f(b=1, a):`|`def f(a, b):`",1,,,A required parameter cannot follow a default.

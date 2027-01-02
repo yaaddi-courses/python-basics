@@ -1,6 +1,6 @@
 # Operators and boolean values
 
-**Covers:** Modulo, Exponentiation, Boolean, True, False, XOR
+**Covers:** Modulo, Exponentiation, Boolean, True, False, XOR, Chained comparison
 
 ## Calculating and deciding {#overview}
 Operators are the symbols that do the work in an expression. Some produce numbers, such as plus and times. Others produce yes-or-no answers, which a program uses to make decisions. In this article you will meet two special arithmetic operators and then the yes-or-no values.
@@ -30,6 +30,14 @@ XOR, exclusive or, says yes when exactly one of two conditions holds, and no whe
 print(5 != 3)  # True
 print(4 >= 4, 3 <= 2)  # True False
 print(not 2 > 1)  # False
+```
+
+## Chained comparison {#chained-comparison}
+You can write two comparisons in a row. `1 < x < 5` means `1 < x and x < 5`, so it is true only when `x` lies between the two ends.
+
+```python
+x = 5
+print(0 < x < 5, 0 < x <= 5)  # False True
 ```
 
 ## A worked example {#example}

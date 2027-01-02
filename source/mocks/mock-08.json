@@ -1,0 +1,468 @@
+{
+  "id": "mock-08",
+  "title": "Simulated Exam 8",
+  "minutes": 50,
+  "sections": [
+    {
+      "title": "PCEP-30-03",
+      "pass": 25,
+      "questions": [
+        {
+          "prompt": "Which statement about Python is true?",
+          "options": [
+            "It checks all variable types before running",
+            "It must be compiled to machine code by hand before running",
+            "It is usually called an interpreted language",
+            "It cannot run files, only single lines"
+          ],
+          "answer": [
+            "It is usually called an interpreted language"
+          ],
+          "explain": "The Python interpreter runs your source code."
+        },
+        {
+          "prompt": "Which of these is an expression?",
+          "options": [
+            "total = 5",
+            "3 * (4 + 1)",
+            "pass",
+            "import math"
+          ],
+          "answer": [
+            "3 * (4 + 1)"
+          ],
+          "explain": "An expression produces a value. The other lines are statements."
+        },
+        {
+          "prompt": "What is the output?\n\nprint(\"It's\")",
+          "options": [
+            "Its",
+            "\"It's\"",
+            "It's",
+            "SyntaxError"
+          ],
+          "answer": [
+            "It's"
+          ],
+          "explain": "A single quote is allowed inside double quotes."
+        },
+        {
+          "prompt": "What is the output?\n\na = 5\nb = a\na = a + 1\nprint(a, b)",
+          "options": [
+            "6 5",
+            "6 6",
+            "5 5",
+            "5 6"
+          ],
+          "answer": [
+            "6 5"
+          ],
+          "explain": "b still refers to the old value."
+        },
+        {
+          "prompt": "What is the output?\n\nprint(not 3 > 2 or 1 == 1)",
+          "options": [
+            "None",
+            "SyntaxError",
+            "True",
+            "False"
+          ],
+          "answer": [
+            "True"
+          ],
+          "explain": "not applies to the comparison first, then or."
+        },
+        {
+          "prompt": "Which function reads a line typed by the user?",
+          "options": [
+            "print()",
+            "read()",
+            "input()",
+            "scan()"
+          ],
+          "answer": [
+            "input()"
+          ],
+          "explain": "input() returns what was typed, as a string."
+        },
+        {
+          "prompt": "What is the output?\n\nx = 4\nif x > 9:\n    print('big')\nprint('end')",
+          "options": [
+            "big",
+            "big\nend",
+            "end",
+            "Nothing is printed"
+          ],
+          "answer": [
+            "end"
+          ],
+          "explain": "Only the indented line depends on the condition."
+        },
+        {
+          "prompt": "In an if-elif-else chain, how many blocks can run?",
+          "options": [
+            "Exactly two",
+            "Every true one",
+            "At most one",
+            "All of them"
+          ],
+          "answer": [
+            "At most one"
+          ],
+          "explain": "The chain stops at the first true condition."
+        },
+        {
+          "prompt": "What is the output?\n\nm = 4\nif m > 2:\n    if m > 6:\n        print(1)\nelse:\n    print(2)",
+          "options": [
+            "Nothing is printed",
+            "1",
+            "4",
+            "2"
+          ],
+          "answer": [
+            "Nothing is printed"
+          ],
+          "explain": "The outer test passes, the inner fails, and the else belongs to the outer if."
+        },
+        {
+          "prompt": "What is the output?\n\nn = 20\nwhile (n := n // 2) > 3:\n    print(n, end=' ')",
+          "options": [
+            "10 5 2",
+            "10 5",
+            "5 2",
+            "20 10 5"
+          ],
+          "answer": [
+            "10 5"
+          ],
+          "explain": "n is halved before each test."
+        },
+        {
+          "prompt": "How many times does the body of this loop run?\n\nfor i in range(4, 4):\n    print(i)",
+          "options": [
+            "Five times",
+            "Zero times",
+            "Four times",
+            "Once"
+          ],
+          "answer": [
+            "Zero times"
+          ],
+          "explain": "The range is empty."
+        },
+        {
+          "prompt": "What is the output?\n\nt = 0\nfor i in range(1, 10, 4):\n    t += i\nprint(t)",
+          "options": [
+            "45",
+            "15",
+            "6",
+            "10"
+          ],
+          "answer": [
+            "15"
+          ],
+          "explain": "1 + 5 + 9."
+        },
+        {
+          "prompt": "How many times is the print call executed?\n\nfor a in range(3):\n    for b in range(5):\n        print(a, b)",
+          "options": [
+            "8",
+            "15",
+            "5",
+            "3"
+          ],
+          "answer": [
+            "15"
+          ],
+          "explain": "The inner body runs 3 times 5 times."
+        },
+        {
+          "prompt": "What is the output?\n\nfor x in [4, 9, 2]:\n    if x > 5:\n        break\nprint(x)",
+          "options": [
+            "9",
+            "4",
+            "2",
+            "5"
+          ],
+          "answer": [
+            "9"
+          ],
+          "explain": "x keeps the value it had when the loop broke."
+        },
+        {
+          "prompt": "What is the output?\n\na = ['a', 'b', 'c', 'd']\nprint(a[:2] + a[3:])",
+          "options": [
+            "['a', 'b', 'c', 'd']",
+            "['a', 'c', 'd']",
+            "['a', 'd']",
+            "['a', 'b', 'd']"
+          ],
+          "answer": [
+            "['a', 'b', 'd']"
+          ],
+          "explain": "The item at index 2 is left out."
+        },
+        {
+          "prompt": "What is the output?\n\na = [1, 2]\na.append([3])\nprint(len(a), 3 in a)",
+          "options": [
+            "3 False",
+            "3 True",
+            "2 False",
+            "4 True"
+          ],
+          "answer": [
+            "3 False"
+          ],
+          "explain": "The list [3] is one item, so 3 itself is not in a."
+        },
+        {
+          "prompt": "What is the output?\n\nm = [[5, 1], [4, 2]]\ns = 0\nfor row in m:\n    s += row[-1]\nprint(s)",
+          "options": [
+            "9",
+            "12",
+            "6",
+            "3"
+          ],
+          "answer": [
+            "3"
+          ],
+          "explain": "The last value of each row is added."
+        },
+        {
+          "prompt": "Which statement about lists and tuples is true?",
+          "options": [
+            "Both can be indexed, but only a list can be changed",
+            "Both can be changed, but only a tuple can be indexed",
+            "Only a tuple has a length",
+            "Only a list can hold mixed types"
+          ],
+          "answer": [
+            "Both can be indexed, but only a list can be changed"
+          ],
+          "explain": "A tuple is an immutable sequence."
+        },
+        {
+          "prompt": "Which statement about sets is true?",
+          "options": [
+            "They keep insertion order for slicing",
+            "They can contain lists",
+            "They are indexed from 0",
+            "They hold no duplicate values"
+          ],
+          "answer": [
+            "They hold no duplicate values"
+          ],
+          "explain": "Each value appears once, and there is no indexing."
+        },
+        {
+          "prompt": "What is the output?\n\nd = {'a': 1, 'a': 2}\nprint(d)",
+          "options": [
+            "{'a': 1, 'a': 2}",
+            "KeyError",
+            "{'a': 1}",
+            "{'a': 2}"
+          ],
+          "answer": [
+            "{'a': 2}"
+          ],
+          "explain": "A later value replaces the earlier one."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('cat' in 'concatenate', 'dog' in 'concatenate')",
+          "options": [
+            "False False",
+            "True True",
+            "False True",
+            "True False"
+          ],
+          "answer": [
+            "True False"
+          ],
+          "explain": "in looks for a substring."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('xxhixx'.lstrip('x'))",
+          "options": [
+            "xxhi",
+            "xxhixx",
+            "hi",
+            "hixx"
+          ],
+          "answer": [
+            "hixx"
+          ],
+          "explain": "lstrip() trims the left side only."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('{n} {w}'.format(w='cats', n=2))",
+          "options": [
+            "2 cats",
+            "KeyError",
+            "{n} {w}",
+            "cats 2"
+          ],
+          "answer": [
+            "2 cats"
+          ],
+          "explain": "Named fields are matched by name."
+        },
+        {
+          "prompt": "What is the output?\n\ndef first():\n    second()\n    print('1', end='')\ndef second():\n    print('2', end='')\nfirst()",
+          "options": [
+            "21",
+            "2",
+            "12",
+            "NameError"
+          ],
+          "answer": [
+            "21"
+          ],
+          "explain": "second exists by the time first is called."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(x):\n    return\nprint(f(3) is None)",
+          "options": [
+            "False",
+            "3",
+            "None",
+            "True"
+          ],
+          "answer": [
+            "True"
+          ],
+          "explain": "A bare return gives None."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(a=1, b=2):\n    return a * 10 + b\nprint(f(b=5))",
+          "options": [
+            "51",
+            "15",
+            "12",
+            "52"
+          ],
+          "answer": [
+            "15"
+          ],
+          "explain": "a keeps its default of 1."
+        },
+        {
+          "prompt": "What is the output?\n\ndef total(*n):\n    t = 0\n    for v in n:\n        t += v\n    return t\nprint(total(), total(5, 5))",
+          "options": [
+            "0 10",
+            "TypeError",
+            "0 55",
+            "None 10"
+          ],
+          "answer": [
+            "0 10"
+          ],
+          "explain": "With no arguments the tuple is empty."
+        },
+        {
+          "prompt": "What is the output?\n\ncount = 0\ndef tick():\n    global count\n    count += 1\ntick()\ntick()\nprint(count)",
+          "options": [
+            "UnboundLocalError",
+            "1",
+            "0",
+            "2"
+          ],
+          "answer": [
+            "2"
+          ],
+          "explain": "Each call adds to the global variable."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('a', end=' ')\nprint(int('b'))\nprint('c')",
+          "options": [
+            "TypeError",
+            "ValueError",
+            "NameError",
+            "SyntaxError"
+          ],
+          "answer": [
+            "ValueError"
+          ],
+          "explain": "'b' is not a number, so execution stops on that line."
+        },
+        {
+          "prompt": "What happens when this code is run?\n\ntry:\n    pass\nexcept:\n    pass\nexcept ValueError:\n    pass",
+          "options": [
+            "ValueError",
+            "SyntaxError",
+            "It runs and prints nothing",
+            "NameError"
+          ],
+          "answer": [
+            "SyntaxError"
+          ],
+          "explain": "A bare except must be the last branch."
+        },
+        {
+          "prompt": "What is the output?\n\nwith open('n.txt', 'w') as f:\n    f.write('x')\nwith open('n.txt', 'r') as f:\n    f.write('y')",
+          "options": [
+            "Nothing is printed",
+            "FileNotFoundError",
+            "TypeError",
+            "UnsupportedOperation"
+          ],
+          "answer": [
+            "UnsupportedOperation"
+          ],
+          "explain": "A file opened for reading cannot be written."
+        },
+        {
+          "prompt": "Which object writes rows to a CSV file?",
+          "options": [
+            "csv.reader(f)",
+            "csv.print(f)",
+            "csv.writer(f)",
+            "csv.open(f)"
+          ],
+          "answer": [
+            "csv.writer(f)"
+          ],
+          "explain": "A writer object offers writerow()."
+        },
+        {
+          "prompt": "What is the output?\n\nimport math\nr = 2\nprint(math.pi * r > 6)",
+          "options": [
+            "True",
+            "AttributeError",
+            "False",
+            "6.28"
+          ],
+          "answer": [
+            "True"
+          ],
+          "explain": "math.pi is about 3.14."
+        },
+        {
+          "prompt": "What is the output?\n\nimport math\nprint(math.floor(7), math.ceil(7))",
+          "options": [
+            "7.0 7.0",
+            "7 8",
+            "7 7",
+            "6 8"
+          ],
+          "answer": [
+            "7 7"
+          ],
+          "explain": "A whole number stays the same."
+        },
+        {
+          "prompt": "What is the output?\n\nimport random\nprint(random.choice([]))",
+          "options": [
+            "None",
+            "IndexError",
+            "ValueError",
+            "[]"
+          ],
+          "answer": [
+            "IndexError"
+          ],
+          "explain": "There is nothing to choose from."
+        }
+      ]
+    }
+  ]
+}

@@ -129,7 +129,7 @@ Type hints,"Optional notes about the types a function expects and returns, not e
 downcase(),"Not a Python function; the real way to lowercase text is lower(). E.g. ""Hi"".downcase in Ruby returns ""hi"".",https://docs.python.org/3/library/stdtypes.html,15,lookalike-functions#downcase
 casefold_all(),"Not a Python function. To lowercase text, use lower(). E.g. ""Hi"".lower() returns ""hi"".",https://docs.python.org/3/library/stdtypes.html,15,lookalike-functions#casefold-all
 add(),A set method that adds an item; a list uses append() instead. E.g. s.add('apple') inserts 'apple' into set s.,https://docs.python.org/3/tutorial/datastructures.html,36,lookalike-functions#add
-find(),A string method that returns a position; dictionaries use get() to look up safely. E.g. 'hello'.find('ll') returns index 2 (or -1 if not found).,https://docs.python.org/3/library/stdtypes.html,50,lookalike-functions#find
+find(),A string method that returns a position; dictionaries use get() to look up safely. E.g. 'hello'.find('ll') returns index 2 (or -1 if not found).,https://docs.python.org/3/library/stdtypes.html,502,lookalike-functions#find
 lookup(),"Not a Python dictionary method; the safe lookup is get(). E.g. users.get(""ada"") returns that entry, or None.",https://docs.python.org/3/library/stdtypes.html,50,lookalike-functions#lookup
 ...,"The ellipsis literal, which is not how extra arguments are collected.",https://docs.python.org/3/library/constants.html,71,lookalike-functions#ellipsis
 scan(),Not a Python function; reading a typed line is done with input(). E.g. line = input() reads one line.,https://docs.python.org/3/library/functions.html,90,lookalike-functions#scan
@@ -146,3 +146,83 @@ Nullable,Not a Python type hint; the real hint for a type or None is Optional.,h
 Comment,A note in code that starts with # and is ignored when the program runs.,https://docs.python.org/3/tutorial/introduction.html,369,variables-functions-classes-modules#comment
 Indentation,"The spaces at the start of a line, which Python uses to group lines into blocks.",https://docs.python.org/3/reference/lexical_analysis.html#indentation,377,conditions-truthiness-and-none#indentation
 write(),The file method that writes a string to an open file. It adds no newline.,https://docs.python.org/3/library/io.html#io.TextIOBase.write,386,reading-and-writing-files#write
+Bytecode,The compact internal form Python makes from your source before running it.,,395,how-python-reads-code#bytecode
+Interpreter,A program that runs source code step by step. E.g. python hello.py starts the Python interpreter.,,395,how-python-reads-code#interpreter
+Compiler,"A program that translates a whole source file into another form before it runs, e.g. C code into machine code.",,395,how-python-reads-code#compiler
+Lexis,"The vocabulary of a language: the words and symbols allowed. E.g. if, print and + are valid Python pieces.",,401,how-python-reads-code#lexis
+Syntax,The rules for arranging words and symbols. E.g. an if line must end with a colon.,,401,how-python-reads-code#syntax
+Semantics,The meaning of correct code. E.g. adding a price to a name is well formed but makes no sense.,,401,how-python-reads-code#semantics
+Keyword,"A reserved word with a fixed job, such as if, for or class. You cannot use it as a name.",,409,names-and-numbers#keyword
+Identifier,"A name you choose for a variable, function or class. E.g. total_2 is valid, 2_total is not.",,409,names-and-numbers#identifier
+SyntaxError,"Raised when code breaks the grammar rules, before it runs. E.g. a missing colon.",,409,how-python-reads-code#syntaxerror
+Scientific notation,A short way to write very large or small floats. E.g. 3e2 means 300.0.,,415,names-and-numbers#scientific-notation
+Binary,"Base 2, using only 0 and 1. Python writes it with 0b. E.g. 0b101 is 5.",,419,names-and-numbers#binary
+Octal,"Base 8, using digits 0 to 7. Python writes it with 0o. E.g. 0o10 is 8.",,419,names-and-numbers#octal
+Hexadecimal,"Base 16, using 0 to 9 and A to F. Python writes it with 0x. E.g. 0x1F is 31.",,419,names-and-numbers#hexadecimal
+sep=,"A print() option that sets the text between values. E.g. print(1, 2, sep='-') shows 1-2.",,427,printing-and-operators#sep
+end=,A print() option that sets what is written after the last value. E.g. end='' stays on the same line.,,431,printing-and-operators#end
+Unary operator,"An operator with one operand, like the minus in -5. A binary operator has two, as in 5 - 2.",,440,printing-and-operators#unary-operator
+Shortcut operator,"An operator that updates a variable, e.g. x += 2 means x = x + 2.",,446,printing-and-operators#shortcut-operator
+round(),"A function that rounds a number. E.g. round(2.567, 1) is 2.6.",,452,names-and-numbers#round
+Floating-point,"The way computers store decimals. Some values are only approximate, so 0.1 + 0.2 is not exactly 0.3.",,452,names-and-numbers#floating-point
+Bitwise operators,Operators that work on the binary digits of integers: & | ^ ~ << >>. E.g. 6 & 3 is 2.,,456,printing-and-operators#bitwise-operators
+Escape sequence,"A backslash followed by a character, standing for something hard to type, such as a new line or a quote.",,476,string-methods-in-depth#escape-sequence
+upper(),A string method that returns an all-capitals copy. E.g. 'hi'.upper() is 'HI'.,,496,string-methods-in-depth#upper
+capitalize(),A string method that capitalizes the first letter and lowers the rest. E.g. 'hI'.capitalize() is 'Hi'.,,496,string-methods-in-depth#capitalize
+title(),A string method that capitalizes each word. E.g. 'new york'.title() is 'New York'.,,496,string-methods-in-depth#title
+swapcase(),A string method that swaps capitals and small letters. E.g. 'Ab'.swapcase() is 'aB'.,,496,string-methods-in-depth#swapcase
+join(),"A string method that glues a list of strings, using itself between them. E.g. '-'.join(['a','b']).",,502,string-methods-in-depth#join
+replace(),A string method that returns a copy with one piece swapped for another.,,502,string-methods-in-depth#replace
+rstrip(),A string method that removes characters from the right end only.,,510,trimming-and-repeating#rstrip
+lstrip(),A string method that removes characters from the left end only; rstrip() does the right end.,,510,trimming-and-repeating#lstrip
+format(),A string method that fills {} slots with values. E.g. '{} hats'.format(2).,,510,trimming-and-repeating#format
+range(),"Makes a run of integers. E.g. range(2, 8, 2) gives 2, 4, 6. The stop value is left out.",,522,trimming-and-repeating#range
+pass statement,A statement that does nothing. It holds a place where Python requires code.,,533,trimming-and-repeating#pass
+index(),"A method that returns the position of the first matching item. E.g. ['a','b'].index('b') is 1.",,552,changing-collections#index
+del,"A statement that deletes a name, list item or dictionary key. E.g. del nums[0].",,558,changing-collections#del
+remove(),A method that deletes the first item equal to a value.,,558,changing-collections#remove
+discard(),"A set method that removes a value if it is there, with no error when it is missing.",,589,changing-collections#discard
+values(),"A dictionary method that gives all the values, in insertion order.",,603,changing-collections#values
+Parameter,A name in a function definition that receives a value. E.g. x in def f(x).,,609,arguments-recursion-generators#parameter
+Argument,A value you pass when calling a function. E.g. 5 in f(5).,,609,arguments-recursion-generators#argument
+RecursionError,"Raised when calls nest too deeply, usually a recursion with no base case.",,617,arguments-recursion-generators#recursionerror
+Recursion,"A function that calls itself, with a base case that stops the calls.",,617,arguments-recursion-generators#recursion
+next(),A function that asks a generator or iterator for its next value.,,622,arguments-recursion-generators#next
+yield,"A statement that hands back a value and pauses the function, which makes it a generator.",,622,arguments-recursion-generators#yield
+Keyword argument,"A value passed by parameter name, e.g. f(b=2).",,627,arguments-recursion-generators#keyword-argument
+UnboundLocalError,Raised when a local name is read before it has a value.,,632,names-types-and-values#unboundlocalerror
+Shadowing,A local name hiding an outer name that is spelled the same.,,632,names-types-and-values#shadowing
+sqrt(),math.sqrt() gives the square root as a float. E.g. math.sqrt(9) is 3.0.,,637,the-math-module#sqrt
+ceil(),math.ceil() rounds up to a whole number. E.g. math.ceil(2.1) is 3.,,637,the-math-module#ceil
+trunc(),math.trunc() drops the fraction. E.g. math.trunc(-2.5) is -2.,,637,the-math-module#trunc
+math module,The standard module with math functions such as sqrt() and ceil().,,637,the-math-module#math-module
+random.random(),"Gives a pseudorandom float from 0 up to, but not including, 1.",,642,the-random-module#random-random
+random.choice(),Picks one item from a sequence.,,642,the-random-module#random-choice
+random.sample(),Picks several items from a sequence without reusing a position.,,642,the-random-module#random-sample
+random module,The standard module for pseudorandom numbers and picks.,,642,the-random-module#random-module
+seed(),Sets the starting point of the random generator so results repeat.,,642,the-random-module#seed
+bool(),Turns a value into True or False. E.g. bool(0) is False.,,648,names-types-and-values#bool
+str(),Turns a value into text. E.g. str(5) is '5'.,,648,names-types-and-values#str
+NameError,Raised when a name has not been defined.,,653,names-types-and-values#nameerror
+issubclass(),Tells whether one class inherits from another.,,659,exception-families#issubclass
+sys.exit(),A function that ends the program by raising SystemExit.,,659,exception-families#sys-exit
+BaseException,The root class of every Python exception.,,659,exception-families#baseexception
+SystemExit,The exception raised by sys.exit(). It is not a subclass of Exception.,,659,exception-families#systemexit
+KeyboardInterrupt,The exception raised when you press Ctrl+C. It is not a subclass of Exception.,,659,exception-families#keyboardinterrupt
+ArithmeticError,The parent class of math errors such as ZeroDivisionError.,,669,exception-families#arithmeticerror
+LookupError,The parent class of IndexError and KeyError.,,669,exception-families#lookuperror
+Abstract exception,"A general parent class, such as LookupError, used to catch several related errors.",,669,exception-families#abstract-exception
+Propagation,An unhandled exception moving out of a function to whoever called it.,,681,errors-files-and-csv#propagation
+FileNotFoundError,Raised when you open a file that does not exist for reading.,,687,errors-files-and-csv#filenotfounderror
+writerow(),The CSV writer method that writes one list as one row.,,692,errors-files-and-csv#writerow
+CSV,"Comma-separated values: a text table with one row per line. E.g. a row such as name, age.",,692,errors-files-and-csv#csv
+csv.reader(),"Reads a CSV file row by row, giving each row as a list of strings.",,692,errors-files-and-csv#csv-reader
+csv.writer(),"Writes lists to a file as CSV rows, using writerow().",,692,errors-files-and-csv#csv-writer
+Expression,Code that produces a value. E.g. 2 + 3 is an expression.,,697,statements-names-and-errors#expression
+Statement,A complete instruction Python carries out. E.g. x = 5 is a statement.,,697,statements-names-and-errors#statement
+Walrus operator,"The := operator. It assigns a value inside an expression, e.g. while (n := n - 1) > 0.",,709,statements-names-and-errors#walrus
+Sentinel value,"A special value that tells a loop to stop, such as 0 or 'quit'.",,709,statements-names-and-errors#sentinel
+Namespace,"The table of names that exist in one place, such as a module or one function call.",,743,statements-names-and-errors#namespace
+UnsupportedOperation,"The error raised when a file's mode does not allow the action, such as writing to a read-only file.",,761,statements-names-and-errors#unsupportedoperation
+AttributeError,The error raised when an object has no attribute or method with that name.,,761,statements-names-and-errors#attributeerror
+Chained comparison,"Two comparisons written together, such as 1 < x < 5, true only when both hold.",,797,operators-and-booleans#chained-comparison

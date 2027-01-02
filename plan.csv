@@ -2,26 +2,100 @@ section,deck,pack,level,keywords,terms,kind,main_card_id
 Foundations & Control Flow,"Environment, Variables & Primitive Data Types",What function prints text to the console in Python?,1,Variable|Function|Class,Variable|Function|Class,teach,1
 Foundations & Control Flow,"Environment, Variables & Primitive Data Types",Which symbol starts a comment in Python?,1,Comment,Comment,teach,369
 Foundations & Control Flow,"Environment, Variables & Primitive Data Types",`___ hello.py` in a terminal runs the file.,1,Run a file,,teach,373
+Foundations & Control Flow,"Environment, Variables & Primitive Data Types",___ translates everything before running.,2,Interpreter|Compiler,Bytecode|Interpreter|Compiler,teach,395
+Foundations & Control Flow,"Environment, Variables & Primitive Data Types",___ covers the allowed words.,2,Lexis|Syntax|Semantics,Lexis|Syntax|Semantics,teach,401
+Foundations & Control Flow,"Environment, Variables & Primitive Data Types",___ is a valid variable name.,2,Keyword|Identifier,Keyword|Identifier|SyntaxError,teach,409
+Foundations & Control Flow,"Environment, Variables & Primitive Data Types",What is the value of `3e2`?,3,Scientific notation,Scientific notation,teach,415
+Foundations & Control Flow,"Environment, Variables & Primitive Data Types",The prefix ___ marks a hexadecimal number.,3,Binary|Octal|Hexadecimal,Binary|Octal|Hexadecimal,teach,419
+Foundations & Control Flow,"Environment, Variables & Primitive Data Types","`print(1, 2, ___='-')` displays `1-2`.",2,sep,sep=,teach,427
+Foundations & Control Flow,"Environment, Variables & Primitive Data Types","`print('Hi', ___='!')` displays `Hi!`.",2,end,end=,teach,431
+Foundations & Control Flow,"Environment, Variables & Primitive Data Types",Which one is an expression?,2,Expression|Statement,Expression|Statement,teach,697
+Foundations & Control Flow,"Environment, Variables & Primitive Data Types",What does this print?,2,Semicolons,,teach,789
 Foundations & Control Flow,Operators & Expressions,Which operator performs floor (integer) division in Python?,1,Modulo|Exponentiation|Boolean,Modulo|Exponentiation|Boolean,teach,8
 Foundations & Control Flow,Operators & Expressions,"Which operator means ""is not equal to""?",1,Comparison,,teach,381
+Foundations & Control Flow,Operators & Expressions,What does `6 / 2` give?,1,Arithmetic,,teach,435
+Foundations & Control Flow,Operators & Expressions,What does `-3 ** 2` give?,3,Operator binding|Unary minus,Unary operator,teach,440
+Foundations & Control Flow,Operators & Expressions,What does `0.1 + 0.2 == 0.3` give?,2,Float accuracy,round()|Floating-point,teach,452
+Foundations & Control Flow,Operators & Expressions,What does `6 & 3` give?,4,Bitwise AND|OR|XOR,Bitwise operators,teach,456
+Foundations & Control Flow,Operators & Expressions,What does `1 << 3` give?,4,Bit shifts|NOT,,teach,464
+Foundations & Control Flow,Operators & Expressions,What does `not True or True` give?,2,Boolean priority,,teach,470
+Foundations & Control Flow,Operators & Expressions,What does this print?,3,Booleans as numbers,Boolean,teach,793
+Foundations & Control Flow,Operators & Expressions,What does this print?,3,Chained comparisons,Chained comparison,teach,797
 Foundations & Control Flow,String Manipulation,"f'Hello, ___!' embeds the name variable in an f-string.",1,String|F-string|Indexing|List,String|F-string|Indexing|List,teach,15
+Foundations & Control Flow,String Manipulation,What does `'ab' * 2` give?,2,Shortcut operator|String operators,Shortcut operator,teach,446
+Foundations & Control Flow,String Manipulation,The escape ___ starts a new line.,2,Escape|Quotes,Escape sequence,teach,476
+Foundations & Control Flow,String Manipulation,What does `s[0] = 'J'` cause?,2,Multi-line|Immutability,,teach,482
+Foundations & Control Flow,String Manipulation,What does `'Python'[::-1]` give?,2,in|len|step,,teach,488
+Foundations & Control Flow,String Manipulation,What does `'new york'.title()` give?,2,upper|title,upper()|capitalize()|title()|swapcase(),teach,496
+Foundations & Control Flow,String Manipulation,"What does `'-'.join(['a', 'b'])` give?",3,find|replace|join,join()|replace(),teach,502
+Foundations & Control Flow,String Manipulation,"What does `'{}-{}'.format(1, 2)` give?",3,lstrip|format,rstrip()|lstrip()|format(),teach,510
+Foundations & Control Flow,String Manipulation,What does this print?,3,Format specs|Format fields,,teach,755
 Foundations & Control Flow,Conditional Logic,Order if/elif/else as they appear.,1,Truthy|Falsy|Ternary expression|None,Truthy|Falsy|Ternary expression|None,teach,22
 Foundations & Control Flow,Conditional Logic,What shows which lines belong inside an `if` block?,1,Indentation,Indentation,teach,377
+Foundations & Control Flow,Conditional Logic,What does this print?,2,Nested if|elif order,,teach,516
 Foundations & Control Flow,Loops & Iteration,for i in ___(5): loops from 0 through 4.,1,Iteration,Iteration,teach,29
+Foundations & Control Flow,Loops & Iteration,"What is `list(range(2, 9, 3))`?",2,range,range(),teach,522
+Foundations & Control Flow,Loops & Iteration,What does this print?,2,while|Infinite loop,,teach,527
+Foundations & Control Flow,Loops & Iteration,`if x > 0: ___` is a valid empty branch.,2,pass,pass statement,teach,533
+Foundations & Control Flow,Loops & Iteration,What does this print?,3,Nested loops,,teach,537
+Foundations & Control Flow,Loops & Iteration,What does this print?,3,while else,,teach,542
+Foundations & Control Flow,Loops & Iteration,What does this print?,3,Walrus operator|Sentinel value,Walrus operator|Sentinel value,teach,709
+Foundations & Control Flow,Loops & Iteration,What does this print?,3,Grid loops,,teach,715
+Foundations & Control Flow,Loops & Iteration,What does this print?,3,Loop variable after the loop,,teach,801
+Foundations & Control Flow,Loops & Iteration,What does this cause?,3,break outside a loop,SyntaxError,teach,805
 Core Data Structures,Lists,Lists are ___ — you can change them.,1,Slicing|Mutable|Immutable|Tuple,Slicing|Mutable|Immutable|Tuple,teach,36
+Core Data Structures,Lists,"What does `[1, 2, 3, 4][::2]` give?",2,List indexing|Step,,teach,546
+Core Data Structures,Lists,What does this print?,2,insert|index,index(),teach,552
+Core Data Structures,Lists,`a.___(3)` deletes the first value 3.,2,del|remove,del|remove(),teach,558
+Core Data Structures,Lists,"What does `3 not in [1, 2]` give?",2,in list|not in,,teach,564
+Core Data Structures,Lists,___ makes a separate copy of `a`.,3,Aliasing|Copy,,teach,570
+Core Data Structures,Lists,What is `m[1][0]` here?,3,Matrix|Cube,,teach,576
+Core Data Structures,Lists,What does this print?,2,Empty list|Mixed types,,teach,719
+Core Data Structures,Lists,What does this print?,3,Repeating and joining sequences,List|Tuple,teach,809
 Core Data Structures,Tuples & Sets,Tuples are ___ — their contents can't change.,1,Unpacking|TypeError,Unpacking|TypeError,teach,43
 Core Data Structures,Tuples & Sets,A Python ___ automatically removes duplicate values.,1,Set,Set,teach,46
+Core Data Structures,Tuples & Sets,___ is a one-item tuple.,2,One-item tuple|Nested tuple,,teach,582
+Core Data Structures,Tuples & Sets,`s.___(4)` puts 4 into set `s`.,2,Empty set|add|discard,discard(),teach,589
+Core Data Structures,Tuples & Sets,What does this print?,2,Empty tuple|Tuple uses,,teach,725
+Core Data Structures,Tuples & Sets,What does this print?,2,Set from list,,teach,767
 Core Data Structures,Dictionaries,person={'name':___} maps the key 'name' to 'Ada'.,2,Dictionary|Hashable|KeyError,Dictionary|Hashable|KeyError,teach,50
+Core Data Structures,Dictionaries,What does this print?,2,Add|Delete key,,teach,597
+Core Data Structures,Dictionaries,`list(d.___())` collects only the values.,2,Key check|values,values(),teach,603
 Core Data Structures,Comprehensions,squares=[n ___ for n in nums] squares each number.,2,Iterable|List comprehension|Generator|Optional,Iterable|List comprehension|Generator|Optional,teach,57
 Functions & Code Organization,Function Essentials,Complete the function definition for a function named greet.,2,Complete the function definition for a function named greet.,,teach,64
+Functions & Code Organization,Function Essentials,"In `f(5)`, the 5 is called: ___.",2,Parameter|Argument|None,Parameter|Argument,teach,609
+Functions & Code Organization,Function Essentials,What does this print?,4,Recursion,RecursionError|Recursion,teach,617
+Functions & Code Organization,Function Essentials,`def g(): ___ 1` makes `g` a generator.,4,yield,next()|yield,teach,622
+Functions & Code Organization,Function Essentials,What does this print?,2,Why functions|Call order,,teach,731
+Functions & Code Organization,Function Essentials,Which function header is allowed?,3,Order of default parameters,Parameter,teach,813
 Functions & Code Organization,Advanced Function Arguments & Lambdas,def total(___args): collects extra positional arguments.,2,Positional argument,Positional argument,teach,71
 Functions & Code Organization,Advanced Function Arguments & Lambdas,def show(___kwargs): collects extra keyword arguments.,2,Lambda,Lambda,teach,72
+Functions & Code Organization,Advanced Function Arguments & Lambdas,Which call is a syntax error?,3,Argument order,Keyword argument,teach,627
+Functions & Code Organization,Advanced Function Arguments & Lambdas,What does this print?,3,args tuple|kwargs dict,,teach,737
 Functions & Code Organization,Variable Scope,"Name the scope order: Local, Enclosing, Global, Built-in.",2,Scope|LEGB rule|Module,Scope|LEGB rule|Module,teach,77
+Functions & Code Organization,Variable Scope,What does this print?,3,Shadowing,UnboundLocalError|Shadowing,teach,632
+Functions & Code Organization,Variable Scope,What does this print?,3,Namespace,Namespace,teach,743
+Functions & Code Organization,Variable Scope,What does this print?,3,Changing a global list,Mutable,teach,817
 Functions & Code Organization,Modules & Packages,___ math import sqrt imports just sqrt from math.,2,___ math import sqrt imports just sqrt from math.,,teach,84
+Functions & Code Organization,Modules & Packages,What does `math.ceil(2.1)` give?,2,math module,sqrt()|ceil()|trunc()|math module,teach,637
+Functions & Code Organization,Modules & Packages,`random.random()` returns a float:,3,random module,random.random()|random.choice()|random.sample()|random module|seed(),teach,642
+Functions & Code Organization,Modules & Packages,What does this print?,2,Importing,,teach,751
 Input/Output & Error Handling,User Input & Basic Type Conversion,Which function reads a typed line from the user?,2,Type conversion|ValueError|IndexError,Type conversion|ValueError|IndexError,teach,90
+Input/Output & Error Handling,User Input & Basic Type Conversion,`'Age ' + ___(7)` builds a string.,1,str conversion,bool()|str(),teach,648
 Input/Output & Error Handling,Exception Handling,"Order try, except, else, finally.",3,Exception|ZeroDivisionError,Exception|ZeroDivisionError,teach,97
+Input/Output & Error Handling,Exception Handling,Using an undefined name raises ___.,3,Common errors,NameError,teach,653
+Input/Output & Error Handling,Exception Handling,___ is the root exception class.,4,BaseException|Exception|SystemExit|KeyboardInterrupt,issubclass()|sys.exit()|BaseException|SystemExit|KeyboardInterrupt,teach,659
+Input/Output & Error Handling,Exception Handling,`ZeroDivisionError` is a child of ___.,4,ArithmeticError|LookupError,ArithmeticError|LookupError|Abstract exception,teach,669
+Input/Output & Error Handling,Exception Handling,Put ___ after the specific branches.,4,Except order,,teach,675
+Input/Output & Error Handling,Exception Handling,What does this print?,4,Propagation|Delegating,Propagation,teach,681
 Input/Output & Error Handling,File I/O Basics,___ open('data.txt') as f: safely opens a file.,3,File I/O,File I/O,teach,104
 Input/Output & Error Handling,File I/O Basics,`f.___('hi')` writes text to an open file.,2,write(),write(),teach,386
+Input/Output & Error Handling,File I/O Basics,Reading a missing file raises ___.,3,File errors,FileNotFoundError,teach,687
+Input/Output & Error Handling,File I/O Basics,`csv.reader()` gives each row as:,3,CSV,writerow()|CSV|csv.reader()|csv.writer(),teach,692
+Input/Output & Error Handling,File I/O Basics,What does this print?,3,CSV rows,,teach,747
+Input/Output & Error Handling,File I/O Basics,What does this cause?,3,UnsupportedOperation|AttributeError,UnsupportedOperation|AttributeError,teach,761
+Input/Output & Error Handling,File I/O Basics,What does this cause?,2,Module limits,,teach,771
+Input/Output & Error Handling,File I/O Basics,What does this print?,3,Quoted CSV,,teach,775
 Object-Oriented Programming (OOP) Essentials,Classes & Objects,Complete the class definition for a class named Dog.,3,Instance|Method|Self,Instance|Method|Self,teach,111
 Object-Oriented Programming (OOP) Essentials,Constructors & Instance vs. Class State,"Name Python's constructor, run when an instance is made.",3,Attribute|Constructor,Attribute|Constructor,teach,117
 Object-Oriented Programming (OOP) Essentials,Inheritance & Polymorphism,class Cat(___): makes Cat inherit from Animal.,3,Inheritance|Overriding|Polymorphism,Inheritance|Overriding|Polymorphism,teach,123
@@ -34,5 +108,6 @@ Modern Fundamentals & Code Quality,Virtual Environments & Package Management,Whi
 Modern Fundamentals & Code Quality,Virtual Environments & Package Management,"After creating a venv, what makes your terminal use it?",4,Activation,,teach,390
 Modern Fundamentals & Code Quality,Type Hints & Code Style,def greet(age:int)->___: means greet returns a string.,4,Type hint,Type hint,teach,155
 Modern Fundamentals & Code Quality,Type Hints & Code Style,Python's official style guide is called ___.,4,Docstring|PEP 8,Docstring|PEP 8,teach,158
+Modern Fundamentals & Code Quality,Type Hints & Code Style,Which line follows PEP 8 names and spacing?,2,PEP 8 names|Assignment spacing,,teach,703
 Review,Recap: Key Terms,Recap pack 30,4,Modulo|Exponentiation|F-string|Indexing|Falsy|Ternary expression|Slicing|Unpacking|Hashable|List comprehension|Generator|Positional argument|Scope|LEGB rule|Type conversion|IndexError,,review,317
 Review,Recap: Key Terms,Recap pack 31,4,ZeroDivisionError|File I/O|Constructor|Inheritance|Overriding|Polymorphism|Encapsulation|Name mangling|Decorator|Higher-order function|Sort key|Virtual environment|requirements.txt|Type hint|Docstring|PEP 8,,review,322

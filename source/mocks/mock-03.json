@@ -1,0 +1,468 @@
+{
+  "id": "mock-03",
+  "title": "Simulated Exam 3",
+  "minutes": 50,
+  "sections": [
+    {
+      "title": "PCEP-30-03",
+      "pass": 25,
+      "questions": [
+        {
+          "prompt": "Which term describes the set of words and symbols a language allows?",
+          "options": [
+            "Logic",
+            "Lexis",
+            "Syntax",
+            "Semantics"
+          ],
+          "answer": [
+            "Lexis"
+          ],
+          "explain": "Lexis is the vocabulary of the language."
+        },
+        {
+          "prompt": "What happens when this code is run?\n\nx = 5\n  y = 6\nprint(x + y)",
+          "options": [
+            "IndentationError",
+            "It prints 56",
+            "It prints 5",
+            "It prints 11"
+          ],
+          "answer": [
+            "IndentationError"
+          ],
+          "explain": "A line may not be indented without a block to belong to."
+        },
+        {
+          "prompt": "What is the output?\n\nprint(type('12'), type(12))",
+          "options": [
+            "<class 'str'> <class 'str'>",
+            "<class 'str'> <class 'int'>",
+            "<class 'int'> <class 'str'>",
+            "<class 'int'> <class 'int'>"
+          ],
+          "answer": [
+            "<class 'str'> <class 'int'>"
+          ],
+          "explain": "Quotes make a string."
+        },
+        {
+          "prompt": "Which of these is a valid variable name?",
+          "options": [
+            "_total2",
+            "total-2",
+            "2total",
+            "for"
+          ],
+          "answer": [
+            "_total2"
+          ],
+          "explain": "A name may start with an underscore or a letter and cannot be a keyword."
+        },
+        {
+          "prompt": "What is the output?\n\nprint(10 / 5)",
+          "options": [
+            "0.5",
+            "2.5",
+            "2",
+            "2.0"
+          ],
+          "answer": [
+            "2.0"
+          ],
+          "explain": "The / operator always returns a float."
+        },
+        {
+          "prompt": "The user types 4 and then 5. What is printed?\n\na = input()\nb = input()\nprint(a + b)",
+          "options": [
+            "TypeError",
+            "9",
+            "45",
+            "4 5"
+          ],
+          "answer": [
+            "45"
+          ],
+          "explain": "input() returns strings, so they are joined."
+        },
+        {
+          "prompt": "What is the output?\n\na = []\nif a:\n    print('full')\nprint('done')",
+          "options": [
+            "[]",
+            "full\ndone",
+            "full",
+            "done"
+          ],
+          "answer": [
+            "done"
+          ],
+          "explain": "An empty list is falsy."
+        },
+        {
+          "prompt": "What is the output?\n\nx = 5\nif x == 5:\n    x += 1\nelif x == 6:\n    x += 1\nprint(x)",
+          "options": [
+            "7",
+            "6",
+            "5",
+            "8"
+          ],
+          "answer": [
+            "6"
+          ],
+          "explain": "The elif is skipped once the if has run."
+        },
+        {
+          "prompt": "What is the output?\n\nn = 15\nif n % 3 == 0:\n    if n % 5 == 0:\n        print('FB')\n    else:\n        print('F')",
+          "options": [
+            "F",
+            "FB",
+            "B",
+            "F\nFB"
+          ],
+          "answer": [
+            "FB"
+          ],
+          "explain": "15 divides by both."
+        },
+        {
+          "prompt": "How many times is the word hi printed?\n\ni = 10\nwhile i < 5:\n    print('hi')\n    i += 1",
+          "options": [
+            "Five times",
+            "Ten times",
+            "Forever",
+            "Zero times"
+          ],
+          "answer": [
+            "Zero times"
+          ],
+          "explain": "The test is false before the first pass."
+        },
+        {
+          "prompt": "What is the output?\n\nfor c in 'abc':\n    print(c, end='-')",
+          "options": [
+            "abc-",
+            "-a-b-c",
+            "a-b-c-",
+            "a-b-c"
+          ],
+          "answer": [
+            "a-b-c-"
+          ],
+          "explain": "end is written after every item."
+        },
+        {
+          "prompt": "What is the output?\n\nprint(list(range(-3, 0)))",
+          "options": [
+            "[]",
+            "[-3, -2, -1, 0]",
+            "[0, -1, -2]",
+            "[-3, -2, -1]"
+          ],
+          "answer": [
+            "[-3, -2, -1]"
+          ],
+          "explain": "The stop value 0 is excluded."
+        },
+        {
+          "prompt": "What is the output?\n\nfor a in 'ab':\n    for b in '12':\n        print(a + b, end=' ')",
+          "options": [
+            "a1 b1 a2 b2",
+            "a1 b2",
+            "a1 a2 b1 b2",
+            "ab 12"
+          ],
+          "answer": [
+            "a1 a2 b1 b2"
+          ],
+          "explain": "Every letter is paired with every digit."
+        },
+        {
+          "prompt": "What is the output?\n\nfor i in range(4):\n    if i == 2:\n        pass\n    print(i, end='')",
+          "options": [
+            "013",
+            "01",
+            "0123",
+            "2"
+          ],
+          "answer": [
+            "0123"
+          ],
+          "explain": "pass does nothing."
+        },
+        {
+          "prompt": "What is the output?\n\na = [5, 6, 7]\nprint(a[-1] + a[0])",
+          "options": [
+            "11",
+            "75",
+            "13",
+            "12"
+          ],
+          "answer": [
+            "12"
+          ],
+          "explain": "The last item is 7 and the first is 5."
+        },
+        {
+          "prompt": "What is the output?\n\na = [5, 8, 5]\ndel a[0]\nprint(a, a.index(5))",
+          "options": [
+            "[8, 5] 1",
+            "[8] 1",
+            "[5, 8] 0",
+            "[8, 5] 0"
+          ],
+          "answer": [
+            "[8, 5] 1"
+          ],
+          "explain": "After deleting the first 5, the other is at index 1."
+        },
+        {
+          "prompt": "What is the output?\n\na = [[1], [2]]\nb = a[:]\nb[0].append(5)\nprint(a)",
+          "options": [
+            "[[5], [2]]",
+            "[[1, 5], [2]]",
+            "[[1], [2], 5]",
+            "[[1], [2]]"
+          ],
+          "answer": [
+            "[[1, 5], [2]]"
+          ],
+          "explain": "A slice copies only the outer level."
+        },
+        {
+          "prompt": "What is the output?\n\nt = (1, 2, 3, 4)\nprint(t[1:3])",
+          "options": [
+            "(1, 2)",
+            "(2, 3, 4)",
+            "(2, 3)",
+            "[2, 3]"
+          ],
+          "answer": [
+            "(2, 3)"
+          ],
+          "explain": "Slicing a tuple gives a tuple."
+        },
+        {
+          "prompt": "What is the output?\n\ns = {10, 20}\ns.add(10)\ns.add(30)\nprint(len(s))",
+          "options": [
+            "4",
+            "2",
+            "3",
+            "KeyError"
+          ],
+          "answer": [
+            "3"
+          ],
+          "explain": "Adding an existing value changes nothing."
+        },
+        {
+          "prompt": "What is the output?\n\nd = {'a': 1}\nprint(d['b'])",
+          "options": [
+            "KeyError",
+            "IndexError",
+            "None",
+            "0"
+          ],
+          "answer": [
+            "KeyError"
+          ],
+          "explain": "The key b does not exist."
+        },
+        {
+          "prompt": "What is the output?\n\ns = 'abc'\ns[0] = 'z'\nprint(s)",
+          "options": [
+            "TypeError",
+            "zbc",
+            "abc",
+            "IndexError"
+          ],
+          "answer": [
+            "TypeError"
+          ],
+          "explain": "Strings cannot be changed in place."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('.'.join(['1', '2', '3']))",
+          "options": [
+            "123.",
+            "1.2.3",
+            "['1.2.3']",
+            ".1.2.3"
+          ],
+          "answer": [
+            "1.2.3"
+          ],
+          "explain": "The dot is placed between the items."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('{} and {}'.format('tea', 'milk'))",
+          "options": [
+            "tea and milk",
+            "milk and tea",
+            "tea and tea",
+            "{} and {}"
+          ],
+          "answer": [
+            "tea and milk"
+          ],
+          "explain": "format() fills the braces in order."
+        },
+        {
+          "prompt": "What is the main reason to write a function?",
+          "options": [
+            "To make the program run faster",
+            "To make its lines run only once",
+            "To reuse a block of code",
+            "To avoid passing values around"
+          ],
+          "answer": [
+            "To reuse a block of code"
+          ],
+          "explain": "A function is defined once and called many times."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(n):\n    if n > 0:\n        return 'pos'\nprint(f(-1))",
+          "options": [
+            "NameError",
+            "pos",
+            "-1",
+            "None"
+          ],
+          "answer": [
+            "None"
+          ],
+          "explain": "No return statement is reached."
+        },
+        {
+          "prompt": "In def area(width, height): what are width and height?",
+          "options": [
+            "Global variables",
+            "Arguments",
+            "Return values",
+            "Parameters"
+          ],
+          "answer": [
+            "Parameters"
+          ],
+          "explain": "Names in the definition are parameters."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(**kw):\n    print(type(kw).__name__)\nf(a=1)",
+          "options": [
+            "tuple",
+            "dict",
+            "set",
+            "list"
+          ],
+          "answer": [
+            "dict"
+          ],
+          "explain": "**kwargs collects named values into a dictionary."
+        },
+        {
+          "prompt": "What is the output?\n\nx = 3\ndef f():\n    return x * 2\nprint(f())",
+          "options": [
+            "6",
+            "UnboundLocalError",
+            "3",
+            "NameError"
+          ],
+          "answer": [
+            "6"
+          ],
+          "explain": "Reading a global name needs no declaration."
+        },
+        {
+          "prompt": "What is the output?\n\nd = {'a': 1}\nprint(d['z'])",
+          "options": [
+            "None",
+            "IndexError",
+            "KeyError",
+            "ValueError"
+          ],
+          "answer": [
+            "KeyError"
+          ],
+          "explain": "A missing dictionary key raises KeyError."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(a, b):\n    try:\n        return a / b\n    except ZeroDivisionError:\n        return -1\nprint(f(4, 2), f(1, 0))",
+          "options": [
+            "2 -1",
+            "2.0 0",
+            "2.0 -1",
+            "ZeroDivisionError"
+          ],
+          "answer": [
+            "2.0 -1"
+          ],
+          "explain": "The second call is handled."
+        },
+        {
+          "prompt": "What is the output?\n\nwith open('n.txt', 'w') as f:\n    f.write('a')\nwith open('n.txt', 'a') as f:\n    f.write('b')\nwith open('n.txt') as f:\n    print(f.read())",
+          "options": [
+            "a",
+            "ab",
+            "b",
+            "ba"
+          ],
+          "answer": [
+            "ab"
+          ],
+          "explain": "Mode 'a' adds to the end."
+        },
+        {
+          "prompt": "What is the output?\n\nimport csv\nfor r in csv.reader(['3,4']):\n    print(r[0] + r[1])",
+          "options": [
+            "7",
+            "TypeError",
+            "3,4",
+            "34"
+          ],
+          "answer": [
+            "34"
+          ],
+          "explain": "CSV values are strings, so + joins them."
+        },
+        {
+          "prompt": "What is the output?\n\nimport math\nprint(sqrt(16))",
+          "options": [
+            "4",
+            "TypeError",
+            "4.0",
+            "NameError"
+          ],
+          "answer": [
+            "NameError"
+          ],
+          "explain": "After import math, write math.sqrt."
+        },
+        {
+          "prompt": "What is the output?\n\nimport math\nprint(math.floor(-2.5))",
+          "options": [
+            "-3",
+            "2",
+            "-2",
+            "-2.5"
+          ],
+          "answer": [
+            "-3"
+          ],
+          "explain": "Rounding down moves towards negative infinity."
+        },
+        {
+          "prompt": "What is random.seed() for?",
+          "options": [
+            "Making results repeatable",
+            "Sorting a list",
+            "Rounding a number",
+            "Making numbers more random"
+          ],
+          "answer": [
+            "Making results repeatable"
+          ],
+          "explain": "A fixed seed gives the same sequence each run."
+        }
+      ]
+    }
+  ]
+}

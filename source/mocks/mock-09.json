@@ -1,0 +1,468 @@
+{
+  "id": "mock-09",
+  "title": "Simulated Exam 9",
+  "minutes": 50,
+  "sections": [
+    {
+      "title": "PCEP-30-03",
+      "pass": 25,
+      "questions": [
+        {
+          "prompt": "A program is well formed, but it divides a price by a name. Which part of the language is broken?",
+          "options": [
+            "Syntax",
+            "Indentation",
+            "Semantics",
+            "Lexis"
+          ],
+          "answer": [
+            "Semantics"
+          ],
+          "explain": "The statement parses but has no sensible meaning."
+        },
+        {
+          "prompt": "Which of these is a statement but not an expression?",
+          "options": [
+            "count + 10",
+            "count > 10",
+            "10",
+            "count = 10"
+          ],
+          "answer": [
+            "count = 10"
+          ],
+          "explain": "An assignment performs an action and produces no value of its own."
+        },
+        {
+          "prompt": "What is the output?\n\nprint(True + 1, False * 5)",
+          "options": [
+            "True1 False5",
+            "2 0",
+            "TypeError",
+            "1 0"
+          ],
+          "answer": [
+            "2 0"
+          ],
+          "explain": "True counts as 1 and False as 0."
+        },
+        {
+          "prompt": "What is the output?\n\na = b = 'x'\nb = 'y'\nprint(a, b)",
+          "options": [
+            "x y",
+            "x x",
+            "y y",
+            "y x"
+          ],
+          "answer": [
+            "x y"
+          ],
+          "explain": "Assigning a new value to b does not change a."
+        },
+        {
+          "prompt": "What is the output?\n\nprint(True or False and not True)",
+          "options": [
+            "True",
+            "TypeError",
+            "False",
+            "None"
+          ],
+          "answer": [
+            "True"
+          ],
+          "explain": "not, then and, then or."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('Total:', 5, sep=' $')",
+          "options": [
+            "Total: 5$",
+            "$Total: 5",
+            "Total:$5",
+            "Total: $5"
+          ],
+          "answer": [
+            "Total: $5"
+          ],
+          "explain": "The separator is a space followed by a dollar sign."
+        },
+        {
+          "prompt": "What is the output?\n\nname = ''\nif name:\n    print('hello', name)\nelse:\n    print('no name')",
+          "options": [
+            "Nothing is printed",
+            "hello no name",
+            "hello",
+            "no name"
+          ],
+          "answer": [
+            "no name"
+          ],
+          "explain": "An empty string counts as false."
+        },
+        {
+          "prompt": "What is the output?\n\nm = 3\nif m == 1:\n    d = 31\nelif m == 2:\n    d = 28\nelif m == 3:\n    d = 31\nelse:\n    d = 30\nprint(d)",
+          "options": [
+            "31",
+            "28",
+            "3",
+            "30"
+          ],
+          "answer": [
+            "31"
+          ],
+          "explain": "The third condition matches."
+        },
+        {
+          "prompt": "What is the output?\n\np = True\nq = False\nif not (p and q):\n    print('go')\nelse:\n    print('stop')",
+          "options": [
+            "go\nstop",
+            "True",
+            "go",
+            "stop"
+          ],
+          "answer": [
+            "go"
+          ],
+          "explain": "p and q is False, so its negation is True."
+        },
+        {
+          "prompt": "What does the := operator do?",
+          "options": [
+            "Assigns a value inside an expression",
+            "Divides and assigns",
+            "Compares two values for equality",
+            "Declares a constant"
+          ],
+          "answer": [
+            "Assigns a value inside an expression"
+          ],
+          "explain": "The walrus operator assigns and returns the value."
+        },
+        {
+          "prompt": "What is the output?\n\nout = []\nfor w in ['hi', 'you']:\n    out.append(len(w))\nprint(out)",
+          "options": [
+            "[2, 3]",
+            "5",
+            "['hi', 'you']",
+            "[3, 2]"
+          ],
+          "answer": [
+            "[2, 3]"
+          ],
+          "explain": "The lengths are collected in order."
+        },
+        {
+          "prompt": "What is the output?\n\na = [7, 8, 9]\nfor i in range(len(a) - 1, -1, -1):\n    print(a[i], end='')",
+          "options": [
+            "210",
+            "987",
+            "98",
+            "789"
+          ],
+          "answer": [
+            "987"
+          ],
+          "explain": "The indexes run 2, 1, 0."
+        },
+        {
+          "prompt": "What is the output?\n\nfound = 0\nfor i in range(5):\n    for j in range(5):\n        if i * j == 6:\n            found += 1\nprint(found)",
+          "options": [
+            "1",
+            "4",
+            "2",
+            "0"
+          ],
+          "answer": [
+            "2"
+          ],
+          "explain": "The pairs are (2, 3) and (3, 2)."
+        },
+        {
+          "prompt": "What happens when this code runs?\n\nx = 1\nif x:\n    break",
+          "options": [
+            "It prints 1",
+            "Nothing happens",
+            "The program ends normally",
+            "SyntaxError"
+          ],
+          "answer": [
+            "SyntaxError"
+          ],
+          "explain": "break is only allowed inside a loop."
+        },
+        {
+          "prompt": "What is the output?\n\na = [1, 2]\nb = a[:]\nb[0] = 9\nprint(a, b)",
+          "options": [
+            "[1, 2] [1, 2]",
+            "[1, 2] [9, 2]",
+            "[9, 2] [1, 2]",
+            "[9, 2] [9, 2]"
+          ],
+          "answer": [
+            "[1, 2] [9, 2]"
+          ],
+          "explain": "The full slice makes a copy."
+        },
+        {
+          "prompt": "What is the output?\n\na = [6, 1]\nprint(2 not in a, len(a))",
+          "options": [
+            "False 2",
+            "True 2",
+            "True 1",
+            "False 1"
+          ],
+          "answer": [
+            "True 2"
+          ],
+          "explain": "2 is not an item of the list."
+        },
+        {
+          "prompt": "What is the output?\n\ncube = [[[1, 2]], [[3, 4]]]\nprint(cube[1][0][0])",
+          "options": [
+            "4",
+            "3",
+            "IndexError",
+            "1"
+          ],
+          "answer": [
+            "3"
+          ],
+          "explain": "Second block, first row, first value."
+        },
+        {
+          "prompt": "What is the output?\n\nt = (5, 1, 4)\nprint(sorted(t))",
+          "options": [
+            "(5, 1, 4)",
+            "(1, 4, 5)",
+            "[1, 4, 5]",
+            "AttributeError"
+          ],
+          "answer": [
+            "[1, 4, 5]"
+          ],
+          "explain": "sorted() always returns a list."
+        },
+        {
+          "prompt": "What is the output?\n\ns = set([4, 4, 5])\nprint(5 in s, 6 not in s)",
+          "options": [
+            "False True",
+            "True True",
+            "True False",
+            "False False"
+          ],
+          "answer": [
+            "True True"
+          ],
+          "explain": "in and not in test membership."
+        },
+        {
+          "prompt": "What is the output?\n\nd = {}\nfor ch in 'aab':\n    d[ch] = d.get(ch, 0) + 1\nprint(d)",
+          "options": [
+            "{'a': 1, 'a': 1, 'b': 1}",
+            "{'a': 2, 'b': 1}",
+            "{'a': 1, 'b': 1}",
+            "KeyError"
+          ],
+          "answer": [
+            "{'a': 2, 'b': 1}"
+          ],
+          "explain": "get() supplies 0 for a letter not seen yet."
+        },
+        {
+          "prompt": "What is the output?\n\ns = '''a\nb'''\nprint(len(s))",
+          "options": [
+            "3",
+            "4",
+            "SyntaxError",
+            "2"
+          ],
+          "answer": [
+            "3"
+          ],
+          "explain": "The line break inside triple quotes is one character."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('xxhixx'.rstrip('x') + '!')",
+          "options": [
+            "hixx!",
+            "xxhixx!",
+            "hi!",
+            "xxhi!"
+          ],
+          "answer": [
+            "xxhi!"
+          ],
+          "explain": "rstrip() trims the right side only."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('%.1f' % 3.14159)",
+          "options": [
+            "3.1",
+            "%.1f",
+            "3.14159",
+            "3.2"
+          ],
+          "answer": [
+            "3.1"
+          ],
+          "explain": "%.1f keeps one decimal place."
+        },
+        {
+          "prompt": "Which is a valid function name?",
+          "options": [
+            "load-data",
+            "for",
+            "_load_data",
+            "3load"
+          ],
+          "answer": [
+            "_load_data"
+          ],
+          "explain": "Names use letters, digits and underscores, and cannot be keywords."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(x):\n    print(x * 2)\ny = f(3)\nprint(y)",
+          "options": [
+            "6",
+            "6\n6",
+            "6\nNone",
+            "None"
+          ],
+          "answer": [
+            "6\nNone"
+          ],
+          "explain": "print shows a value; without return the result is None."
+        },
+        {
+          "prompt": "Which function header is invalid?",
+          "options": [
+            "def f(a=1, b):",
+            "def f(a, b=1):",
+            "def f(a, b):",
+            "def f(a=1, b=2):"
+          ],
+          "answer": [
+            "def f(a=1, b):"
+          ],
+          "explain": "A parameter without a default cannot follow one with a default."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(a, **more):\n    print(a, more)\nf(a=1, b=2)",
+          "options": [
+            "1 {'a': 1, 'b': 2}",
+            "1 {'b': 2}",
+            "1 2",
+            "TypeError"
+          ],
+          "answer": [
+            "1 {'b': 2}"
+          ],
+          "explain": "a is taken by the parameter; the rest goes to more."
+        },
+        {
+          "prompt": "What is the output?\n\nitems = []\ndef put():\n    items.append(1)\nput()\nprint(items)",
+          "options": [
+            "NameError",
+            "[]",
+            "UnboundLocalError",
+            "[1]"
+          ],
+          "answer": [
+            "[1]"
+          ],
+          "explain": "Changing a global list needs no global statement."
+        },
+        {
+          "prompt": "What is the output?\n\nt = (1, 2)\nprint(t[5])",
+          "options": [
+            "IndexError",
+            "ValueError",
+            "KeyError",
+            "TypeError"
+          ],
+          "answer": [
+            "IndexError"
+          ],
+          "explain": "Position 5 does not exist."
+        },
+        {
+          "prompt": "What is the output?\n\ntry:\n    x = int('7')\n    print(x, end=' ')\n    print(x / 0)\nexcept ValueError:\n    print('V')\nexcept ZeroDivisionError:\n    print('Z')",
+          "options": [
+            "7",
+            "Z",
+            "7 V",
+            "7 Z"
+          ],
+          "answer": [
+            "7 Z"
+          ],
+          "explain": "The first print runs, then the division selects the second branch."
+        },
+        {
+          "prompt": "What is the output?\n\nwith open('n.txt', 'w') as f:\n    f.write(5)",
+          "options": [
+            "NameError",
+            "TypeError",
+            "ValueError",
+            "Nothing is printed"
+          ],
+          "answer": [
+            "TypeError"
+          ],
+          "explain": "write() accepts only strings."
+        },
+        {
+          "prompt": "What is the output?\n\nimport csv\nwith open('d.csv', 'w', newline='') as f:\n    w = csv.writer(f)\n    for n in range(3):\n        w.writerow([n, n * n])\nwith open('d.csv', newline='') as f:\n    print(len(list(csv.reader(f))))",
+          "options": [
+            "2",
+            "6",
+            "1",
+            "3"
+          ],
+          "answer": [
+            "3"
+          ],
+          "explain": "Each writerow() call adds one row."
+        },
+        {
+          "prompt": "Where is an import statement usually placed?",
+          "options": [
+            "Just after the line that first uses it",
+            "At the end of the file",
+            "At the top of the file",
+            "Inside the last function of the file"
+          ],
+          "answer": [
+            "At the top of the file"
+          ],
+          "explain": "Imports at the top make the names available below."
+        },
+        {
+          "prompt": "What is the output?\n\nimport math\nprint(math.trunc(9.99) + math.ceil(0.01))",
+          "options": [
+            "10.0",
+            "9",
+            "10",
+            "11"
+          ],
+          "answer": [
+            "10"
+          ],
+          "explain": "9 plus 1 is 10."
+        },
+        {
+          "prompt": "What is the output?\n\nimport random\na = [5, 6, 7]\nrandom.sample(a, 2)\nprint(a)",
+          "options": [
+            "[6, 5, 7]",
+            "[5, 6]",
+            "[5, 6, 7]",
+            "[7]"
+          ],
+          "answer": [
+            "[5, 6, 7]"
+          ],
+          "explain": "sample() returns a new list and leaves the original alone."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "id": "mock-06",
+  "title": "Simulated Exam 6",
+  "minutes": 50,
+  "sections": [
+    {
+      "title": "PCEP-30-03",
+      "pass": 25,
+      "questions": [
+        {
+          "prompt": "A statement uses only real Python symbols, but a closing bracket is missing. What kind of error is this?",
+          "options": [
+            "Runtime type error",
+            "Semantic error",
+            "Lexical error",
+            "Syntax error"
+          ],
+          "answer": [
+            "Syntax error"
+          ],
+          "explain": "The arrangement of symbols is wrong."
+        },
+        {
+          "prompt": "How many instructions does this line contain?\n\na = 1; b = 2; print(a + b)",
+          "options": [
+            "It is invalid",
+            "One",
+            "Two",
+            "Three"
+          ],
+          "answer": [
+            "Three"
+          ],
+          "explain": "A semicolon can separate instructions on one line."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('He said \"go\"')",
+          "options": [
+            "'He said \"go\"'",
+            "He said go",
+            "He said \"go\"",
+            "SyntaxError"
+          ],
+          "answer": [
+            "He said \"go\""
+          ],
+          "explain": "Double quotes may appear inside a single-quoted string."
+        },
+        {
+          "prompt": "What is the output?\n\nx = 5\ny = x\nx = 8\nprint(y)",
+          "options": [
+            "13",
+            "None",
+            "8",
+            "5"
+          ],
+          "answer": [
+            "5"
+          ],
+          "explain": "Rebinding x does not change y."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('ab' * 3)",
+          "options": [
+            "TypeError",
+            "aaabbb",
+            "ab3",
+            "ababab"
+          ],
+          "answer": [
+            "ababab"
+          ],
+          "explain": "Multiplying a string repeats it."
+        },
+        {
+          "prompt": "The user types 7. What is printed?\n\nx = input()\nprint(x * 3)",
+          "options": [
+            "21",
+            "TypeError",
+            "777",
+            "10"
+          ],
+          "answer": [
+            "777"
+          ],
+          "explain": "The input stays a string."
+        },
+        {
+          "prompt": "What is the output?\n\nx = None\nif not x:\n    print('empty')\nelse:\n    print('set')",
+          "options": [
+            "set",
+            "TypeError",
+            "empty",
+            "None"
+          ],
+          "answer": [
+            "empty"
+          ],
+          "explain": "None is falsy."
+        },
+        {
+          "prompt": "What is the output?\n\nn = 0\nif n > 0:\n    print('plus')\nelif n < 0:\n    print('minus')\nelse:\n    print('zero')",
+          "options": [
+            "zero",
+            "Nothing is printed",
+            "minus",
+            "plus"
+          ],
+          "answer": [
+            "zero"
+          ],
+          "explain": "Both conditions are false, so else runs."
+        },
+        {
+          "prompt": "What is the output?\n\nage = 20\nmember = False\nif age >= 18:\n    if member:\n        fee = 5\n    else:\n        fee = 8\nelse:\n    fee = 3\nprint(fee)",
+          "options": [
+            "5",
+            "3",
+            "8",
+            "NameError"
+          ],
+          "answer": [
+            "8"
+          ],
+          "explain": "An adult who is not a member pays 8."
+        },
+        {
+          "prompt": "What is the output?\n\na = [1, 2, 3]\nwhile a:\n    print(a.pop(), end='')",
+          "options": [
+            "321",
+            "3",
+            "123",
+            "32"
+          ],
+          "answer": [
+            "321"
+          ],
+          "explain": "pop() takes the last item until the list is empty."
+        },
+        {
+          "prompt": "What is the output?\n\nfor i in range(3):\n    i = 10\nprint(i)",
+          "options": [
+            "10",
+            "2",
+            "NameError",
+            "3"
+          ],
+          "answer": [
+            "10"
+          ],
+          "explain": "After the loop i holds its last assigned value."
+        },
+        {
+          "prompt": "What is the output?\n\nprint(list(range(3, 1)))",
+          "options": [
+            "[3]",
+            "[]",
+            "[3, 2]",
+            "[1, 2]"
+          ],
+          "answer": [
+            "[]"
+          ],
+          "explain": "With a step of 1 nothing lies between 3 and 1."
+        },
+        {
+          "prompt": "What is the output?\n\ng = [[1, 2], [3]]\ns = 0\nfor row in g:\n    for v in row:\n        s += v\nprint(s)",
+          "options": [
+            "5",
+            "6",
+            "2",
+            "3"
+          ],
+          "answer": [
+            "6"
+          ],
+          "explain": "All the values are added."
+        },
+        {
+          "prompt": "Which statement can be used as a placeholder for a block that is not written yet?",
+          "options": [
+            "pass",
+            "break",
+            "skip",
+            "continue"
+          ],
+          "answer": [
+            "pass"
+          ],
+          "explain": "pass is a statement that does nothing."
+        },
+        {
+          "prompt": "What is the output?\n\na = [1, 2, 3]\nprint(a[5:])",
+          "options": [
+            "None",
+            "[]",
+            "IndexError",
+            "[3]"
+          ],
+          "answer": [
+            "[]"
+          ],
+          "explain": "A slice outside the list is empty."
+        },
+        {
+          "prompt": "What is the output?\n\na = [1, 2, 3]\nx = a.pop(1)\nprint(x, a)",
+          "options": [
+            "1 [2, 3]",
+            "2 [1, 2, 3]",
+            "2 [1, 3]",
+            "3 [1, 2]"
+          ],
+          "answer": [
+            "2 [1, 3]"
+          ],
+          "explain": "pop(1) removes and returns the item at index 1."
+        },
+        {
+          "prompt": "What is the output?\n\nm = [[0, 0], [0, 0]]\nm[0][1] = 7\nprint(m)",
+          "options": [
+            "[[0, 7], [0, 0]]",
+            "[[0, 7], [0, 7]]",
+            "[[7, 0], [0, 0]]",
+            "[[0, 0], [7, 0]]"
+          ],
+          "answer": [
+            "[[0, 7], [0, 0]]"
+          ],
+          "explain": "The first index picks the row, the second the column."
+        },
+        {
+          "prompt": "What is the output?\n\na = [(1, 'a'), (2, 'b')]\nprint(a[1][0])",
+          "options": [
+            "a",
+            "b",
+            "2",
+            "1"
+          ],
+          "answer": [
+            "2"
+          ],
+          "explain": "Take the second tuple and its first item."
+        },
+        {
+          "prompt": "What is the output?\n\ns = {'a'}\ns.remove('b')\nprint(s)",
+          "options": [
+            "KeyError",
+            "ValueError",
+            "{'a'}",
+            "set()"
+          ],
+          "answer": [
+            "KeyError"
+          ],
+          "explain": "remove() fails when the value is missing."
+        },
+        {
+          "prompt": "What is the output?\n\nd = {'a': 1, 'b': 2}\ndel d['a']\nprint('a' in d, d)",
+          "options": [
+            "False {}",
+            "False {'b': 2}",
+            "False {'a': None, 'b': 2}",
+            "True {'b': 2}"
+          ],
+          "answer": [
+            "False {'b': 2}"
+          ],
+          "explain": "del removes the key and its value."
+        },
+        {
+          "prompt": "What is the output?\n\ns = 'Python'\nprint(s[0], s[-2], len(s))",
+          "options": [
+            "P n 5",
+            "P h 6",
+            "y o 6",
+            "P o 6"
+          ],
+          "answer": [
+            "P o 6"
+          ],
+          "explain": "Index 0 is the first character; -2 is the second from the end."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('hELLO wORLD'.capitalize())",
+          "options": [
+            "Hello World",
+            "Hello world",
+            "hello world",
+            "HELLO WORLD"
+          ],
+          "answer": [
+            "Hello world"
+          ],
+          "explain": "capitalize() upper-cases only the first character."
+        },
+        {
+          "prompt": "What is the output?\n\nprice = 2.5\nprint(f'{price:.2f}')",
+          "options": [
+            "3",
+            "2.50",
+            "2.500",
+            "2.5"
+          ],
+          "answer": [
+            "2.50"
+          ],
+          "explain": ".2f shows two decimal places."
+        },
+        {
+          "prompt": "Which header correctly defines a function?",
+          "options": [
+            "function area(w, h):",
+            "def area(w, h)",
+            "area(w, h) def:",
+            "def area(w, h):"
+          ],
+          "answer": [
+            "def area(w, h):"
+          ],
+          "explain": "A header needs def, a name, parentheses and a colon."
+        },
+        {
+          "prompt": "What is the output?\n\ndef double(x):\n    x * 2\nprint(double(5))",
+          "options": [
+            "5",
+            "10",
+            "None",
+            "25"
+          ],
+          "answer": [
+            "None"
+          ],
+          "explain": "The value is computed but never returned."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(a, b=3):\n    return a * b\nprint(f(2), f(2, 5))",
+          "options": [
+            "TypeError",
+            "6 6",
+            "10 10",
+            "6 10"
+          ],
+          "answer": [
+            "6 10"
+          ],
+          "explain": "The default is used only when b is not passed."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(first, *rest):\n    print(first, rest)\nf(1, 2, 3)",
+          "options": [
+            "1 (2, 3)",
+            "(1, 2, 3)",
+            "1 [2, 3]",
+            "1 2 3"
+          ],
+          "answer": [
+            "1 (2, 3)"
+          ],
+          "explain": "The first value fills first; the others form a tuple."
+        },
+        {
+          "prompt": "What is the output?\n\na = 'g'\ndef outer():\n    a = 'o'\n    def inner():\n        print(a, end='')\n    inner()\nouter()\nprint(a)",
+          "options": [
+            "go",
+            "og",
+            "oo",
+            "gg"
+          ],
+          "answer": [
+            "og"
+          ],
+          "explain": "inner() finds the enclosing name first."
+        },
+        {
+          "prompt": "What is the output?\n\nprint(5 % 0)",
+          "options": [
+            "0",
+            "ValueError",
+            "ZeroDivisionError",
+            "5"
+          ],
+          "answer": [
+            "ZeroDivisionError"
+          ],
+          "explain": "Modulo by zero is also a division by zero."
+        },
+        {
+          "prompt": "What is the output?\n\ntry:\n    print(1 / 0)\nexcept ValueError:\n    print('v')",
+          "options": [
+            "v",
+            "ValueError",
+            "Nothing is printed",
+            "ZeroDivisionError"
+          ],
+          "answer": [
+            "ZeroDivisionError"
+          ],
+          "explain": "No branch matches, so the error is not handled."
+        },
+        {
+          "prompt": "What does the with statement do with a file?",
+          "options": [
+            "Closes it when the block ends",
+            "Saves a backup copy first",
+            "Opens it for reading and writing",
+            "Handles errors raised inside it"
+          ],
+          "answer": [
+            "Closes it when the block ends"
+          ],
+          "explain": "The file is closed even if an error occurs."
+        },
+        {
+          "prompt": "What is the output?\n\nimport csv\ndata = ['name,age', 'Bo,7']\nfor r in csv.reader(data):\n    print(r[1], end=' ')",
+          "options": [
+            "7",
+            "age 7",
+            "1 1",
+            "name Bo"
+          ],
+          "answer": [
+            "age 7"
+          ],
+          "explain": "Index 1 is the second column of every row, including the header."
+        },
+        {
+          "prompt": "What is the output?\n\nimport math\nprint(math.cube(2))",
+          "options": [
+            "TypeError",
+            "NameError",
+            "AttributeError",
+            "8"
+          ],
+          "answer": [
+            "AttributeError"
+          ],
+          "explain": "The module has no object with that name."
+        },
+        {
+          "prompt": "What is the output?\n\nimport math\nprint(math.sqrt(-1))",
+          "options": [
+            "1.0",
+            "-1.0",
+            "TypeError",
+            "ValueError"
+          ],
+          "answer": [
+            "ValueError"
+          ],
+          "explain": "A negative number has no real square root."
+        },
+        {
+          "prompt": "What is the output?\n\nimport random\nprint(random.sample([1, 2], 3))",
+          "options": [
+            "IndexError",
+            "ValueError",
+            "[1, 2]",
+            "[1, 2, 1]"
+          ],
+          "answer": [
+            "ValueError"
+          ],
+          "explain": "A sample cannot be larger than the population."
+        }
+      ]
+    }
+  ]
+}

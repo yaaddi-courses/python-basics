@@ -97,7 +97,7 @@ A word about speed. A lookup by key takes about the same short time for 10 entri
 ## A common mistake {#mistake}
 A common slip is using `d[k]` when the key may be missing. Use `get()`, or test with `in` first.
 
-A second slip is changing a dictionary while looping over it, which raises an error. Loop over a copy, such as `list(d)`.
+A second slip is adding or removing keys while looping over a dictionary, which raises an error. Loop over a copy, such as `list(d)`.
 
 ## Key points {#key-points}
 - A dictionary maps unique keys to values and finds them quickly.

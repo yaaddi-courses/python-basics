@@ -1,0 +1,468 @@
+{
+  "id": "mock-07",
+  "title": "Simulated Exam 7",
+  "minutes": 50,
+  "sections": [
+    {
+      "title": "PCEP-30-03",
+      "pass": 25,
+      "questions": [
+        {
+          "prompt": "Which is an advantage of running a program through an interpreter?",
+          "options": [
+            "Errors can never happen at run time",
+            "The users never need the interpreter",
+            "You can run code right after writing it, with no separate build step",
+            "The finished program always runs faster than compiled code"
+          ],
+          "answer": [
+            "You can run code right after writing it, with no separate build step"
+          ],
+          "explain": "Interpreted code needs no separate compile step before you try it."
+        },
+        {
+          "prompt": "What is printed by this code?\n\nif True:\n    print('a')\n    print('b')\nprint('c')",
+          "options": [
+            "c",
+            "a\nc",
+            "a\nb",
+            "a\nb\nc"
+          ],
+          "answer": [
+            "a\nb\nc"
+          ],
+          "explain": "Both indented lines belong to the if, and the last line always runs."
+        },
+        {
+          "prompt": "Which literal is a floating-point number?",
+          "options": [
+            "7",
+            "False",
+            "'7.0'",
+            "7.0"
+          ],
+          "answer": [
+            "7.0"
+          ],
+          "explain": "A decimal point makes the number a float."
+        },
+        {
+          "prompt": "Which line follows PEP 8 for an assignment?",
+          "options": [
+            "max_price = 100",
+            "maxPrice =100",
+            "max_price= 100",
+            "MaxPrice=100"
+          ],
+          "answer": [
+            "max_price = 100"
+          ],
+          "explain": "Lowercase words with underscores, and one space on each side of =."
+        },
+        {
+          "prompt": "Which operator in the expression -a + b is a unary operator?",
+          "options": [
+            "The plus sign",
+            "Both signs",
+            "Neither sign",
+            "The minus sign"
+          ],
+          "answer": [
+            "The minus sign"
+          ],
+          "explain": "The minus acts on a single operand."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('x', 'y', sep='', end='!')",
+          "options": [
+            "xy!",
+            "xy",
+            "x!y",
+            "x y!"
+          ],
+          "answer": [
+            "xy!"
+          ],
+          "explain": "No separator, and ! ends the output."
+        },
+        {
+          "prompt": "What is the output?\n\nt = 25\nif t > 30:\n    print('hot')\nelse:\n    print('mild')",
+          "options": [
+            "hot\nmild",
+            "hot",
+            "Nothing is printed",
+            "mild"
+          ],
+          "answer": [
+            "mild"
+          ],
+          "explain": "The condition is false, so the else block runs."
+        },
+        {
+          "prompt": "What is the output?\n\nx = 15\nif x > 10:\n    print('A', end='')\nelif x > 5:\n    print('B', end='')\nprint('C')",
+          "options": [
+            "A",
+            "AC",
+            "BC",
+            "ABC"
+          ],
+          "answer": [
+            "AC"
+          ],
+          "explain": "Only the first true branch runs; the last line is outside the chain."
+        },
+        {
+          "prompt": "What is the output?\n\nx = 12\nif x > 10:\n    print('a', end='')\nif x > 11:\n    print('b', end='')\nelse:\n    print('c', end='')",
+          "options": [
+            "ab",
+            "abc",
+            "ac",
+            "a"
+          ],
+          "answer": [
+            "ab"
+          ],
+          "explain": "The else belongs to the second if only."
+        },
+        {
+          "prompt": "What is the output?\n\nvalues = [5, 8, 0, 3]\ni = 0\nwhile (v := values[i]) != 0:\n    print(v, end=' ')\n    i += 1",
+          "options": [
+            "5 8 0 3",
+            "never ends",
+            "5 8",
+            "5 8 0"
+          ],
+          "answer": [
+            "5 8"
+          ],
+          "explain": "The walrus operator stores each value in v; the loop stops at 0."
+        },
+        {
+          "prompt": "What is the output?\n\np = 1\nfor d in (2, 3, 4):\n    p *= d\nprint(p)",
+          "options": [
+            "24",
+            "234",
+            "0",
+            "9"
+          ],
+          "answer": [
+            "24"
+          ],
+          "explain": "The loop multiplies the tuple items."
+        },
+        {
+          "prompt": "Which call produces 0, 5, 10, 15?",
+          "options": [
+            "range(5, 20, 5)",
+            "range(0, 20, 5)",
+            "range(0, 5, 20)",
+            "range(0, 15, 5)"
+          ],
+          "answer": [
+            "range(0, 20, 5)"
+          ],
+          "explain": "The stop must be above 15 and at most 20."
+        },
+        {
+          "prompt": "What is the output?\n\nres = []\nfor i in range(2):\n    for j in range(2):\n        res.append(i + j)\nprint(res)",
+          "options": [
+            "[0, 1, 1, 2]",
+            "[0, 0, 1, 1]",
+            "[0, 2]",
+            "[0, 1, 2, 3]"
+          ],
+          "answer": [
+            "[0, 1, 1, 2]"
+          ],
+          "explain": "i + j is collected for the four pairs."
+        },
+        {
+          "prompt": "What is the output?\n\ns = 0\nfor x in [1, -2, 3, -4]:\n    if x < 0:\n        continue\n    s += x\nprint(s)",
+          "options": [
+            "1",
+            "4",
+            "-2",
+            "10"
+          ],
+          "answer": [
+            "4"
+          ],
+          "explain": "Only 1 and 3 are added."
+        },
+        {
+          "prompt": "What is the output?\n\na = [0, 1, 2, 3, 4]\nprint(a[-3:-1])",
+          "options": [
+            "[2, 3]",
+            "[1, 2]",
+            "[2, 3, 4]",
+            "[3, 4]"
+          ],
+          "answer": [
+            "[2, 3]"
+          ],
+          "explain": "From the third item from the end up to, not including, the last."
+        },
+        {
+          "prompt": "What is the output?\n\na = ['x', 'y', 'x']\na.remove('x')\nprint(a)",
+          "options": [
+            "['y']",
+            "['x', 'x']",
+            "['y', 'x']",
+            "['x', 'y']"
+          ],
+          "answer": [
+            "['y', 'x']"
+          ],
+          "explain": "remove() deletes the first match only."
+        },
+        {
+          "prompt": "What is the output?\n\nm = [[1], [2, 3]]\nm.append([4])\nprint(len(m), m[-1])",
+          "options": [
+            "4 [4]",
+            "3 4",
+            "2 [2, 3, 4]",
+            "3 [4]"
+          ],
+          "answer": [
+            "3 [4]"
+          ],
+          "explain": "The new inner list is one item."
+        },
+        {
+          "prompt": "What is the output?\n\nt = (1, 2) * 2\nprint(t)",
+          "options": [
+            "(2, 4)",
+            "(1, 2, 1, 2)",
+            "TypeError",
+            "(1, 1, 2, 2)"
+          ],
+          "answer": [
+            "(1, 2, 1, 2)"
+          ],
+          "explain": "Multiplying repeats the tuple."
+        },
+        {
+          "prompt": "What is the output?\n\ns = {'a'}\ns.discard('b')\nprint(len(s))",
+          "options": [
+            "1",
+            "KeyError",
+            "0",
+            "ValueError"
+          ],
+          "answer": [
+            "1"
+          ],
+          "explain": "discard() ignores a missing value."
+        },
+        {
+          "prompt": "What is the output?\n\nd = {1: 'one', 2: 'two'}\nprint(list(d.keys()))",
+          "options": [
+            "(1, 2)",
+            "['one', 'two']",
+            "[(1, 'one'), (2, 'two')]",
+            "[1, 2]"
+          ],
+          "answer": [
+            "[1, 2]"
+          ],
+          "explain": "keys() gives the keys in insertion order."
+        },
+        {
+          "prompt": "What is the output?\n\ns = 'garden'\nprint(s[:3], s[3:])",
+          "options": [
+            "gar den",
+            "gar rden",
+            "ga rden",
+            "gard en"
+          ],
+          "answer": [
+            "gar den"
+          ],
+          "explain": "The slice stop is not included."
+        },
+        {
+          "prompt": "What is the output?\n\ns = 'Abc'\ns.upper()\nprint(s)",
+          "options": [
+            "ABC",
+            "TypeError",
+            "Abc",
+            "abc"
+          ],
+          "answer": [
+            "Abc"
+          ],
+          "explain": "String methods return a new string; the original stays."
+        },
+        {
+          "prompt": "What is the output?\n\na, b = 3, 4\nprint(f'{a}+{b}={a + b}')",
+          "options": [
+            "{a}+{b}={a + b}",
+            "a+b=7",
+            "3+4=34",
+            "3+4=7"
+          ],
+          "answer": [
+            "3+4=7"
+          ],
+          "explain": "Each braced expression is replaced by its value."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f():\nprint('x')",
+          "options": [
+            "NameError",
+            "Nothing is printed",
+            "IndentationError",
+            "x"
+          ],
+          "answer": [
+            "IndentationError"
+          ],
+          "explain": "The body of a function must be indented."
+        },
+        {
+          "prompt": "What is the output?\n\ndef add(a, b):\n    return a + b\nprint(add(add(1, 2), 3))",
+          "options": [
+            "3",
+            "6",
+            "TypeError",
+            "123"
+          ],
+          "answer": [
+            "6"
+          ],
+          "explain": "The inner call returns 3, which is added to 3."
+        },
+        {
+          "prompt": "What is the output?\n\ndef greet(name, mark='!'):\n    return 'Hi ' + name + mark\nprint(greet('Bo', mark='?'))",
+          "options": [
+            "Hi Bo!?",
+            "Hi Bo?",
+            "Hi mark",
+            "Hi Bo!"
+          ],
+          "answer": [
+            "Hi Bo?"
+          ],
+          "explain": "The keyword argument overrides the default."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(a, *b, **c):\n    print(a, len(b), len(c))\nf(1, 2, 3, x=4)",
+          "options": [
+            "TypeError",
+            "1 2 1",
+            "1 2 0",
+            "1 3 0"
+          ],
+          "answer": [
+            "1 2 1"
+          ],
+          "explain": "Two extra positional values and one named value."
+        },
+        {
+          "prompt": "What is the output?\n\ny = 10\ndef f(y):\n    y += 1\n    return y\nprint(f(1), y)",
+          "options": [
+            "2 2",
+            "11 11",
+            "2 10",
+            "11 10"
+          ],
+          "answer": [
+            "2 10"
+          ],
+          "explain": "The parameter shadows the global name."
+        },
+        {
+          "prompt": "What is the output?\n\ntotal = 1\nprint(totl)",
+          "options": [
+            "1",
+            "SyntaxError",
+            "NameError",
+            "None"
+          ],
+          "answer": [
+            "NameError"
+          ],
+          "explain": "A misspelled name has not been defined."
+        },
+        {
+          "prompt": "Where should a general except Exception branch be placed?",
+          "options": [
+            "After the finally block",
+            "Before all specific branches",
+            "After the more specific branches",
+            "Inside the try block"
+          ],
+          "answer": [
+            "After the more specific branches"
+          ],
+          "explain": "Otherwise it hides the specific branches."
+        },
+        {
+          "prompt": "What is the output?\n\nwith open('n.txt', 'w') as f:\n    f.write('hi\\nyo\\n')\nwith open('n.txt') as f:\n    for line in f:\n        print(line.strip(), end=';')",
+          "options": [
+            "hi\nyo;",
+            "hi;yo;",
+            "hi yo",
+            "hiyo"
+          ],
+          "answer": [
+            "hi;yo;"
+          ],
+          "explain": "The loop reads one line at a time."
+        },
+        {
+          "prompt": "What is the output?\n\nimport csv\nn = 0\nfor r in csv.reader(['p,2', 'q,3', 'r,4']):\n    n += int(r[1])\nprint(n)",
+          "options": [
+            "3",
+            "234",
+            "9",
+            "TypeError"
+          ],
+          "answer": [
+            "9"
+          ],
+          "explain": "Each string is converted before adding."
+        },
+        {
+          "prompt": "What is a module?",
+          "options": [
+            "A file of Python code you can import",
+            "A folder where pip keeps downloads",
+            "A function that returns several values",
+            "An indented block under a def line"
+          ],
+          "answer": [
+            "A file of Python code you can import"
+          ],
+          "explain": "Modules group related functions and values."
+        },
+        {
+          "prompt": "What is the output?\n\nimport math\na, b = 3, 4\nprint(math.sqrt(a * a + b * b))",
+          "options": [
+            "5",
+            "7.0",
+            "25",
+            "5.0"
+          ],
+          "answer": [
+            "5.0"
+          ],
+          "explain": "The root of 9 + 16 is 5.0."
+        },
+        {
+          "prompt": "Which function picks several different items from a list?",
+          "options": [
+            "random.random()",
+            "random.choice()",
+            "random.seed()",
+            "random.sample()"
+          ],
+          "answer": [
+            "random.sample()"
+          ],
+          "explain": "choice gives one item; sample gives a list."
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,468 @@
+{
+  "id": "mock-05",
+  "title": "Simulated Exam 5",
+  "minutes": 50,
+  "sections": [
+    {
+      "title": "PCEP-30-03",
+      "pass": 25,
+      "questions": [
+        {
+          "prompt": "Which term describes the meaning of a valid statement?",
+          "options": [
+            "Semantics",
+            "Interpretation",
+            "Lexis",
+            "Syntax"
+          ],
+          "answer": [
+            "Semantics"
+          ],
+          "explain": "Semantics asks whether the code makes sense."
+        },
+        {
+          "prompt": "Which line is a comment?",
+          "options": [
+            "// total price",
+            "/* total price */",
+            "-- total price",
+            "# total price"
+          ],
+          "answer": [
+            "# total price"
+          ],
+          "explain": "Python comments start with #."
+        },
+        {
+          "prompt": "Which literal is a string?",
+          "options": [
+            "42",
+            "'42'",
+            "True",
+            "42.0"
+          ],
+          "answer": [
+            "'42'"
+          ],
+          "explain": "Quotes make a string, whatever is inside them."
+        },
+        {
+          "prompt": "What is the output?\n\nvalue = 1\nValue = 2\nprint(value, Value)",
+          "options": [
+            "2 2",
+            "NameError",
+            "1 1",
+            "1 2"
+          ],
+          "answer": [
+            "1 2"
+          ],
+          "explain": "value and Value are two different names."
+        },
+        {
+          "prompt": "What is the output?\n\nx = 10\nx //= 3\nx **= 2\nprint(x)",
+          "options": [
+            "9",
+            "100",
+            "6",
+            "11"
+          ],
+          "answer": [
+            "9"
+          ],
+          "explain": "x becomes 3, then 3 squared."
+        },
+        {
+          "prompt": "The user types 2.5. What is printed?\n\nx = float(input())\nprint(x * 2)",
+          "options": [
+            "ValueError",
+            "2.52.5",
+            "5.0",
+            "5"
+          ],
+          "answer": [
+            "5.0"
+          ],
+          "explain": "float() accepts a decimal number."
+        },
+        {
+          "prompt": "What is the output?\n\nt = 'False'\nif t:\n    print(1)\nelse:\n    print(2)",
+          "options": [
+            "1",
+            "TypeError",
+            "False",
+            "2"
+          ],
+          "answer": [
+            "1"
+          ],
+          "explain": "A non-empty string is truthy."
+        },
+        {
+          "prompt": "What is the output?\n\nv = 5\nif 0 < v < 5:\n    print('in')\nelif v == 5:\n    print('edge')\nelse:\n    print('out')",
+          "options": [
+            "in",
+            "edge",
+            "out",
+            "in\nedge"
+          ],
+          "answer": [
+            "edge"
+          ],
+          "explain": "5 is not below 5."
+        },
+        {
+          "prompt": "What is the output?\n\nx = 3\ny = 0\nif x and y:\n    print('both')\nelif x or y:\n    print('one')\nelse:\n    print('none')",
+          "options": [
+            "none",
+            "both",
+            "3",
+            "one"
+          ],
+          "answer": [
+            "one"
+          ],
+          "explain": "0 is falsy and 3 is truthy."
+        },
+        {
+          "prompt": "What is the output?\n\ntotal = 0\nn = 4\nwhile n > 0:\n    total += n\n    n -= 1\nprint(total, n)",
+          "options": [
+            "4 0",
+            "6 0",
+            "10 0",
+            "10 1"
+          ],
+          "answer": [
+            "10 0"
+          ],
+          "explain": "4 + 3 + 2 + 1 is 10 and n ends at 0."
+        },
+        {
+          "prompt": "What is the output?\n\nn = 0\nfor i in range(2, 8):\n    if i % 2 == 0:\n        n += 1\nprint(n)",
+          "options": [
+            "6",
+            "12",
+            "4",
+            "3"
+          ],
+          "answer": [
+            "3"
+          ],
+          "explain": "The even values are 2, 4 and 6."
+        },
+        {
+          "prompt": "What is the output?\n\nfor i in range(5, 0, -1):\n    print(i, end='')",
+          "options": [
+            "12345",
+            "4321",
+            "54321",
+            "543210"
+          ],
+          "answer": [
+            "54321"
+          ],
+          "explain": "The loop counts down and stops before 0."
+        },
+        {
+          "prompt": "What is the output?\n\nfor i in range(3):\n    for j in range(3):\n        if i == j:\n            continue\n        if j > i:\n            break\n        print(i, j, sep='', end=' ')",
+          "options": [
+            "01 02 12",
+            "00 11 22",
+            "10 20 21",
+            "10 21"
+          ],
+          "answer": [
+            "10 20 21"
+          ],
+          "explain": "Only pairs with j smaller than i are printed."
+        },
+        {
+          "prompt": "What is the output?\n\nn = 0\nwhile True:\n    n += 1\n    if n < 3:\n        continue\n    break\nprint(n)",
+          "options": [
+            "1",
+            "0",
+            "3",
+            "2"
+          ],
+          "answer": [
+            "3"
+          ],
+          "explain": "The loop breaks once n is 3."
+        },
+        {
+          "prompt": "What is the output?\n\na = [1, 2, 3]\nprint(a[3])",
+          "options": [
+            "0",
+            "None",
+            "IndexError",
+            "3"
+          ],
+          "answer": [
+            "IndexError"
+          ],
+          "explain": "The last valid index is 2."
+        },
+        {
+          "prompt": "What is the output?\n\na = [4, 2, 9]\nb = sorted(a)\nprint(a, b)",
+          "options": [
+            "[4, 2, 9] [2, 4, 9]",
+            "[4, 2, 9] None",
+            "[2, 4, 9] [2, 4, 9]",
+            "[2, 4, 9] [4, 2, 9]"
+          ],
+          "answer": [
+            "[4, 2, 9] [2, 4, 9]"
+          ],
+          "explain": "sorted() returns a new list."
+        },
+        {
+          "prompt": "What is the output?\n\nm = [[1, 2, 3], [4, 5, 6]]\nprint(len(m), len(m[0]), m[1][0])",
+          "options": [
+            "3 2 4",
+            "6 3 4",
+            "2 3 2",
+            "2 3 4"
+          ],
+          "answer": [
+            "2 3 4"
+          ],
+          "explain": "Two rows of three; row 1 starts with 4."
+        },
+        {
+          "prompt": "What is the output?\n\nt = ([1], 2)\nt[0].append(3)\nprint(t)",
+          "options": [
+            "([1], 2)",
+            "([1, 3], 2)",
+            "TypeError",
+            "([1], 2, 3)"
+          ],
+          "answer": [
+            "([1, 3], 2)"
+          ],
+          "explain": "The list inside the tuple can still change."
+        },
+        {
+          "prompt": "What is the output?\n\ns = {1, 2, 3}\ns.remove(2)\nprint(2 in s, len(s))",
+          "options": [
+            "False 2",
+            "True 2",
+            "True 3",
+            "False 3"
+          ],
+          "answer": [
+            "False 2"
+          ],
+          "explain": "remove() deletes the value."
+        },
+        {
+          "prompt": "What is the output?\n\nd = {'a': 2, 'b': 3}\nt = 1\nfor v in d.values():\n    t *= v\nprint(t)",
+          "options": [
+            "5",
+            "23",
+            "0",
+            "6"
+          ],
+          "answer": [
+            "6"
+          ],
+          "explain": "values() gives 2 and 3."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('''one\ntwo'''.split())",
+          "options": [
+            "['one\ntwo']",
+            "['one', 'two']",
+            "onetwo",
+            "['one', '\n', 'two']"
+          ],
+          "answer": [
+            "['one', 'two']"
+          ],
+          "explain": "split() with no argument splits at any whitespace."
+        },
+        {
+          "prompt": "What is the output?\n\ns = 'banana'\nprint(s.find('n'), s.replace('a', 'o'))",
+          "options": [
+            "2 bonono",
+            "4 bonono",
+            "3 bonono",
+            "2 banana"
+          ],
+          "answer": [
+            "2 bonono"
+          ],
+          "explain": "find() gives the first index of n."
+        },
+        {
+          "prompt": "What is the output?\n\nprint('%s is %d' % ('Ben', 30))",
+          "options": [
+            "Ben is %d",
+            "('Ben', 30)",
+            "Ben is 30",
+            "%s is %d"
+          ],
+          "answer": [
+            "Ben is 30"
+          ],
+          "explain": "%s takes text and %d an integer."
+        },
+        {
+          "prompt": "What is the output?\n\ndef hello():\n    print('hello')",
+          "options": [
+            "None",
+            "Nothing is printed",
+            "hello",
+            "NameError"
+          ],
+          "answer": [
+            "Nothing is printed"
+          ],
+          "explain": "Defining a function does not run it."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f():\n    return 1\n    return 2\nprint(f())",
+          "options": [
+            "1",
+            "3",
+            "2",
+            "(1, 2)"
+          ],
+          "answer": [
+            "1"
+          ],
+          "explain": "The first return ends the call."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(a, b):\n    print(a, b)\nf(1, a=2)",
+          "options": [
+            "2 1",
+            "1 2",
+            "SyntaxError",
+            "TypeError"
+          ],
+          "answer": [
+            "TypeError"
+          ],
+          "explain": "The parameter a would receive two values."
+        },
+        {
+          "prompt": "What is the output?\n\ndef f(**info):\n    print(sum(info.values()))\nf(a=2, b=5)",
+          "options": [
+            "2",
+            "7",
+            "TypeError",
+            "ab"
+          ],
+          "answer": [
+            "7"
+          ],
+          "explain": "values() gives the numbers passed in."
+        },
+        {
+          "prompt": "What is the output?\n\nx = 1\ndef f():\n    x += 1\nf()\nprint(x)",
+          "options": [
+            "1",
+            "2",
+            "UnboundLocalError",
+            "KeyError"
+          ],
+          "answer": [
+            "UnboundLocalError"
+          ],
+          "explain": "The assignment makes x local, and it has no value yet."
+        },
+        {
+          "prompt": "What happens when an exception is raised and not handled?",
+          "options": [
+            "The program restarts",
+            "The program stops with an error message",
+            "The variable becomes None",
+            "The line is skipped"
+          ],
+          "answer": [
+            "The program stops with an error message"
+          ],
+          "explain": "An exception interrupts the normal flow of the program."
+        },
+        {
+          "prompt": "What is the output?\n\ntry:\n    {}['k']\nexcept (IndexError, KeyError):\n    print('missing')",
+          "options": [
+            "KeyError",
+            "missing",
+            "k",
+            "IndexError"
+          ],
+          "answer": [
+            "missing"
+          ],
+          "explain": "One branch may list several exception types."
+        },
+        {
+          "prompt": "Which mode does open() use when none is given?",
+          "options": [
+            "'r'",
+            "'a'",
+            "'w'",
+            "'x'"
+          ],
+          "answer": [
+            "'r'"
+          ],
+          "explain": "Files open for reading by default."
+        },
+        {
+          "prompt": "Which line imports the tools for CSV files?",
+          "options": [
+            "import csv",
+            "using csv",
+            "open csv",
+            "import file.csv"
+          ],
+          "answer": [
+            "import csv"
+          ],
+          "explain": "csv is a module of the standard library."
+        },
+        {
+          "prompt": "What is the output?\n\nprint(math.pi)",
+          "options": [
+            "3.14",
+            "3.141592653589793",
+            "AttributeError",
+            "NameError"
+          ],
+          "answer": [
+            "NameError"
+          ],
+          "explain": "The module was never imported."
+        },
+        {
+          "prompt": "What is the output?\n\nimport math\nprint(math.sqrt(25))",
+          "options": [
+            "5",
+            "12.5",
+            "5.0",
+            "625"
+          ],
+          "answer": [
+            "5.0"
+          ],
+          "explain": "sqrt returns a float."
+        },
+        {
+          "prompt": "What is the output?\n\nimport random\ns = random.sample([1, 2, 3, 4], 3)\nprint(len(s), len(set(s)))",
+          "options": [
+            "1 1",
+            "3 3",
+            "4 4",
+            "3 1"
+          ],
+          "answer": [
+            "3 3"
+          ],
+          "explain": "sample() picks different positions, so the items are unique here."
+        }
+      ]
+    }
+  ]
+}
